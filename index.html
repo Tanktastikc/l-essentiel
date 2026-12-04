@@ -179,6 +179,7 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
       <button id="fontPlus" title="Agrandir le texte">A+</button>
       <button id="fontTypeBtn" title="Changer de police">Aa</button>
       <button id="theme" aria-label="Changer de thème">☀️ Clair</button>
+      <button id="installBtn" class="chip" style="display:none">📲 Installer</button>
     </div>
   </div>
   <h1>L’Essentiel</h1>
@@ -254,6 +255,35 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
   </div>
 </div>
 
+(function() {
+  var btn = document.getElementById('installBtn');
+  if (!btn) return;
+  var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
+  if (isStandalone) return;
+
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function(e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    btn.style.display = 'inline-flex';
+  });
+
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  if (isIOS) btn.style.display = 'inline-flex';
+
+  btn.addEventListener('click', function() {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function(choice) {
+        if (choice.outcome === 'accepted') btn.style.display = 'none';
+        deferredPrompt = null;
+      });
+    } else if (isIOS) {
+      alert("Pour installer L’Essentiel sur iPhone/iPad :\n1. Appuyez sur le bouton Partager (carré avec flèche vers le haut) en bas de Safari.\n2. Choisissez « Sur l’écran d’accueil ».");
+    }
+  });
+})();
+  
 <script>
 var D = null;
 var E = [];
