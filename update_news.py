@@ -1,6 +1,8 @@
+import datetime
 import json
 import os
-from datetime import datetime, timedelta, timezone
+import re
+import xml.sax.saxutils as sax
 import feedparser
 import requests
 
@@ -48,97 +50,209 @@ FLUX_RSS = {
     ],
 }
 
+SECTIONS_META = [
+    {"id": "monde", "label": "Monde", "icon": "🌍", "cls": "intl"},
+    {"id": "france", "label": "France", "icon": "🇫🇷", "cls": "pol"},
+    {"id": "economie", "label": "Économie", "icon": "💶", "cls": "fin"},
+    {"id": "tech", "label": "Tech", "icon": "💻", "cls": "tech"},
+    {"id": "ia", "label": "Intelligence Artificielle", "icon": "🤖", "cls": "tech"},
+    {"id": "sciences", "label": "Sciences & Espace", "icon": "🚀", "cls": "sci"},
+    {"id": "jv", "label": "Jeux Vidéo & Pop Culture", "icon": "🎮", "cls": "cult"},
+    {"id": "musique", "label": "Musique & Sorties", "icon": "🎵", "cls": "cult"},
+    {"id": "sport", "label": "Sport", "icon": "⚽", "cls": "foot"},
+    {"id": "culture", "label": "Culture", "icon": "🎭", "cls": "soc"},
+]
+
+LABEL_TO_ID = {s["label"]: s["id"] for s in SECTIONS_META}
+
+
+def nettoyer_html(texte):
+    propre = re.sub(r"<[^>]+>", " ", texte or "")
+    return re.sub(r"\s+", " ", propre).strip()
+
+
 def collecter_articles():
-    brut = {}
+    bruts = {}
     for rubrique, urls in FLUX_RSS.items():
         articles = []
+        vus = set()
         for url in urls:
-            flux = feedparser.parse(url)
-            for entree in flux.entries[:6]:
-                articles.append({
-                    "titre": entree.get("title", "").strip(),
-                    "resume": entree.get("summary", "")[:280].strip(),
-                    "lien": entree.get("link", "").strip(),
-                    "source": flux.feed.get("title", "Actualités")[:35],
-                })
-        brut[rubrique] = articles[:10]
-    return brut
+            try:
+                flux = feedparser.parse(url)
+                source = nettoyer_html(flux.feed.get("title", "")) or url.split("/")[2]
+                for entry in flux.entries[:6]:
+                    titre = nettoyer_html(entry.get("title", ""))
+                    if not titre or titre.lower() in vus:
+                        continue
+                    vus.add(titre.lower())
+                    resume = nettoyer_html(entry.get("summary", entry.get("description", "")))[:260]
+                    articles.append({
+                        "titre": titre,
+                        "resume": resume,
+                        "lien": entry.get("link", ""),
+                        "source": source[:32],
+                    })
+            except Exception:
+                continue
+        bruts[rubrique] = articles[:5]
+    return bruts
 
-def construire_secours(brut, date_str, label_date):
-    sections = []
-    for nom, arts in brut.items():
-        items = []
-        for a in arts[:5]:
-            items.append({
-                "title": a["titre"],
-                "summary": a["resume"] or a["titre"],
-                "source": a["source"],
-                "url": a["lien"],
-                "tag": nom,
-            })
-        sections.append({"name": nom, "items": items})
+def construire_secours(bruts):
+    items, summary, top = {}, {}, []
+    for rub, arts in bruts.items():
+        sid = LABEL_TO_ID[rub]
+        items[sid] = [
+            [rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""]
+            for a in arts[:4]
+        ]
+        summary[sid] = f"{len(items[sid])} actualités sélectionnées."
+        if arts and len(top) < 3:
+            top.append([sid, arts[0]["titre"]])
     return {
-        "date": date_str,
-        "label": label_date,
-        "top": [s["items"][0]["title"] for s in sections[:3] if s["items"]],
-        "sections": sections,
-        "figures": [],
-        "micro": [],
+        "top": top,
+        "summary": summary,
+        "items": items,
+        "figures": [
+            {"l": "Rubriques", "v": str(len(items)), "c": "intl"},
+            {"l": "Articles", "v": str(sum(len(v) for v in items.values())), "c": "fin"},
+            {"l": "Mode", "v": "Flux RSS", "c": "tech"},
+        ],
     }
 
-def synthetiser_ia(brut, date_str, label_date):
-    token = os.environ.get("GITHUB_TOKEN", "")
-    if not token:
-        return construire_secours(brut, date_str, label_date)
 
-    consigne = (
-        f"Tu es journaliste. Synthetise ces actualites du {label_date} en JSON strict "
-        "avec les cles : date, label, top (3 titres), sections (liste de {name, items:[{title,summary,source,url,tag}]}), "
-        "figures (3 {value,label}), micro (2 {label,text}). Garde uniquement les URL fournies."
+def generer_avec_ia(bruts, date_str):
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        return construire_secours(bruts)
+
+    condense = {
+        rub: [{"t": a["titre"], "r": a["resume"][:140], "u": a["lien"], "s": a["source"]} for a in arts[:4]]
+        for rub, arts in bruts.items()
+    }
+    prompt = (
+        f"Tu es rédacteur en chef du journal quotidien 'Les infos d'hier' ({date_str}). "
+        "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
+        "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
+        "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
+        "- 'summary': dict {id_section: resume_en_1_ligne}\n"
+        "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
+        "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
+        f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
+        f"Données : {json.dumps(condense, ensure_ascii=False)}"
     )
-    rep = requests.post(
-        "https://models.inference.ai.azure.com/chat/completions",
-        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-        json={
-            "model": "gpt-4o-mini",
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": consigne},
-                {"role": "user", "content": json.dumps(brut, ensure_ascii=False)},
-            ],
-        },
-        timeout=45,
-    )
-    rep.raise_for_status()
-    data = json.loads(rep.json()["choices"][0]["message"]["content"])
-    data["date"] = date_str
-    data["label"] = label_date
-    return data
+    try:
+        rep = requests.post(
+            "https://models.inference.ai.azure.com/chat/completions",
+            headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+            json={
+                "model": "gpt-4o-mini",
+                "messages": [{"role": "user", "content": prompt}],
+                "response_format": {"type": "json_object"},
+                "temperature": 0.3,
+            },
+            timeout=55,
+        )
+        rep.raise_for_status()
+        data = json.loads(rep.json()["choices"][0]["message"]["content"])
+        if "items" in data and data["items"]:
+            return data
+    except Exception as err:
+        print("Repli RSS suite à erreur IA :", err)
+    return construire_secours(bruts)
+
+def generer_bilan_hebdo(editions, date_id, date_label):
+    semaine = editions[-7:]
+    if not semaine:
+        return None
+    top_semaine = []
+    items_hebdo = {s["id"]: [] for s in SECTIONS_META}
+    for ed in semaine:
+        for t in ed.get("top", [])[:1]:
+            if len(top_semaine) < 5:
+                top_semaine.append(t)
+        for sid, arts in ed.get("items", {}).items():
+            if sid in items_hebdo and arts:
+                art = list(arts[0])
+                art[0] = f"📅 {ed.get('id', '')} • {art[0]}"
+                items_hebdo[sid].append(art)
+    return {
+        "id": f"{date_id}-hebdo",
+        "date": f"Bilan de la semaine — {date_label}",
+        "figures": [
+            {"l": "Période", "v": f"{len(semaine)} jours", "c": "intl"},
+            {"l": "Temps fort", "v": "Top 5", "c": "fin"},
+            {"l": "Format", "v": "Hebdo", "c": "tech"},
+        ],
+        "top": top_semaine,
+        "summary": {k: f"{len(v)} faits marquants de la semaine." for k, v in items_hebdo.items() if v},
+        "items": {k: v[:5] for k, v in items_hebdo.items() if v},
+        "footer": "Compilation hebdomadaire automatique générée le dimanche.",
+    }
+
+
+def ecrire_feed_rss(editions):
+    lignes = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0"><channel>',
+        "<title>Les infos d'hier</title>",
+        "<link>https://github.com</link>",
+        "<description>L'essentiel de l'actualité quotidienne</description>",
+        "<language>fr</language>",
+    ]
+    for ed in reversed(editions[-5:]):
+        for sid, arts in ed.get("items", {}).items():
+            for a in arts[:2]:
+                titre = sax.escape(f"[{ed.get('id', '')}] {a[1]}")
+                desc = sax.escape(a[2])
+                lien = sax.escape(a[3] if str(a[3]).startswith("http") else "https://github.com")
+                lignes.append(f"<item><title>{titre}</title><description>{desc}</description><link>{lien}</link></item>")
+    lignes.append("</channel></rss>")
+    with open("feed.xml", "w", encoding="utf-8") as f:
+        f.write("\n".join(lignes))
+
 
 def main():
-    hier = datetime.now(timezone.utc) - timedelta(days=1)
-    date_str = hier.strftime("%Y-%m-%d")
-    label_date = hier.strftime("%d/%m/%Y")
+    maintenant = datetime.datetime.now(datetime.timezone.utc)
+    hier = maintenant - datetime.timedelta(days=1)
+    date_id = maintenant.strftime("%Y-%m-%d")
+    date_label = hier.strftime("Édition du %d/%m/%Y")
 
-    brut = collecter_articles()
-    try:
-        edition = synthetiser_ia(brut, date_str, label_date)
-    except Exception as e:
-        print("Bascule mode secours :", e)
-        edition = construire_secours(brut, date_str, label_date)
+    bruts = collecter_articles()
+    synthese = generer_avec_ia(bruts, date_label)
 
-    try:
+    nouvelle_edition = {
+        "id": date_id,
+        "date": date_label,
+        "figures": synthese.get("figures", []),
+        "top": synthese.get("top", []),
+        "summary": synthese.get("summary", {}),
+        "items": synthese.get("items", {}),
+        "footer": f"Généré automatiquement le {maintenant.strftime('%d/%m/%Y à %H:%M UTC')}.",
+    }
+
+    if os.path.exists("editions.json"):
         with open("editions.json", "r", encoding="utf-8") as f:
             contenu = json.load(f)
-    except FileNotFoundError:
-        contenu = {"editions": []}
+    else:
+        contenu = {"sections": SECTIONS_META, "editions": []}
 
-    editions = [ed for ed in contenu.get("editions", []) if ed.get("date") != date_str]
-    editions.insert(0, edition)
-    contenu["editions"] = editions[:365]
+    contenu["sections"] = SECTIONS_META
+    editions = [e for e in contenu.get("editions", []) if e.get("id") != date_id]
+    editions.append(nouvelle_edition)
 
+    if maintenant.weekday() == 6:
+        hebdo_id = f"{date_id}-hebdo"
+        editions = [e for e in editions if e.get("id") != hebdo_id]
+        bilan = generer_bilan_hebdo(editions, date_id, date_label)
+        if bilan:
+            editions.append(bilan)
+
+    contenu["editions"] = editions[-365:]
     with open("editions.json", "w", encoding="utf-8") as f:
         json.dump(contenu, f, ensure_ascii=False, indent=2)
+
+    ecrire_feed_rss(contenu["editions"])
+    print(f"Édition {date_id} enregistrée ({len(contenu['editions'])} éditions en archive).")
 
 
 if __name__ == "__main__":
