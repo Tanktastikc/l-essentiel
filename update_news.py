@@ -110,7 +110,7 @@ def construire_secours(bruts):
         if arts and len(top) < 3:
             top.append([sid, arts[0]["titre"]])
 
-   items["retro"] = [
+    items["retro"] = [
         ["Rétro", "Éphéméride — Histoire de France", "Retrouvez les grands événements qui ont marqué l'histoire de France avant 1970 dans les archives du journal.", "https://fr.wikipedia.org/wiki/Portail:Histoire_de_France", "Archives historiques", "Repère historique de France avant 1970."]
     ]
     summary["retro"] = "Éphéméride historique."
