@@ -110,8 +110,8 @@ def construire_secours(bruts):
         if arts and len(top) < 3:
             top.append([sid, arts[0]["titre"]])
 
-    items["retro"] = [
-        ["Rétro", "Archives de France", "Consultez la prochaine édition IA pour l'événement historique du jour (avant 1970).", "", "Archives historiques", ""]
+   items["retro"] = [
+        ["Rétro", "Éphéméride — Histoire de France", "Retrouvez les grands événements qui ont marqué l'histoire de France avant 1970 dans les archives du journal.", "https://fr.wikipedia.org/wiki/Portail:Histoire_de_France", "Archives historiques", "Repère historique de France avant 1970."]
     ]
     summary["retro"] = "Éphéméride historique."
 
@@ -143,7 +143,7 @@ def generer_avec_ia(bruts, date_str):
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
         "- 'summary': dict {id_section: resume_en_1_ligne}\n"
         "Pour la section 'retro' (absente des brèves RSS), génère 1 seul élément relatant un événement historique important survenu en France à cette même date (ou période) impérativement avant 1970 : "
-        "['Rétro', 'Année — Titre', 'Résumé en 2 phrases.', '', 'Archives historiques', 'Pourquoi cet événement a marqué l’histoire'].\n"
+        "['Rétro', 'Année — Titre', 'Résumé détaillé en 3 phrases.', 'https://fr.wikipedia.org/wiki/Histoire_de_France', 'Wikipédia / Archives', 'Pourquoi cet événement a marqué l’histoire'].\n"
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
         f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
