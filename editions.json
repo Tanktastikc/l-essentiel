@@ -1,70 +1,64 @@
 {
   "sections": [
     {
-      "id": "agenda",
-      "label": "À suivre",
-      "icon": "📅",
-      "cls": "agenda"
-    },
-    {
-      "id": "politique",
-      "label": "Politique",
-      "icon": "🏛️",
-      "cls": "pol"
-    },
-    {
-      "id": "international",
-      "label": "International",
+      "id": "monde",
+      "label": "Monde",
       "icon": "🌍",
       "cls": "intl"
     },
     {
-      "id": "finance",
-      "label": "Finance",
-      "icon": "📈",
+      "id": "france",
+      "label": "France",
+      "icon": "🇫🇷",
+      "cls": "pol"
+    },
+    {
+      "id": "economie",
+      "label": "Économie",
+      "icon": "💶",
       "cls": "fin"
     },
     {
-      "id": "pouvoir_achat",
-      "label": "Pouvoir d'achat",
-      "icon": "💶",
-      "cls": "pa"
-    },
-    {
       "id": "tech",
-      "label": "Tech et IA",
+      "label": "Tech",
       "icon": "💻",
       "cls": "tech"
     },
     {
-      "id": "social",
-      "label": "Social",
-      "icon": "🤝",
-      "cls": "soc"
+      "id": "ia",
+      "label": "Intelligence Artificielle",
+      "icon": "🤖",
+      "cls": "tech"
     },
     {
-      "id": "foot",
-      "label": "Foot",
+      "id": "sciences",
+      "label": "Sciences & Espace",
+      "icon": "🚀",
+      "cls": "sci"
+    },
+    {
+      "id": "jv",
+      "label": "Jeux Vidéo & Pop Culture",
+      "icon": "🎮",
+      "cls": "cult"
+    },
+    {
+      "id": "musique",
+      "label": "Musique & Sorties",
+      "icon": "🎵",
+      "cls": "cult"
+    },
+    {
+      "id": "sport",
+      "label": "Sport",
       "icon": "⚽",
       "cls": "foot"
     },
     {
-      "id": "sciences",
-      "label": "Santé et sciences",
-      "icon": "🔬",
-      "cls": "sci"
-    },
-    {
       "id": "culture",
-      "label": "Culture et sorties",
-      "icon": "🎬",
-      "cls": "cult"
-    },
-    {
-      "id": "bonne_nouvelle",
-      "label": "La bonne nouvelle",
-      "icon": "✨",
-      "cls": "good"
+      "label": "Culture",
+      "icon": "🎭",
+      "cls": "soc"
     }
   ],
   "editions": [
@@ -768,6 +762,396 @@
           "CAF : les aides sociales sont versées avec un jour d'avance dès ce vendredi 4 décembre."
         ]
       ]
+    },
+    {
+      "id": "2026-12-04",
+      "date": "Édition du 03/12/2026",
+      "figures": [
+        {
+          "l": "Rubriques",
+          "v": "10",
+          "c": "intl"
+        },
+        {
+          "l": "Articles",
+          "v": "40",
+          "c": "fin"
+        },
+        {
+          "l": "Mode",
+          "v": "Flux RSS",
+          "c": "tech"
+        }
+      ],
+      "top": [
+        [
+          "monde",
+          "Incendie dans un site nucléaire en Russie"
+        ],
+        [
+          "france",
+          "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou"
+        ],
+        [
+          "economie",
+          "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027"
+        ]
+      ],
+      "summary": {
+        "monde": "4 actualités sélectionnées.",
+        "france": "4 actualités sélectionnées.",
+        "economie": "4 actualités sélectionnées.",
+        "tech": "4 actualités sélectionnées.",
+        "ia": "4 actualités sélectionnées.",
+        "sciences": "4 actualités sélectionnées.",
+        "jv": "4 actualités sélectionnées.",
+        "musique": "4 actualités sélectionnées.",
+        "sport": "4 actualités sélectionnées.",
+        "culture": "4 actualités sélectionnées."
+      },
+      "items": {
+        "monde": [
+          [
+            "Monde",
+            "Incendie dans un site nucléaire en Russie",
+            "À 400 kilomètres à l’est de Moscou, une explosion s’est produite sur le site nucléaire de Sarov. Cette déflagration dans un centre de munitions a fait cinq morts et provoqué un incendie. Selon Moscou, aucun signe de rejet radioactif n’a été enregistré.",
+            "https://www.franceinfo.fr/monde/russie/incendie-dans-un-site-nucleaire-en-russie_8315373.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Kim Jong-un : une escapade chinoise en grande pompe",
+            "Kim Jong-Un tout sourire faisant du shopping en Chine, une séquence qui clôt 3 jours de visite d’État, avec “d’importants accords commerciaux”, selon Kim Jung-un. Un accueil en grande pompe qui permet au dictateur de la Corée du nord de renforcer sa relation a",
+            "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
+            "L'ancien conseiller de Donald Trump avait, en juin, plaidé coupable d'un chef d'accusation de rétention de documents relevant de la défense nationale, dans le cadre d'un accord avec l'accusation prévoyant une peine maximale de cinq ans de prison.",
+            "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Russie : une explosion suivie d'un incendie fait cinq morts sur un site nucléaire",
+            "Une explosion a fait cinq morts et provoqué un incendie, dans la nuit du jeudi 3 au vendredi 4 décembre, à 400 km de Moscou, dans un centre de munitions du site nucléaire de Sarov.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-une-explosion-suivie-d-un-incendie-fait-cinq-morts-sur-un-site-nucleaire_8315328.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ]
+        ],
+        "france": [
+          [
+            "France",
+            "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+            "Le diplomate français a été convoqué après la diffusion d'un prétendu échange entre le président français Emmanuel Macron et le Premier ministre britannique, Andy Burnham, qualifié de \"faux\" par Paris et Londres.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Qui est cette momie trouvée dans un glacier suisse ?",
+            "Un corps momifié et des indices. Un bout sac, des habits, des pièces de monnaie. La police suisse a lancé un appel à témoins après la découverte sur un glacier du corps d’un homme mort depuis presque un siècle.",
+            "https://www.franceinfo.fr/hautes-alpes/qui-est-cette-momie-trouvee-dans-un-glacier-suisse_8315256.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"On a eu un sous-investissement en cybersécurité pendant des années\", explique un spécialiste après le piratage du CHU de Bordeaux",
+            "Les données de plus de quatre millions de patients ont été piratées le 23 novembre 2026. Gérôme Billois précise que ces attaques permettent aux voleurs de gagner de l'argent de plusieurs manières. Il donne également des conseils pour se protéger des escroqueri",
+            "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"C'est la plus belle vue de toute la Provence\" : citadelle, falaises et agneau d'exception… À la découverte de Sisteron",
+            "Dominée par sa citadelle et son impressionnant rocher de la Baume, Sisteron révèle ses ruelles médiévales, ses paysages alpins et ses traditions d'élevage ovin. Située dans les Alpes-de-Haute-Provence, la ville séduit aussi les visiteurs grâce au goût de son c",
+            "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ]
+        ],
+        "economie": [
+          [
+            "Économie",
+            "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
+            "Cela représente une augmentation de 14,30 euros par 1 000 litres de lait, représentant un gain estimé entre 300 et 400 euros par mois pour les éleveurs. Cette mesure vise à soutenir les exploitations face aux conséquences de la sécheresse et à l'évolution des ",
+            "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Christine Lagarde élue présidente du Forum économique mondial",
+            "Le conseil d'administration a voté à l'unanimité en sa faveur pour lui proposer de prendre la présidence de l'organisation, a affirmé le Forum économique mondial.",
+            "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan",
+            "Jean-Charles Samuelian-Werve, cofondateur et directeur général d'Alan, était l'invité de franceinfo le vendredi 4 décembre.",
+            "https://www.franceinfo.fr/replay-radio/l-interview-eco/l-intelligence-artificielle-c-est-la-cle-pour-ameliorer-le-service-affirme-le-cofondateur-du-neo-assureur-alan_8290889.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Paris : les émeutes de l'automne ont-elles refroidi les touristes étrangers pour Noël ?",
+            "Après les émeutes et les pillages qui ont marqué plusieurs samedis d'octobre et novembre, les professionnels du tourisme parisien constatent un recul des réservations. Hôteliers et restaurateurs tentent désormais de rassurer les visiteurs à l'approche des fête",
+            "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ]
+        ],
+        "tech": [
+          [
+            "Tech",
+            "En attendant Avengers: Doomsday, on vous résume le tout premier film Avengers",
+            "Le 16 décembre 2026, les Avengers feront leur grand retour au cinéma dans Avengers: Doomsday. Pour ce quatrième jour de notre calendrier de l'Avent consacré aux films à voir avant la sortie du prochain Marvel, place au tout premier film Avengers.",
+            "https://www.numerama.com/pop-culture/2392317-en-attendant-avengers-doomsday-on-vous-resume-le-tout-premier-film-avengers.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
+            "Intermarché prépare le retour de son loup « mal-aimé ». Une nouvelle publicité est attendue. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce défectueuse, la peluche ne sera pas livrée",
+            "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "La Lenovo Legion Go S revient à un super prix grâce à une promotion, à temps pour Noël",
+            "[Deal du jour] Juste après le Black Friday, PC Componentes fait passer la Lenovo Legion Go S à 552,21 €. Cette console portable tourne sous SteamOS, le système du Steam Deck, et vous permet d'emporter votre bibliothèque Steam partout.",
+            "https://www.numerama.com/tech/2392389-la-lenovo-legion-go-s-revient-a-un-super-prix-grace-a-une-promotion-a-temps-pour-noel.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Ne vous laissez pas avoir par les réseaux sociaux : vous pourrez faire des virements à Noël",
+            "Comme tous les ans, des titres alarmistes annoncent des virements bancaires « impossibles » pendant les fêtes. La fermeture du système européen ne dure pourtant que trois jours à Noël, soit un simple week-end prolongé, et ne concerne pas les virements instanta",
+            "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html",
+            "Numerama",
+            ""
+          ]
+        ],
+        "ia": [
+          [
+            "Intelligence Artificielle",
+            "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+            "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur.",
+            "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+            "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le somme",
+            "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+            "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le mêm",
+            "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+            "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du code source sur GitHub, peut-être avec l'aide d'agents d'IA. L'incident porte en interne le nom de Proj",
+            "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
+            "ActuIA",
+            ""
+          ]
+        ],
+        "sciences": [
+          [
+            "Sciences & Espace",
+            "Ils pensaient avoir réduit la pollution en installant des poêles à bois modernes : des capteurs révèlent ce qui se passe réellement dans leur salon",
+            "L’installation d’un poêle à bois qualifié « haute performance » pour réaliser des économies d’énergies semble être un choix pertinent, tant pour l’environnement que pour l’air que vous respirez. Une étude britannique publiée le 1er juillet 2025 dans la revue S",
+            "https://www.futura-sciences.com/maison/actualites/chauffage-bois-ils-pensaient-avoir-reduit-pollution-installant-poeles-bois-modernes-capteurs-revelent-ce-passe-reellement-leur-salon-139857/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Maladie de Charcot : à 58 ans, cette ancienne chanteuse a réussi à chanter de nouveau grâce à un implant",
+            "384 électrodes plantées dans le cerveau. Une femme de 58 ans qui pleure de joie en entendant sa propre voix chanter de nouveau. L'implant cérébral vient de franchir une frontière que personne n'osait vraiment espérer si tôt. Voici ce que cette avancée change c",
+            "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Nous avons vécu une année climatique hors norme en France : le bilan de Météo-France révèle à quel point 2026 sort de tous nos repères",
+            "Des sols gorgés d’eau en février, à une sécheresse extrême jusqu’à l’automne, en passant par des canicules interminables et des incendies records… mais aussi, un soleil qui a brillé plus que jamais ! Découvrez les chiffres météo les plus fous de 2026.",
+            "https://www.futura-sciences.com/planete/actualites/meteo-nous-avons-vecu-annee-climatique-hors-norme-france-bilan-meteo-france-revele-point-2026-sort-tous-nos-reperes-139918/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Un géant chinois de l’armement dévoile ses robots humanoïdes de combat et ses « loups » mécaniques : la démonstration a de quoi inquiéter",
+            "« Ce n’est pas notre guerre, mais celle des robots. » C’est peut-être ce que l’on entendra d’ici quelques années, lorsque des robots humanoïdes soldats accompagnés d’une meute de drones et d’autres robots prendront des positions sur les champs de bataille du f",
+            "https://www.futura-sciences.com/tech/actualites/guerre-futur-geant-chinois-armement-devoile-robots-humanoides-combat-loups-mecaniques-demonstration-inquieter-139909/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ]
+        ],
+        "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Bunker du Président Russo GTA 6 : Position, codes, comment terminer cette quête secrète pour débloquer le tank ?",
+            "Entre bunkers enfouis, lavage de cerveau et complots, l'enquête autour de l'assassinat du président Russo cache les plus gros secrets de Leonida. Découvrez le guide complet pour résoudre cette énigme, débloquer trois armes uniques, un tank illimité et un bonus",
+            "https://www.jeuxvideo.com/news/2118536/bunker-du-president-russo-gta-6-position-codes-comment-terminer-cette-quete-secrete-pour-debloquer-le-tank.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "De la prison pour le joueur à l'origine du portage PC de GTA 6 le plus ambitieux",
+            "Privés de GTA 6 à sa sortie sur consoles le 19 novembre, des internautes ont entrepris de porter eux-mêmes le jeu sur PC à l'aide de l'IA. Mais le créateur du projet le plus ambitieux, baptisé Leonida Legacy, a brutalement mis fin à l'aventure ce 3 décembre su",
+            "https://www.jeuxvideo.com/news/2118669/de-la-prison-pour-le-joueur-a-l-origine-du-portage-pc-de-gta-6-le-plus-ambitieux.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Soluce Chapitre 5 GTA 6 : Liste des missions, comment les finir ?",
+            "Il est temps de dire au revoir à Jason et Lucia, avec la fin de notre soluce de l'histoire de GTA VI. Un grand jeu, mais comme toutes les bonnes choses ont une fin, il est temps de voir quelle conclusion est réservée à notre couple de malfrats.",
+            "https://www.jeuxvideo.com/news/2118909/soluce-chapitre-5-gta-6-liste-des-missions-comment-les-finir.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "GTA 6 : Top 5 des plus beaux endroits de Leonida !",
+            "L'atmosphère ensoleillée et sauvage de l'État de Leonida sublime chaque grande virée dans le jeu vidéo très attendu GTA 6.",
+            "https://www.jeuxvideo.com/videos/chroniques/2118764/gta-6-top-5-des-plus-beaux-endroits-de-leonida.htm",
+            "JeuxVideo.com",
+            ""
+          ]
+        ],
+        "musique": [
+          [
+            "Musique & Sorties",
+            "\"Devenir Loup\" : le chanteur et musicien rochelais Mathieu Lescop signe un premier roman très personnel, au style fantastique et cinématographique",
+            "Le héros du livre souffre d'un trouble psychiatrique méconnu : la lycanthropie. Les personnes atteintes se croient transformées en loup, le fameux loup-garou des mythes et légendes. Un roman original, musical et intime.",
+            "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "On vous explique la trend du “jumeau musical” lancée par Spotify",
+            "Spotify a dévoilé son “Wrapped 2026” et son lot de nouveautés, mercredi 2 décembre. Parmi elles, “l’audio twin” : une fonctionnalité qui vous associe, de façon anonyme, à un autre auditeur quelque part dans le monde, qui partage vos goûts musicaux. De quoi piq",
+            "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
+            "Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne raconte comment Spotify a, par inadvertance, mis en relation des ",
+            "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Comment trouver ton sosie Spotify",
+            "Ton Wrapped 2026, ton récap musical est dispo ! Spotify y a ajouté une nouvelle fonctionnalité : savoir d'où vient ton sosie musical. Mais les réseaux ont voulu que tu puisses vraiment retrouver la personne... #actu #spotify #spotifywrapped",
+            "https://www.franceinfo.fr/culture/musique/comment-trouver-ton-sosie-spotify_8314419.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ]
+        ],
+        "sport": [
+          [
+            "Sport",
+            "Deux ans après sa terrible chute, Cyprien Sarrazin se fait peur pour son retour et abandonne la descente de Beaver Creek",
+            "Le skieur français de 32 ans a effectué son retour à la compétition, vendredi, aux Etats-Unis, sur la première descente de la saison de Coupe du monde, qu'il n'a pas terminé, après avoir évité de peu la chute.",
+            "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "Sport",
+            "\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030",
+            "Trois mois après avoir quitté la présidence du Comité d'organisation des Jeux olympiques et paralympiques (Cojop) des Alpes 2030, Edgar Grospiron s'est confié à France Télévisions sur ces 18 mois de présidence, et sur les critiques dont il a été l'objet. \"Mon ",
+            "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/pour-moi-la-critique-c-est-20-de-ce-que-j-ai-vecu-confie-edgar-grospiron-trois-mois-apres-son-depart-du-cojop-alpes-2030_8315154.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "Sport",
+            "Les épreuves de ski de bosses, saut acrobatique et big air des JO 2030 relocalisées pour \"raisons environnementales\"",
+            "Ces disciplines devaient avoir initialement lieu sur la piste de la Casse du bœuf, mais des expertises ont pointé les conséquences sur la faune et la flore locales rendant incompatibles la tenue de ces événements.",
+            "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/les-epreuves-de-ski-de-bosses-saut-acrobatique-et-big-air-des-jo-2030-relocalisees-pour-raisons-environnementales_8315037.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "Sport",
+            "Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé",
+            "Sept mois après l'annonce du Grand Départ de Reims, les organisateurs de la Grande Boucle ont levé le rideau sur le programme des quatre premiers jours de course, vendredi.",
+            "https://www.franceinfo.fr/tour-de-france/un-sprint-pour-le-maillot-jaune-puis-des-terrains-vallonnes-et-des-chemins-blancs-le-trace-des-premieres-etapes-du-tour-de-france-2028-devoile_8314743.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ]
+        ],
+        "culture": [
+          [
+            "Culture",
+            "L'Allemagne restitue à la Grèce des objets préhistoriques spoliés par les nazis",
+            "Plus de 8 000 objets archéologiques provenant de fouilles avaient été emportés en Allemagne en 1941.",
+            "https://www.franceinfo.fr/culture/patrimoine/l-allemagne-restitue-a-la-grece-des-objets-prehistoriques-spolies-par-les-nazis_8315124.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"Devenir Loup\" : le chanteur et musicien rochelais Mathieu Lescop signe un premier roman très personnel, au style fantastique et cinématographique",
+            "Le héros du livre souffre d'un trouble psychiatrique méconnu : la lycanthropie. Les personnes atteintes se croient transformées en loup, le fameux loup-garou des mythes et légendes. Un roman original, musical et intime.",
+            "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "On vous explique la trend du “jumeau musical” lancée par Spotify",
+            "Spotify a dévoilé son “Wrapped 2026” et son lot de nouveautés, mercredi 2 décembre. Parmi elles, “l’audio twin” : une fonctionnalité qui vous associe, de façon anonyme, à un autre auditeur quelque part dans le monde, qui partage vos goûts musicaux. De quoi piq",
+            "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"C'est la plus belle vue de toute la Provence\" : citadelle, falaises et agneau d'exception… À la découverte de Sisteron",
+            "Dominée par sa citadelle et son impressionnant rocher de la Baume, Sisteron révèle ses ruelles médiévales, ses paysages alpins et ses traditions d'élevage ovin. Située dans les Alpes-de-Haute-Provence, la ville séduit aussi les visiteurs grâce au goût de son c",
+            "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 04/12/2026 à 20:06 UTC."
     }
   ]
 }
