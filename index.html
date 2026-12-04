@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c8401e">
 <link rel="manifest" href="./manifest.json">
-<link rel="alternate" type="application/rss+xml" title="Les infos d'hier (RSS)" href="./feed.xml">
-<title>Les infos d’hier : l’essentiel de l’actualité</title>
+<link rel="alternate" type="application/rss+xml" title="L’Essentiel (RSS)" href="./feed.xml">
+<title>L’Essentiel : l’actualité quotidienne</title>
 <style>
 :root{
   --bg:#faf8f4;--card:#fff;--ink:#1d1b18;--mute:#6b665e;--line:#e6e0d6;
@@ -181,7 +181,7 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
       <button id="theme" aria-label="Changer de thème">☀️ Clair</button>
     </div>
   </div>
-  <h1>Les infos d’hier</h1>
+  <h1>L’Essentiel</h1>
 </header>
 
 <div class="bar" id="bar"></div>
@@ -631,7 +631,7 @@ function render() {
   $('prev').hidden = $('next').hidden = E.length < 2;
   $('prev').disabled = cur === 0;
   $('next').disabled = cur === E.length - 1;
-  document.title = 'Les infos d’hier — ' + e.date;
+  document.title = 'L’Essentiel — ' + e.date;
   kbdIndex = -1;
 
   bindDynamicEvents();
@@ -738,7 +738,7 @@ $('closeProfile').onclick = function() { $('profileModal').hidden = true; };
 $('exportMdBtn').onclick = function() {
   var favs = getFavs();
   var notes = getNotes();
-  var md = ['# Mes favoris et notes — Les infos d’hier', ''];
+  var md = ['# Mes favoris et notes — L’Essentiel', ''];
   if (!favs.length && !Object.keys(notes).length) {
     md.push('_Aucun favori ni note enregistrée pour le moment._');
   } else {
