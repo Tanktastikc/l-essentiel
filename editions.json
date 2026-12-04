@@ -1,0 +1,520 @@
+{
+  "sections": [
+    {
+      "id": "agenda",
+      "label": "À suivre",
+      "icon": "📅",
+      "cls": "agenda"
+    },
+    {
+      "id": "politique",
+      "label": "Politique",
+      "icon": "🏛️",
+      "cls": "pol"
+    },
+    {
+      "id": "international",
+      "label": "International",
+      "icon": "🌍",
+      "cls": "intl"
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "icon": "📈",
+      "cls": "fin"
+    },
+    {
+      "id": "pouvoir_achat",
+      "label": "Pouvoir d'achat",
+      "icon": "💶",
+      "cls": "pa"
+    },
+    {
+      "id": "tech",
+      "label": "Tech et IA",
+      "icon": "💻",
+      "cls": "tech"
+    },
+    {
+      "id": "social",
+      "label": "Social",
+      "icon": "🤝",
+      "cls": "soc"
+    },
+    {
+      "id": "foot",
+      "label": "Foot",
+      "icon": "⚽",
+      "cls": "foot"
+    },
+    {
+      "id": "sciences",
+      "label": "Santé et sciences",
+      "icon": "🔬",
+      "cls": "sci"
+    },
+    {
+      "id": "culture",
+      "label": "Culture et sorties",
+      "icon": "🎬",
+      "cls": "cult"
+    },
+    {
+      "id": "bonne_nouvelle",
+      "label": "La bonne nouvelle",
+      "icon": "✨",
+      "cls": "good"
+    }
+  ],
+  "editions": [
+    {
+      "id": "2026-12-03",
+      "date": "Actualités du jeudi 3 décembre 2026",
+      "footer": "Actualités du jeudi 3 décembre 2026 (le vote du PLFSS en commission date du mercredi 2, rapporté le 3). Chaque carte renvoie à sa source ; résultat de football : données SportRadar.",
+      "figures": [
+        {
+          "l": "CAC 40",
+          "v": "8 366 pts · +0,08 %",
+          "c": "fin"
+        },
+        {
+          "l": "Bitcoin",
+          "v": "≈ 54 300 $ · −9 %",
+          "c": "fin"
+        },
+        {
+          "l": "Tottenham – Fulham",
+          "v": "1-1",
+          "c": "foot"
+        }
+      ],
+      "micro": {
+        "stat": {
+          "value": "181 000",
+          "desc": "Inscriptions hebdomadaires au chômage aux États-Unis : un plus bas inédit depuis 1969, confirmant la solidité du marché de l'emploi américain."
+        },
+        "quote": {
+          "text": "« L’appel d’offres est clos : beIN Sports et Disney+ ont déposé une offre, mais Canal+ est resté absent. »",
+          "author": "Dossier des droits TV de la Ligue 1 (LFP)"
+        },
+        "concept": {
+          "term": "Cryptographie post-quantique",
+          "def": "Ensemble de nouveaux algorithmes de chiffrement conçus pour résister aux futurs ordinateurs quantiques et aux attaques assistées par l'IA, capables à terme de casser les protections actuelles des transactions et des cryptomonnaies."
+        },
+        "match": {
+          "title": "Conjoncture : France vs États-Unis",
+          "leftLabel": "🇫🇷 France",
+          "leftText": "Indice PMI composite à 47,1 : l'activité reste en contraction (sous le seuil des 50), même si le recul est moins fort que prévu.",
+          "rightLabel": "🇺🇸 États-Unis",
+          "rightText": "Chômage hebdomadaire à 181 000 : au plus bas depuis 57 ans, signe d'une économie toujours en plein emploi."
+        }
+      },
+      "summary": {
+        "agenda": "Téléthon dès vendredi soir, derby Tottenham–Arsenal dimanche, retour du PLFSS à l'Assemblée lundi.",
+        "politique": "PLFSS 2027 rejeté en commission, panier de produits sains voté à l'Assemblée, loi de finances de fin de gestion promulguée.",
+        "international": "Frappes russes sur Kiev, déploiement d'une force internationale à Gaza, bilan des crues au Népal porté à plus de 4 000 morts.",
+        "finance": "CAC 40 stable à 8 366 points, bitcoin en chute de 9 %, Stellantis lanterne rouge.",
+        "pouvoir_achat": "Aides de la CAF versées dès vendredi, opposition de la Banque de France au relèvement du Livret A, gaz en hausse.",
+        "tech": "Échéance fixée aux géants de l'IA pour leurs audits de sécurité, alerte sur le chiffrement post-quantique, Meta visé par Bruxelles.",
+        "social": "Vote pro ouvert dans la fonction publique, fin de grève en Guyane, préavis aux HCL de Lyon.",
+        "foot": "Match nul 1-1 entre Tottenham et Fulham ; Brunner absent jusqu’en mars ; droits TV de la L1 sans Canal+.",
+        "sciences": "Catalogue Gaia DR4 dévoilé avec 23 nouveaux trous noirs, vote sur le cancer du sein en maladie professionnelle, cloud spatial européen.",
+        "culture": "Ruy Blas retransmis en direct au cinéma, zellige algérien inscrit à l'Unesco, exposition Benjamin Lacombe à Paris.",
+        "bonne_nouvelle": "10 nouveaux projets écologiques soutenus sur les antennes de Radio France."
+      },
+      "items": {
+        "agenda": [
+          [
+            "Solidarité · 4 et 5 décembre",
+            "Lancement de la 40e édition du Téléthon",
+            "Trente heures de direct débutent vendredi soir sur France 2 pour soutenir la recherche contre les maladies rares, avec des animations partout en France.",
+            "https://libnanews.com/telethon-2026-quarante-editions-et-deux-jours-de-collecte-les-4-et-5-decembre/",
+            "Libnanews"
+          ],
+          [
+            "Premier League · Dimanche 6 décembre",
+            "Derby du nord de Londres : Tottenham reçoit Arsenal",
+            "Après son nul face à Fulham, Tottenham accueille son rival Arsenal dimanche en championnat.",
+            "https://www.wftv.com/sports/bergvall-grabs/WW54BT7TLM64TAO43Z4Q7B3EIU/",
+            "AP"
+          ],
+          [
+            "Parlement · Dès le 7-8 décembre",
+            "Retour du budget de la Sécu (PLFSS) en séance publique",
+            "Après son rejet en commission, l'examen du PLFSS 2027 reprend dans l'hémicycle de l'Assemblée nationale sur la base du texte voté par le Sénat.",
+            "https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu",
+            "Public Sénat"
+          ],
+          [
+            "Fonction publique · Jusqu'au 10 décembre",
+            "Clôture du vote électronique pour les élections professionnelles",
+            "Les 5,8 millions d'agents de la fonction publique d'État ont jusqu'au jeudi 10 décembre à 17h pour élire leurs représentants.",
+            "https://www.service-public.gouv.fr/particuliers/actualites/A19155",
+            "Service-public.gouv.fr"
+          ],
+          [
+            "Astronomie · Nuit du 13 au 14 décembre",
+            "Pic d'activité de la pluie d'étoiles filantes des Géminides",
+            "Active dès le 4 décembre, la pluie de météores atteindra son maximum dans la nuit du 13 au 14 décembre, favorisée par un coucher précoce de la Lune.",
+            "https://libnanews.com/geminides-2026-comment-observer-les-etoiles-filantes-dans-la-nuit-du-13-au-14-decembre/",
+            "Libnanews"
+          ]
+        ],
+        "politique": [
+          [
+            "Budget de la Sécu",
+            "PLFSS 2027 : nouveau rejet en commission avant la séance",
+            "En nouvelle lecture, la commission des affaires sociales de l’Assemblée a rejeté l’ensemble du texte. L'exécutif n'exclut pas le 49.3 pour tenir les délais budgétaires.",
+            "https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu",
+            "Public Sénat",
+            "En séance, les députés repartent de la version du Sénat : les amendements votés en commission ne la modifient pas directement."
+          ],
+          [
+            "Assemblée nationale",
+            "Les députés votent un panier de produits sains à prix coûtant",
+            "Dans le cadre de la niche parlementaire écologiste, l'Assemblée a adopté par 84 voix contre 21 la proposition de loi visant à garantir l'accès à des produits sains à prix coûtant. Le texte part au Sénat.",
+            "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des",
+            "LCP"
+          ],
+          [
+            "Finances publiques",
+            "Promulgation de la loi de finances de fin de gestion pour 2026",
+            "La loi ajustant le budget de l'État pour la fin d'année a été promulguée jeudi 3 décembre. Elle acte un déficit public maintenu à 5,4 % du PIB pour 2026.",
+            "https://www.vie-publique.fr/loi/305234-loi-de-finances-de-fin-de-gestion-pour-2026",
+            "Vie-publique.fr"
+          ],
+          [
+            "Élysée",
+            "Emmanuel Macron célèbre les cinq ans du plan France 2030",
+            "Le chef de l'État a réuni acteurs économiques et chercheurs à l'Élysée pour dresser le bilan de ce plan d'investissement, fort de 42,5 milliards d'euros engagés sur près de 9 300 projets.",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/03/cinq-ans-de-france-2030",
+            "Élysée"
+          ],
+          [
+            "Sondage",
+            "68 % des Français estiment que la liberté des médias s'est dégradée",
+            "Selon une enquête Ifop pour l'Association de la presse présidentielle publiée jeudi, plus de deux tiers des sondés jugent que l'indépendance des journalistes vis-à-vis du pouvoir a reculé depuis 2017.",
+            "https://lcp.fr/actualites/depuis-l-election-d-emmanuel-macron-deux-francais-sur-trois-estiment-que-la-liberte-des",
+            "LCP"
+          ]
+        ],
+        "international": [
+          [
+            "Guerre en Ukraine",
+            "Frappes russes sur Kiev et tensions diplomatiques avec Paris et Londres",
+            "De nouvelles frappes russes ont touché la capitale ukrainienne, tandis que Moscou a convoqué les ambassadeurs français et britannique après des accusations qualifiées de « faux grossier » par Paris et Londres.",
+            "https://information.tv5monde.com/archives",
+            "TV5MONDE"
+          ],
+          [
+            "Proche-Orient · Gaza",
+            "Jusqu'à 500 soldats déployés par la Force internationale de stabilisation",
+            "Une force internationale de stabilisation doit déployer jusqu'à 500 militaires dans les deux prochains mois dans la bande de Gaza.",
+            "https://information.tv5monde.com/archives",
+            "TV5MONDE"
+          ],
+          [
+            "Catastrophe · Népal",
+            "Le bilan des crues d'août réévalué à plus de 4 000 morts",
+            "Les autorités népalaises ont officiellement déclaré décédées les 3 915 personnes qui restaient portées disparues depuis les inondations géantes dans l'Himalaya.",
+            "https://information.tv5monde.com/archives",
+            "TV5MONDE"
+          ],
+          [
+            "Afrique · Soudan",
+            "L'ONU condamne une frappe de drone visant ses employés",
+            "Le chef des Nations unies a fermement condamné une attaque de drone ayant ciblé une résidence abritant des membres du personnel onusien au Soudan.",
+            "https://information.tv5monde.com/archives",
+            "TV5MONDE"
+          ],
+          [
+            "Économie · Asie",
+            "Le Sri Lanka obtient une nouvelle tranche d'aide de 340 millions de dollars du FMI",
+            "Le Fonds monétaire international a validé le versement de 340 millions de dollars supplémentaires pour soutenir le redressement économique du pays.",
+            "https://information.tv5monde.com/archives",
+            "TV5MONDE"
+          ]
+        ],
+        "finance": [
+          [
+            "Marchés",
+            "Le CAC 40 reprend son souffle",
+            "Après +2,5 % en deux jours, l’indice termine à l’équilibre, à 8 366 points (+0,08 %). STMicroelectronics (+5,5 %), Thales (+4,9 %) et Legrand (+3,5 %) mènent la hausse.",
+            "https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026",
+            "MoneyVox"
+          ],
+          [
+            "Cryptos",
+            "Le bitcoin chute de 9 %",
+            "Il tombe autour de 54 300 $, son plus bas depuis plus de deux ans, sur fond d’inquiétudes liées à l’IA et à l’informatique quantique. Coinbase perd 7,2 % et Strategy 12 %.",
+            "https://fr.euronews.com/2026/12/03/bitcoin-chute-a-son-plus-bas-en-deux-ans-apres-lalerte-de-la-nsa-sur-lia-et-la-cryptograph",
+            "Euronews",
+            "La baisse touche aussi en Bourse des sociétés liées aux cryptos, comme Coinbase et Strategy."
+          ],
+          [
+            "Entreprises",
+            "Stellantis dégringole de 6 %",
+            "UBS passe de « neutre » à « vendre » et abaisse son objectif de 4,50 € à 2,80 €. Le titre finit dernier du CAC 40, à 3,20 €.",
+            "https://www.abcbourse.com/marches/stellantis-en-queue-de-peloton-du-cac-40-ubs-passe-a-vendre_707085",
+            "ABC Bourse"
+          ],
+          [
+            "Entreprises",
+            "Alstom décroche 1,9 Md€ de contrats au Royaume-Uni",
+            "149 rames pour le métro de Southeastern, avec huit ans de maintenance. L’action gagne 3,4 %, à 9,50 €.",
+            "https://www.journaldunet.com/economie/industrie/1559671-alstom-remporte-au-royaume-uni-un-contrat-de-1-7-milliard-de-livres-sterling/",
+            "Journal du Net"
+          ],
+          [
+            "Économie",
+            "PMI français moins mauvais que prévu, chômage US au plus bas",
+            "En France, le PMI atteint 47,1 (46,2 attendu), sous le seuil de 50. Aux États-Unis, les inscriptions au chômage tombent à 181 000, un niveau inédit depuis 1969.",
+            "https://www.boursorama.com/bourse/actualites/france-l-indice-pmi-composite-en-contraction-moins-importante-que-prevu-3e9d9f1abd7d27c74c5dee2d82b1d9aa",
+            "Boursorama",
+            "Sous 50, le PMI signale un recul de l’activité en France, même s’il est moins marqué qu’attendu."
+          ]
+        ],
+        "pouvoir_achat": [
+          [
+            "Prestations sociales",
+            "La CAF verse les aides dès vendredi 4 décembre",
+            "RSA, prime d’activité, allocations familiales, APL et AAH sont versés un jour plus tôt que d’habitude, car le 5 décembre tombe un samedi. Le délai de réception peut varier selon les banques.",
+            "https://www.cnews.fr/france/2026-12-03/caf-voici-pourquoi-vos-aides-seront-versees-plus-tot-au-mois-de-decembre-1965618",
+            "CNews"
+          ],
+          [
+            "Épargne",
+            "Livret A : la Banque de France s'oppose au relèvement du plafond",
+            "Alors que le gouvernement envisage de porter le plafond entre 25 000 et 30 000 € en février 2027, le gouverneur Emmanuel Moulin a réitéré ses réserves, craignant un frein au financement des entreprises.",
+            "https://www.abcbourse.com/marches/livret-a-a-30-000-euros-en-2027-pourquoi-la-banque-de-france-s-y-oppose_707152",
+            "ABC Bourse"
+          ],
+          [
+            "Énergie · Gaz",
+            "Le prix repère du gaz augmente de 7,2 % en décembre",
+            "Le prix repère publié par la CRE atteint 0,1690 €/kWh TTC pour le chauffage en décembre, tandis que les cours sur le marché de gros français (PEG) ont encore progressé de 4,6 %.",
+            "https://selectra.info/energie/actualites/prix-gaz/2026-12-03",
+            "Selectra"
+          ],
+          [
+            "Transports",
+            "Un billet unique à 5,55 € entre l'Île-de-France et les régions voisines",
+            "Île-de-France Mobilités et les régions voisines lancent un titre à 5,55 € (2,80 € en tarif réduit) pour voyager en train vers plusieurs gares de Normandie, des Hauts-de-France et du Centre-Val de Loire.",
+            "https://www.iledefrance-mobilites.fr/actualites/tarification-interregionale",
+            "Île-de-France Mobilités"
+          ],
+          [
+            "Carburants",
+            "Les prix à la pompe poursuivent leur léger repli",
+            "Selon les relevés de Roole Data jeudi, le gazole s'affiche en moyenne à 2,048 €/L et le SP95-E10 à 1,912 €/L, en légère baisse sur la semaine.",
+            "https://media.roole.fr/quotidien/au-volant/prix-des-carburants-voici-les-tarifs-en-france-ce-jeudi-3-decembre-2026",
+            "Roole Média"
+          ]
+        ],
+        "tech": [
+          [
+            "Sûreté de l'IA",
+            "OpenAI, Anthropic et quatre géants tech s'engagent sur des audits externes",
+            "Le groupe de travail de la Maison-Blanche a fixé au 31 décembre 2026 l'échéance pour engager un auditeur externe chargé de contrôler la sécurité des modèles avancés (OpenAI, Anthropic, Google, Meta, Microsoft, Amazon).",
+            "https://maccus.fr/auditeurs-securite-ia-maison-blanche/",
+            "Maccus"
+          ],
+          [
+            "Cryptographie",
+            "La NSA et huit géants de la tech pressent la transition post-quantique",
+            "Face aux progrès de l'IA en cryptanalyse, l'agence américaine et huit entreprises (dont Apple, Google, Microsoft et Cloudflare) appellent à accélérer le remplacement des systèmes de chiffrement actuels.",
+            "https://www.cyberattaque.org/la-nsa-demande-une-transition-immediate-vers-la-cryptographie-post-quantique/",
+            "Cyberattaque.org",
+            "Cette alerte a directement alimenté la chute du bitcoin sur les marchés financiers."
+          ],
+          [
+            "Régulation · Europe",
+            "Publicités frauduleuses : Bruxelles met Meta en cause",
+            "La Commission européenne reproche à Meta de ne pas lutter suffisamment contre la diffusion de publicités frauduleuses et de deepfakes d'arnaques sur Facebook et Instagram dans le cadre du DSA.",
+            "https://www.mac4ever.com/securite/199484-publicites-frauduleuses-sur-facebook-et-instagram-bruxelles-demande-des-comptes",
+            "Mac4Ever"
+          ],
+          [
+            "Cybersécurité · France",
+            "L'État mobilise 200 millions d'euros supplémentaires via France 2030",
+            "Bercy a détaillé cette enveloppe dédiée au renforcement de la cybersécurité nationale, dont 130 millions d'euros consacrés à l'usage de l'IA dans la cyberdéfense souveraine.",
+            "https://presse.economie.gouv.fr/cybersecurite-letat-mobilise-200-millions-deuros-pour-renforcer-la-protection-de-la-nation-et-preparer-les-defis-technologiques-de-demain/",
+            "Ministère de l'Économie"
+          ],
+          [
+            "Fuites de données",
+            "Incidents signalés chez 1Password et sur la plateforme EU Academy",
+            "1Password a reconnu une intrusion via le compte d'un employé (sans compromission des mots de passe clients), tandis que la Commission européenne a confirmé une fuite d'adresses e-mail sur sa plateforme de formation.",
+            "https://dcod.ch/2026/12/03/fuites-de-donnees-10-vols-de-donnees-majeurs-du-3-decembre-2026-dont-commission-europeenne/",
+            "Dcod.ch"
+          ]
+        ],
+        "social": [
+          [
+            "Fonction publique",
+            "Le vote des élections professionnelles est ouvert",
+            "Depuis le 3 décembre, les agents de la fonction publique d’État votent par internet jusqu’au 10 décembre à 17h pour élire leurs représentants du personnel. Le scrutin concerne 5,8 millions d’agents.",
+            "https://www.service-public.gouv.fr/particuliers/actualites/A19155",
+            "Service-public.gouv.fr"
+          ],
+          [
+            "Marché du travail",
+            "29 000 destructions nettes d'emplois salariés privés au 3e trimestre",
+            "Selon la Dares, l'emploi salarié privé a reculé de 0,1 % au troisième trimestre 2026, pénalisé notamment par le repli de l'alternance, avec un taux de chômage quasi stable à 8,2 %.",
+            "https://dares.travail-emploi.gouv.fr/publication/la-situation-sur-le-marche-du-travail-au-3e-trimestre-2026",
+            "Dares"
+          ],
+          [
+            "Grève · Guyane",
+            "Fin de la grève à la SGDE après 50 jours",
+            "Les syndicats ont accepté jeudi la reprise du travail, prévue vendredi matin, avec 19 postes obtenus mais un protocole jugé décevant. Le pouvoir d’achat était au cœur des revendications.",
+            "https://la1ere.franceinfo.fr/guyane/guyane-la-greve-a-la-sgde-prend-fin-19-postes-obtenus-mais-des-tensions-toujours-presentes-1764152.html",
+            "Outre-mer La 1ère"
+          ],
+          [
+            "Hôpital · Lyon",
+            "La CGT dépose un préavis de grève aux HCL pour le 7 décembre",
+            "Le syndicat conteste le guide de la laïcité des Hospices civils de Lyon, présenté au comité social d’établissement le 4 décembre, et réclame son retrait.",
+            "https://www.lyonmag.com/article/155250/guide-de-la-laicite-aux-hcl-la-cgt-depose-un-preavis-de-greve-pour-le-7-decembre",
+            "Lyon Mag"
+          ],
+          [
+            "Conditions de travail",
+            "Retrait de la proposition de loi sur le congé climatique à l'Assemblée",
+            "Face au risque d'obstruction parlementaire lors de leur niche, les députés écologistes ont renoncé à défendre le texte créant un droit de retrait spécifique et un congé en cas d'événement climatique.",
+            "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des",
+            "LCP"
+          ]
+        ],
+        "foot": [
+          [
+            "Résultat · Premier League",
+            "Tottenham–Fulham : 1-1",
+            "Le remplaçant Lucas Bergvall a égalisé d’un but dévié en seconde période. Fulham n’a plus gagné en championnat depuis cinq matchs (quatre nuls). Tottenham reçoit Arsenal dimanche pour le derby.",
+            "https://www.wftv.com/sports/bergvall-grabs/WW54BT7TLM64TAO43Z4Q7B3EIU/",
+            "AP"
+          ],
+          [
+            "Ligue 1 · Droits TV",
+            "beIN Sports et Disney+ font des offres, pas Canal+",
+            "L’appel d’offres de la LFP pour les droits de la Ligue 1 se terminait hier. Canal+ n’a pas fait de proposition, beIN Sports et Disney+ si.",
+            "https://www.olympique-et-lyonnais.com/ol-droits-tv-ligue-1-bein-sports-et-disney-font-des-offres-pas-canal,415907.html",
+            "Olympique & Lyonnais"
+          ],
+          [
+            "Ligue 1 · Monaco",
+            "Paris Brunner opéré, absent environ trois mois",
+            "Filipe Luis a confirmé en conférence de presse que le meilleur buteur monégasque (8 buts en 14 matchs) souffre des ischio-jambiers et ne reviendra pas avant mars.",
+            "https://www.footballclubdemarseille.fr/om-actualites/monaco-paris-brunner-absent-jusquen-mars-operation.html",
+            "FootballClubdeMarseille.fr"
+          ],
+          [
+            "Ligue 1 · Rennes",
+            "Regragui en pole pour remplacer Haise",
+            "Franck Haise a été écarté vendredi dernier. Selon Ouest-France, Walid Regragui serait désormais le favori pour lui succéder, mais rien n’est acté.",
+            "https://www.butfootballclub.fr/1718765-stade-rennais-coup-de-theatre-un-autre-entraineur-que-thiago-motta-en-pole/",
+            "ButFootballClub"
+          ],
+          [
+            "Ligue 1 · PSG",
+            "Luis Enrique donne des nouvelles de Luis Campos",
+            "En conférence de presse avant Toulouse–PSG, l’entraîneur a dit parler tous les jours avec le conseiller sportif et espérer qu’il se rétablisse vite.",
+            "https://www.footmercato.net/a8784178489956615915-psg-luis-enrique-evoque-letat-de-sante-de-luis-campos",
+            "Foot Mercato"
+          ]
+        ],
+        "sciences": [
+          [
+            "Astronomie · ESA",
+            "Le satellite Gaia dévoile un catalogue géant et 23 nouveaux trous noirs",
+            "L'Agence spatiale européenne a publié le quatrième catalogue de la mission Gaia (DR4), recensant près de deux milliards de sources célestes, des milliers d'exoplanètes potentielles et 23 trous noirs stellaires dormants.",
+            "https://libnanews.com/gaia-cartographie-deux-milliards-de-sources-et-revele-23-trous-noirs-dormants/",
+            "Libnanews"
+          ],
+          [
+            "Santé au travail",
+            "Les députés votent pour inscrire le cancer du sein en maladie professionnelle",
+            "L'Assemblée nationale a adopté à l'unanimité une résolution demandant au gouvernement de créer un tableau de maladie professionnelle dédié, en s'appuyant sur une étude de l'Anses attendue en 2027.",
+            "https://lcp.fr/actualites/cancer-du-sein-les-deputes-demandent-au-gouvernement-de-l-inscrire-parmi-les-maladies",
+            "LCP"
+          ],
+          [
+            "Spatial · Infrastructure",
+            "Thales Alenia Space et Cisco s'allient pour un « cloud spatial » européen",
+            "Le constructeur franco-italien basé à Cannes et l'équipementier américain ont annoncé une coopération pour concevoir la première infrastructure européenne de traitement de données directement en orbite.",
+            "https://www.sophianet.com/article/data-centers-orbite-thales-alenia-space-cisco-cloud-spatial-europeen",
+            "Sophianet"
+          ],
+          [
+            "Climat",
+            "Clôture de la 65e session plénière du GIEC",
+            "Les experts climatiques de l'ONU ont achevé jeudi en visioconférence les travaux de leur 65e session plénière, amorcée en octobre à Addis-Abeba.",
+            "https://www.ecologie.gouv.fr/presse/debriefing-presse-lissue-session-pleniere-du-giec-vendredi-4-decembre-9h00",
+            "Ministère de la Transition écologique"
+          ]
+        ],
+        "culture": [
+          [
+            "Théâtre au cinéma",
+            "« Ruy Blas » retransmis en direct depuis la Comédie-Française",
+            "La mise en scène de Julie Duclos du chef-d'œuvre de Victor Hugo, absent du répertoire de la Maison de Molière depuis vingt-cinq ans, a été diffusée en direct dans les salles de cinéma jeudi soir.",
+            "https://www.lacomediefrancaiseaucinema.com/actuellement-%C3%A0-l%E2%80%99affiche/",
+            "La Comédie-Française au cinéma"
+          ],
+          [
+            "Patrimoine · Unesco",
+            "Le zellige algérien inscrit au patrimoine culturel immatériel",
+            "L'Unesco a validé jeudi 3 décembre l'inscription des savoir-faire liés à l'art de la céramique émaillée (zellidje) présentés par l'Algérie.",
+            "https://www.mediaterranee.com/0452026-lunesco-inscrit-le-zellige-pour-lalgerie-sans-trancher-son-origine.html",
+            "Mediaterranee"
+          ],
+          [
+            "Exposition · Paris",
+            "Benjamin Lacombe dévoile ses « Rêves de papier »",
+            "La galerie Daniel Maghen à Paris a ouvert jeudi une exposition gratuite réunissant près d'une centaine d'œuvres originales et d'esquisses inédites de l'illustrateur jusqu'au 9 janvier.",
+            "https://www.sortiraparis.com/actualites/a-paris/articles/197669-que-faire-ce-jeudi-3-decembre-2026-a-paris-les-sorties-du-jour",
+            "Sortir à Paris"
+          ],
+          [
+            "Séries · Streaming",
+            "Une nouvelle adaptation d'« Orgueil et Préjugés » arrive sur Netflix",
+            "La mini-série britannique créée par Dolly Alderton, portée par Emma Corrin et Jack Lowden, a été mise en ligne jeudi sur la plateforme.",
+            "https://numero.com/culture/series/les-films-et-les-series-a-voir-en-streaming-en-decembre-2026/",
+            "Numéro"
+          ],
+          [
+            "Livres · Paris",
+            "Vernissage du Salon international du livre rare au Carreau du Temple",
+            "L'édition 2026 du salon consacré aux ouvrages anciens et aux arts graphiques s'est ouverte jeudi soir en avant-première avant l'ouverture au grand public du 4 au 6 décembre.",
+            "https://www.paris.fr/evenements/salon-international-du-livre-rare-des-arts-graphiques-2026-117006",
+            "Ville de Paris"
+          ]
+        ],
+        "bonne_nouvelle": [
+          [
+            "Transition écologique",
+            "Dix nouveaux projets environnementaux mis à l'honneur sur Radio France",
+            "Radio France a annoncé la sélection de dix nouvelles associations et initiatives locales dédiées à la sauvegarde des forêts et à la gestion de l'eau, qui bénéficieront gratuitement de 150 messages de sensibilisation sur ses antennes nationales et locales.",
+            "https://www.radiofrance.com/presse/10-nouveaux-projets-favorisant-la-transition-ecologique-beneficieront-de-lespace-transition",
+            "Radio France"
+          ]
+        ]
+      },
+      "top": [
+        [
+          "finance",
+          "Le bitcoin chute de 9 %, autour de 54 300 $, sur fond d'alerte cryptographique."
+        ],
+        [
+          "politique",
+          "Budget de la Sécu : nouveau rejet en commission, séance publique dès la semaine prochaine."
+        ],
+        [
+          "pouvoir_achat",
+          "CAF : les aides sociales sont versées avec un jour d'avance dès ce vendredi 4 décembre."
+        ]
+      ]
+    }
+  ]
+}
