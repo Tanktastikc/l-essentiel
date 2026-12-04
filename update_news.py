@@ -130,7 +130,7 @@ def generer_avec_ia(bruts, date_str):
         for rub, arts in bruts.items()
     }
     prompt = (
-        f"Tu es rédacteur en chef du journal quotidien 'Les infos d'hier' ({date_str}). "
+        f"Tu es rédacteur en chef du journal quotidien 'L’Essentiel' ({date_str}). "
         "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
@@ -194,7 +194,7 @@ def ecrire_feed_rss(editions):
     lignes = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0"><channel>',
-        "<title>Les infos d'hier</title>",
+        "<title>L’Essentiel</title>",
         "<link>https://github.com</link>",
         "<description>L'essentiel de l'actualité quotidienne</description>",
         "<language>fr</language>",
@@ -215,7 +215,7 @@ def main():
     maintenant = datetime.datetime.now(datetime.timezone.utc)
     hier = maintenant - datetime.timedelta(days=1)
     date_id = maintenant.strftime("%Y-%m-%d")
-    date_label = maintenant.strftime("Édition du %d/%m/%Y")
+    date_label = hier.strftime("Édition du %d/%m/%Y")
 
     bruts = collecter_articles()
     synthese = generer_avec_ia(bruts, date_label)
