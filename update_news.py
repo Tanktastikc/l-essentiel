@@ -21,13 +21,30 @@ FLUX_RSS = {
         "https://www.numerama.com/feed/",
         "https://www.francetvinfo.fr/internet.rss",
     ],
+    "Intelligence Artificielle": [
+        "https://www.actuia.com/feed/",
+        "https://www.numerama.com/tech/intelligence-artificielle/feed/",
+    ],
+    "Sciences & Espace": [
+        "https://www.futura-sciences.com/rss/actualites.xml",
+        "https://www.sciencesetavenir.fr/rss.xml",
+    ],
+    "Jeux Vidéo & Pop Culture": [
+        "https://www.jeuxvideo.com/rss/rss.xml",
+        "https://fr.ign.com/feed.xml",
+    ],
+    "Musique & Sorties": [
+        "https://www.franceinfo.fr/culture/musique.rss",
+        "https://www.booska-p.com/feed/",
+        "https://www.lemonde.fr/musiques/rss_full.xml",
+    ],
     "Sport": [
         "https://www.francetvinfo.fr/sports.rss",
         "https://dwh.lequipe.fr/api/edito/rss?path=/Tous-sports",
     ],
     "Culture": [
         "https://www.francetvinfo.fr/culture.rss",
-        "https://www.futura-sciences.com/rss/actualites.xml",
+        "https://www.lemonde.fr/culture/rss_full.xml",
     ],
 }
 
