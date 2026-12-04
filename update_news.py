@@ -118,7 +118,7 @@ def main():
 
     editions = [ed for ed in contenu.get("editions", []) if ed.get("date") != date_str]
     editions.insert(0, edition)
-    contenu["editions"] = editions[:30]
+    contenu["editions"] = editions[:365]
 
     with open("editions.json", "w", encoding="utf-8") as f:
         json.dump(contenu, f, ensure_ascii=False, indent=2)
