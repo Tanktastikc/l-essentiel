@@ -1,0 +1,16 @@
+{
+  "name": "Les infos d'hier",
+  "short_name": "Infos d'hier",
+  "description": "L'essentiel de l'actualité quotidienne en un coup d'œil",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#c8401e",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c8401e'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Georgia,serif' font-weight='bold' fill='%23faf8f4' text-anchor='middle'%3EIH%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
