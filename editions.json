@@ -1156,6 +1156,14 @@
         "sport": [
           [
             "Sport",
+            "Le PSG se promène à Toulouse et enchaîne un dixième succès en Ligue 1",
+            "Le champion de France en titre a offert une nouvelle fois un visage séduisant et pourrait prendre le large au classement.",
+            "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "Sport",
             "Deux ans après sa terrible chute, Cyprien Sarrazin se fait peur pour son retour et abandonne la descente de Beaver Creek",
             "Le skieur français de 32 ans a effectué son retour à la compétition, vendredi, aux Etats-Unis, sur la première descente de la saison de Coupe du monde, qu'il n'a pas terminé, après avoir évité de peu la chute.",
             "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html#xtor=RSS-3-%5Bsports%5D",
@@ -1185,17 +1193,17 @@
             "https://www.franceinfo.fr/tour-de-france/un-sprint-pour-le-maillot-jaune-puis-des-terrains-vallonnes-et-des-chemins-blancs-le-trace-des-premieres-etapes-du-tour-de-france-2028-devoile_8314743.html#xtor=RSS-3-%5Bsports%5D",
             "franceinfo- Sports",
             ""
-          ],
-          [
-            "Sport",
-            "Eric Perrot troisième du sprint remporté par le surprenant Norvégien Einar Hedegart lors de la 2e étape de Coupe du monde de biathlon",
-            "Le Français, avec une faute au tir, a réussi, vendredi, à décrocher un nouveau podium et partira à 19'' de la tête lors de la poursuite.",
-            "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/eric-perrot-troisieme-du-sprint-remporte-par-le-surprenant-norvegien-einar-hedegart-lors-de-la-2e-etape-de-coupe-du-monde-de-biathlon_8314521.html#xtor=RSS-3-%5Bsports%5D",
-            "franceinfo- Sports",
-            ""
           ]
         ],
         "culture": [
+          [
+            "Culture",
+            "Haute-Loire : ce petit village de 7 000 habitants est devenu une capitale mondiale de la pâtisserie",
+            "À Yssingeaux, en Haute-Loire, une école de pâtisserie attire chaque année des étudiants venus du monde entier. Installée dans cette petite commune de 7 000 habitants depuis plus de 40 ans, elle forme des professionnels et contribue aussi à dynamiser l'économie",
+            "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/haute-loire-ce-petit-village-de-7-000-habitants-est-devenu-une-capitale-mondiale-de-la-patisserie_8315418.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
           [
             "Culture",
             "L'Allemagne restitue à la Grèce des objets préhistoriques spoliés par les nazis",
@@ -1227,28 +1235,20 @@
             "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bculture%5D",
             "franceinfo- Culture",
             ""
-          ],
-          [
-            "Culture",
-            "Yssingeaux, petite commune rurale auvergnate, abrite la plus grande école de pâtisserie au monde",
-            "En Haute-Loire, Yssingeaux est surnommée la capitale internationale de la pâtisserie, car elle abrite la plus grande école du monde dédiée aux arts sucrés. Reportage dans les coulisses de cette institution qui, chaque année, forme plus de 1 500 pâtissiers venu",
-            "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/yssingeaux-petite-commune-rurale-auvergnate-abrite-la-plus-grande-ecole-de-patisserie-au-monde_8315022.html#xtor=RSS-3-%5Bculture%5D",
-            "franceinfo- Culture",
-            ""
           ]
         ],
         "retro": [
           [
             "Rétro",
-            "Archives de France",
-            "Consultez la prochaine édition IA pour l'événement historique du jour (avant 1970).",
-            "",
+            "Éphéméride — Histoire de France",
+            "Retrouvez les grands événements qui ont marqué l'histoire de France avant 1970 dans les archives du journal.",
+            "https://fr.wikipedia.org/wiki/Portail:Histoire_de_France",
             "Archives historiques",
-            ""
+            "Repère historique de France avant 1970."
           ]
         ]
       },
-      "footer": "Généré automatiquement le 04/12/2026 à 21:25 UTC."
+      "footer": "Généré automatiquement le 04/12/2026 à 21:46 UTC."
     }
   ]
 }
