@@ -152,7 +152,6 @@ def generer_avec_ia(bruts, date_str):
             },
             timeout=55,
         )
-        )
         rep.raise_for_status()
         data = json.loads(rep.json()["choices"][0]["message"]["content"])
         if "items" in data and data["items"]:
