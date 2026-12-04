@@ -61,6 +61,7 @@ SECTIONS_META = [
     {"id": "musique", "label": "Musique & Sorties", "icon": "🎵", "cls": "cult"},
     {"id": "sport", "label": "Sport", "icon": "⚽", "cls": "foot"},
     {"id": "culture", "label": "Culture", "icon": "🎭", "cls": "soc"},
+    {"id": "retro", "label": "Rétro", "icon": "🕰️", "cls": "soc"},
 ]
 
 LABEL_TO_ID = {s["label"]: s["id"] for s in SECTIONS_META}
@@ -103,11 +104,17 @@ def construire_secours(bruts):
         sid = LABEL_TO_ID.get(rub, rub.lower())
         items[sid] = [
             [rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""]
-            for a in arts[:4]
+            for a in arts[:6]
         ]
         summary[sid] = f"{len(items[sid])} actualités sélectionnées."
         if arts and len(top) < 3:
             top.append([sid, arts[0]["titre"]])
+
+    items["retro"] = [
+        ["Rétro", "Archives de France", "Consultez la prochaine édition IA pour l'événement historique du jour (avant 1970).", "", "Archives historiques", ""]
+    ]
+    summary["retro"] = "Éphéméride historique."
+
     return {
         "top": top,
         "summary": summary,
@@ -126,7 +133,7 @@ def generer_avec_ia(bruts, date_str):
         return construire_secours(bruts)
 
     condense = {
-        rub: [{"t": a["titre"], "r": a["resume"][:140], "u": a["lien"], "s": a["source"]} for a in arts[:4]]
+        rub: [{"t": a["titre"], "r": a["resume"][:140], "u": a["lien"], "s": a["source"]} for a in arts[:6]]
         for rub, arts in bruts.items()
     }
     prompt = (
@@ -135,6 +142,8 @@ def generer_avec_ia(bruts, date_str):
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
         "- 'summary': dict {id_section: resume_en_1_ligne}\n"
+        "Pour la section 'retro' (absente des brèves RSS), génère 1 seul élément relatant un événement historique important survenu en France à cette même date (ou période) impérativement avant 1970 : "
+        "['Rétro', 'Année — Titre', 'Résumé en 2 phrases.', '', 'Archives historiques', 'Pourquoi cet événement a marqué l’histoire'].\n"
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
         f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
