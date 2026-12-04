@@ -69,6 +69,259 @@
   ],
   "editions": [
     {
+      "date": "2026-12-03",
+      "label": "03/12/2026",
+      "top": [
+        "Un incendie sur un site nucléaire en Russie",
+        "Qui est cette momie trouvée dans un glacier suisse ?",
+        "Christine Lagarde élue présidente du Forum économique mondial"
+      ],
+      "sections": [
+        {
+          "name": "Monde",
+          "items": [
+            {
+              "title": "Un incendie sur un site nucléaire en Russie",
+              "summary": "Un site nucléaire a été touché par un incendie, jeudi 3 décembre dans la soirée, à Sarov (Russie), une ville fermée et secrète qui abrite depuis 1946 le plus grand centre de recherche sur les armes nucléaires du pays. Cinq employés ont perdu la vie",
+              "source": "franceinfo- Monde",
+              "url": "https://www.franceinfo.fr/monde/russie/un-incendie-sur-un-site-nucleaire-en-russie_8315172.html#xtor=RSS-3-%5Bmonde%5D",
+              "tag": "Monde"
+            },
+            {
+              "title": "Russie, la stratégie de l'escalade",
+              "summary": "Que cherche Vladimir Poutine en multipliant les frappes en plein jour sur Kiev et en ciblant directement les civils ? Cette escalade inquiète aussi les Européens. Après la résidence de l’ambassadeur britannique, c’est l’ambassade d'Allemagne qui a été endommagée. Le Kremlin veut-",
+              "source": "franceinfo- Monde",
+              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-la-strategie-de-l-escalade_8314272.html#xtor=RSS-3-%5Bmonde%5D",
+              "tag": "Monde"
+            },
+            {
+              "title": "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède",
+              "summary": "L'universitaire de 49 ans, qui devait tenir vendredi une conférence à l'université Paris 1 Panthéon-Sorbonne, est \"interdit de séjour sur le territoire national\", a précisé le ministre de l'Intérieur.",
+              "source": "franceinfo- Monde",
+              "url": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html#xtor=RSS-3-%5Bmonde%5D",
+              "tag": "Monde"
+            },
+            {
+              "title": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+              "summary": "La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou. Selon les informations de franceinfo, il s'agit bien d'une opération d'ingérence numé",
+              "source": "franceinfo- Monde",
+              "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html#xtor=RSS-3-%5Bmonde%5D",
+              "tag": "Monde"
+            },
+            {
+              "title": "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
+              "summary": "Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne raconte comment Spotify a, par inadvertance, mis en relation des utilisateurs étrange",
+              "source": "franceinfo- Monde",
+              "url": "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html#xtor=RSS-3-%5Bmonde%5D",
+              "tag": "Monde"
+            }
+          ]
+        },
+        {
+          "name": "France",
+          "items": [
+            {
+              "title": "Qui est cette momie trouvée dans un glacier suisse ?",
+              "summary": "Un corps momifié et des indices. Un bout sac, des habits, des pièces de monnaie. \nLa police suisse a lancé un appel à témoins après la découverte sur un glacier du corps d’un homme mort depuis presque un siècle.",
+              "source": "franceinfo- France",
+              "url": "https://www.franceinfo.fr/hautes-alpes/qui-est-cette-momie-trouvee-dans-un-glacier-suisse_8315256.html#xtor=RSS-3-%5Bfrance%5D",
+              "tag": "France"
+            },
+            {
+              "title": "\"On a eu un sous-investissement en cybersécurité pendant des années\", explique un spécialiste après le piratage du CHU de Bordeaux",
+              "summary": "Les données de plus de quatre millions de patients ont été piratées le 23 novembre 2026. Gérôme Billois précise que ces attaques permettent aux voleurs de gagner de l'argent de plusieurs manières. Il donne également des conseils pour se protéger des escroqueries.",
+              "source": "franceinfo- France",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-%5Bfrance%5D",
+              "tag": "France"
+            },
+            {
+              "title": "\"C'est la plus belle vue de toute la Provence\" : citadelle, falaises et agneau d'exception… À la découverte de Sisteron",
+              "summary": "Dominée par sa citadelle et son impressionnant rocher de la Baume, Sisteron révèle ses ruelles médiévales, ses paysages alpins et ses traditions d'élevage ovin. Située dans les Alpes-de-Haute-Provence, la ville séduit aussi les visiteurs grâce au goût de son célèbre agneau Label",
+              "source": "franceinfo- France",
+              "url": "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bfrance%5D",
+              "tag": "France"
+            },
+            {
+              "title": "Yssingeaux, petite commune rurale auvergnate, abrite la plus grande école de pâtisserie au monde",
+              "summary": "En Haute-Loire, Yssingeaux est surnommée la capitale internationale de la pâtisserie, car elle abrite la plus grande école du monde dédiée aux arts sucrés. Reportage dans les coulisses de cette institution qui, chaque année, forme plus de 1 500 pâtissiers venus de plus de 60 pays",
+              "source": "franceinfo- France",
+              "url": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/yssingeaux-petite-commune-rurale-auvergnate-abrite-la-plus-grande-ecole-de-patisserie-au-monde_8315022.html#xtor=RSS-3-%5Bfrance%5D",
+              "tag": "France"
+            },
+            {
+              "title": "Jordan Bardella chahuté en Guadeloupe",
+              "summary": "Jordan Bardella pris à partie et hué par des manifestants et des collectifs locaux hostiles à sa venue à son arrivée en Guadeloupe. Le président du Rassemblement national annonce vouloir engager des poursuites judiciaires.",
+              "source": "franceinfo- France",
+              "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-chahute-en-guadeloupe_8314953.html#xtor=RSS-3-%5Bfrance%5D",
+              "tag": "France"
+            }
+          ]
+        },
+        {
+          "name": "Economie",
+          "items": [
+            {
+              "title": "Christine Lagarde élue présidente du Forum économique mondial",
+              "summary": "Le conseil d'administration a voté à l'unanimité en sa faveur pour lui proposer de prendre la présidence de l'organisation, a affirmé le Forum économique mondial.",
+              "source": "franceinfo- Éco / Conso",
+              "url": "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html#xtor=RSS-3-%5Beconomie%5D",
+              "tag": "Economie"
+            },
+            {
+              "title": "\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan",
+              "summary": "Jean-Charles Samuelian-Werve, cofondateur et directeur général d'Alan, était l'invité de franceinfo le vendredi 4 décembre.",
+              "source": "franceinfo- Éco / Conso",
+              "url": "https://www.franceinfo.fr/replay-radio/l-interview-eco/l-intelligence-artificielle-c-est-la-cle-pour-ameliorer-le-service-affirme-le-cofondateur-du-neo-assureur-alan_8290889.html#xtor=RSS-3-%5Beconomie%5D",
+              "tag": "Economie"
+            },
+            {
+              "title": "Paris : les émeutes de l'automne ont-elles refroidi les touristes étrangers pour Noël ?",
+              "summary": "Après les émeutes et les pillages qui ont marqué plusieurs samedis d'octobre et novembre, les professionnels du tourisme parisien constatent un recul des réservations. Hôteliers et restaurateurs tentent désormais de rassurer les visiteurs à l'approche des fêtes.",
+              "source": "franceinfo- Éco / Conso",
+              "url": "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html#xtor=RSS-3-%5Beconomie%5D",
+              "tag": "Economie"
+            },
+            {
+              "title": "\"On dirait un mini-TGV\" : les nouveaux trains Oxygène dévoilés par la SNCF",
+              "summary": "Révélées ce vendredi 4 décembre à Limoges, les nouvelles rames Oxygène de la SNCF doivent remplacer les vieux trains Corail sur les lignes Paris-Orléans-Limoges-Toulouse et Paris-Clermont. Plus modernes et mieux équipées, elles accueilleront leurs premiers voyageurs dès l'été pro",
+              "source": "franceinfo- Éco / Conso",
+              "url": "https://www.franceinfo.fr/economie/transports/sncf/on-dirait-un-mini-tgv-les-nouveaux-trains-oxygene-devoiles-par-la-sncf_8314923.html#xtor=RSS-3-%5Beconomie%5D",
+              "tag": "Economie"
+            },
+            {
+              "title": "\"On avait 100 tonnes par semaine, aujourd'hui, on en a zéro\" : l'aéroport de Vatry, dans la Marne, va cesser son activité de fret, mise à mal par la taxe sur les petits colis",
+              "summary": "Dans la Marne, c'est une fermeture qui pourrait affecter l'économie locale : la fin de l'aéroport de Vatry, principalement consacré au fret. Il a vu son activité chuter, notamment après l'entrée en vigueur de la taxe sur les petits colis en provenance de Chine.",
+              "source": "franceinfo- Éco / Conso",
+              "url": "https://www.franceinfo.fr/economie/on-avait-100-tonnes-par-semaine-aujourd-hui-on-en-a-zero-l-aeroport-de-vatry-dans-la-marne-va-cesser-son-activite-de-fret-mise-a-mal-par-la-taxe-sur-les-petits-colis_8314905.html#xtor=RSS-3-%5Beconomie%5D",
+              "tag": "Economie"
+            }
+          ]
+        },
+        {
+          "name": "Tech",
+          "items": [
+            {
+              "title": "En attendant Avengers: Doomsday, on vous résume le tout premier film Avengers",
+              "summary": "Le 16 décembre 2026, les Avengers feront leur grand retour au cinéma dans Avengers: Doomsday. Pour ce quatrième jour de notre calendrier de l'Avent consacré aux films à voir avant la sortie du prochain Marvel, place au tout premier film Avengers.",
+              "source": "Numerama",
+              "url": "https://www.numerama.com/pop-culture/2392317-en-attendant-avengers-doomsday-on-vous-resume-le-tout-premier-film-avengers.html",
+              "tag": "Tech"
+            },
+            {
+              "title": "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
+              "summary": "Intermarché prépare le retour de son loup « mal-aimé ». Une nouvelle publicité est attendue. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce défectueuse, la peluche ne sera pas livrée avant Noël 2026. Il",
+              "source": "Numerama",
+              "url": "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
+              "tag": "Tech"
+            },
+            {
+              "title": "La Lenovo Legion Go S revient à un super prix grâce à une promotion, à temps pour Noël",
+              "summary": "[Deal du jour] Juste après le Black Friday, PC Componentes fait passer la Lenovo Legion Go S à 552,21 €. Cette console portable tourne sous SteamOS, le système du Steam Deck, et vous permet d'emporter votre bibliothèque Steam partout.",
+              "source": "Numerama",
+              "url": "https://www.numerama.com/tech/2392389-la-lenovo-legion-go-s-revient-a-un-super-prix-grace-a-une-promotion-a-temps-pour-noel.html",
+              "tag": "Tech"
+            },
+            {
+              "title": "Ne vous laissez pas avoir par les réseaux sociaux : vous pourrez faire des virements à Noël",
+              "summary": "Comme tous les ans, des titres alarmistes annoncent des virements bancaires « impossibles » pendant les fêtes. La fermeture du système européen ne dure pourtant que trois jours à Noël, soit un simple week-end prolongé, et ne concerne pas les virements instantanés ou Wero.",
+              "source": "Numerama",
+              "url": "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html",
+              "tag": "Tech"
+            },
+            {
+              "title": "Pourquoi BYD s’intéresse à un second terrain en France ?",
+              "summary": "Quelques jours après avoir confirmé ses discussions pour reprendre l’usine d’Hambach en Moselle, le patron de BYD a été aperçu arpentant un terrain de 150 hectares à Rivesaltes, près de Perpignan. BYD y envisage une usine de batteries.",
+              "source": "Numerama",
+              "url": "https://www.numerama.com/vroom/2392473-pourquoi-byd-sinteresse-a-un-second-terrain-en-france.html",
+              "tag": "Tech"
+            }
+          ]
+        },
+        {
+          "name": "Sport",
+          "items": [
+            {
+              "title": "\"Pour moi, la critique, c'est 20% de ce que j'ai vécu\", confie Edgar Grospiron, trois mois après son départ du Cojop Alpes 2030",
+              "summary": "Trois mois après avoir quitté la présidence du Comité d'organisation des Jeux olympiques et paralympiques (Cojop) des Alpes 2030, Edgar Grospiron s'est confié à France Télévisions sur ces 18 mois de présidence, et sur les critiques dont il a été l'objet. \"Mon souci a toujours été",
+              "source": "franceinfo- Sports",
+              "url": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/pour-moi-la-critique-c-est-20-de-ce-que-j-ai-vecu-confie-edgar-grospiron-trois-mois-apres-son-depart-du-cojop-alpes-2030_8315154.html#xtor=RSS-3-%5Bsports%5D",
+              "tag": "Sport"
+            },
+            {
+              "title": "Les épreuves de ski de bosses, saut acrobatique et big air des JO 2030 relocalisées pour \"raisons environnementales\"",
+              "summary": "Ces disciplines devaient avoir initialement lieu sur la piste de la Casse du bœuf, mais des expertises ont pointé les conséquences sur la faune et la flore locales rendant incompatibles la tenue de ces événements.",
+              "source": "franceinfo- Sports",
+              "url": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/les-epreuves-de-ski-de-bosses-saut-acrobatique-et-big-air-des-jo-2030-relocalisees-pour-raisons-environnementales_8315037.html#xtor=RSS-3-%5Bsports%5D",
+              "tag": "Sport"
+            },
+            {
+              "title": "Un sprint pour le maillot jaune, puis des terrains vallonnés et des chemins blancs… Le tracé des premières étapes du Tour de France 2028 dévoilé",
+              "summary": "Sept mois après l'annonce du Grand Départ de Reims, les organisateurs de la Grande Boucle ont levé le rideau sur le programme des quatre premiers jours de course, vendredi.",
+              "source": "franceinfo- Sports",
+              "url": "https://www.franceinfo.fr/tour-de-france/un-sprint-pour-le-maillot-jaune-puis-des-terrains-vallonnes-et-des-chemins-blancs-le-trace-des-premieres-etapes-du-tour-de-france-2028-devoile_8314743.html#xtor=RSS-3-%5Bsports%5D",
+              "tag": "Sport"
+            },
+            {
+              "title": "Eric Perrot troisième du sprint remporté par le surprenant Norvégien Einar Hedegart lors de la 2e étape de Coupe du monde de biathlon",
+              "summary": "Le Français, avec une faute au tir, a réussi, vendredi, à décrocher un nouveau podium et partira à 19'' de la tête lors de la poursuite.",
+              "source": "franceinfo- Sports",
+              "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/eric-perrot-troisieme-du-sprint-remporte-par-le-surprenant-norvegien-einar-hedegart-lors-de-la-2e-etape-de-coupe-du-monde-de-biathlon_8314521.html#xtor=RSS-3-%5Bsports%5D",
+              "tag": "Sport"
+            },
+            {
+              "title": "L'incroyable nouveau record du monde de Léon Marchand à Pékin",
+              "summary": "Après avoir battu le record du monde du 4x200 m 4 nages, et du 200 m papillon, Léon Marchand a battu celui du 200 m nage libre, vendredi, à Pékin (Chine), lors des championnats du monde en petit bassin. Au départ du relais français sur le 4x200 nage libre, le Français a fini sa c",
+              "source": "franceinfo- Sports",
+              "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-bat-son-troisieme-record-du-monde-a-pekin_8314740.html#xtor=RSS-3-%5Bsports%5D",
+              "tag": "Sport"
+            }
+          ]
+        },
+        {
+          "name": "Culture",
+          "items": [
+            {
+              "title": "L'Allemagne restitue à la Grèce des objets préhistoriques spoliés par les nazis",
+              "summary": "Plus de 8 000 objets archéologiques provenant de fouilles avaient été emportés en Allemagne en 1941.",
+              "source": "franceinfo- Culture",
+              "url": "https://www.franceinfo.fr/culture/patrimoine/l-allemagne-restitue-a-la-grece-des-objets-prehistoriques-spolies-par-les-nazis_8315124.html#xtor=RSS-3-%5Bculture%5D",
+              "tag": "Culture"
+            },
+            {
+              "title": "\"Devenir Loup\" : le chanteur et musicien rochelais Mathieu Lescop signe un premier roman très personnel, au style fantastique et cinématographique",
+              "summary": "Le héros du livre souffre d'un trouble psychiatrique méconnu : la lycanthropie. Les personnes atteintes se croient transformées en loup, le fameux loup-garou des mythes et légendes. Un roman original, musical et intime.",
+              "source": "franceinfo- Culture",
+              "url": "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html#xtor=RSS-3-%5Bculture%5D",
+              "tag": "Culture"
+            },
+            {
+              "title": "On vous explique la trend du “jumeau musical” lancée par Spotify",
+              "summary": "Spotify a dévoilé son “Wrapped 2026” et son lot de nouveautés, mercredi 2 décembre. Parmi elles, “l’audio twin” : une fonctionnalité qui vous associe, de façon anonyme, à un autre auditeur quelque part dans le monde, qui partage vos goûts musicaux. De quoi piquer la curiosité des",
+              "source": "franceinfo- Culture",
+              "url": "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html#xtor=RSS-3-%5Bculture%5D",
+              "tag": "Culture"
+            },
+            {
+              "title": "\"C'est la plus belle vue de toute la Provence\" : citadelle, falaises et agneau d'exception… À la découverte de Sisteron",
+              "summary": "Dominée par sa citadelle et son impressionnant rocher de la Baume, Sisteron révèle ses ruelles médiévales, ses paysages alpins et ses traditions d'élevage ovin. Située dans les Alpes-de-Haute-Provence, la ville séduit aussi les visiteurs grâce au goût de son célèbre agneau Label",
+              "source": "franceinfo- Culture",
+              "url": "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bculture%5D",
+              "tag": "Culture"
+            },
+            {
+              "title": "Yssingeaux, petite commune rurale auvergnate, abrite la plus grande école de pâtisserie au monde",
+              "summary": "En Haute-Loire, Yssingeaux est surnommée la capitale internationale de la pâtisserie, car elle abrite la plus grande école du monde dédiée aux arts sucrés. Reportage dans les coulisses de cette institution qui, chaque année, forme plus de 1 500 pâtissiers venus de plus de 60 pays",
+              "source": "franceinfo- Culture",
+              "url": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/yssingeaux-petite-commune-rurale-auvergnate-abrite-la-plus-grande-ecole-de-patisserie-au-monde_8315022.html#xtor=RSS-3-%5Bculture%5D",
+              "tag": "Culture"
+            }
+          ]
+        }
+      ],
+      "figures": [],
+      "micro": []
+    },
+    {
       "id": "2026-12-03",
       "date": "Actualités du jeudi 3 décembre 2026",
       "footer": "Actualités du jeudi 3 décembre 2026 (le vote du PLFSS en commission date du mercredi 2, rapporté le 3). Chaque carte renvoie à sa source ; résultat de football : données SportRadar.",
