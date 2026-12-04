@@ -59,6 +59,12 @@
       "label": "Culture",
       "icon": "🎭",
       "cls": "soc"
+    },
+    {
+      "id": "retro",
+      "label": "Rétro",
+      "icon": "🕰️",
+      "cls": "soc"
     }
   ],
   "editions": [
@@ -769,12 +775,12 @@
       "figures": [
         {
           "l": "Rubriques",
-          "v": "10",
+          "v": "11",
           "c": "intl"
         },
         {
           "l": "Articles",
-          "v": "40",
+          "v": "51",
           "c": "fin"
         },
         {
@@ -790,7 +796,7 @@
         ],
         [
           "france",
-          "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds"
+          "Jordan Bardella bloqué par des manifestants en Guadeloupe"
         ],
         [
           "economie",
@@ -798,16 +804,17 @@
         ]
       ],
       "summary": {
-        "monde": "4 actualités sélectionnées.",
-        "france": "4 actualités sélectionnées.",
-        "economie": "4 actualités sélectionnées.",
-        "tech": "4 actualités sélectionnées.",
-        "ia": "4 actualités sélectionnées.",
-        "sciences": "4 actualités sélectionnées.",
-        "jv": "4 actualités sélectionnées.",
-        "musique": "4 actualités sélectionnées.",
-        "sport": "4 actualités sélectionnées.",
-        "culture": "4 actualités sélectionnées."
+        "monde": "5 actualités sélectionnées.",
+        "france": "5 actualités sélectionnées.",
+        "economie": "5 actualités sélectionnées.",
+        "tech": "5 actualités sélectionnées.",
+        "ia": "5 actualités sélectionnées.",
+        "sciences": "5 actualités sélectionnées.",
+        "jv": "5 actualités sélectionnées.",
+        "musique": "5 actualités sélectionnées.",
+        "sport": "5 actualités sélectionnées.",
+        "culture": "5 actualités sélectionnées.",
+        "retro": "Éphéméride historique."
       },
       "items": {
         "monde": [
@@ -842,9 +849,25 @@
             "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D",
             "franceinfo- Monde",
             ""
+          ],
+          [
+            "Monde",
+            "Russie : une explosion suivie d'un incendie fait cinq morts sur un site nucléaire",
+            "Une explosion a fait cinq morts et provoqué un incendie, dans la nuit du jeudi 3 au vendredi 4 décembre, à 400 km de Moscou, dans un centre de munitions du site nucléaire de Sarov.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-une-explosion-suivie-d-un-incendie-fait-cinq-morts-sur-un-site-nucleaire_8315328.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
           ]
         ],
         "france": [
+          [
+            "France",
+            "Jordan Bardella bloqué par des manifestants en Guadeloupe",
+            "En déplacement en Guadeloupe, Jordan Bardella a vu son convoi bloqué pendant près de 45 minutes par des manifestants, jeudi 3 décembre. Après des échauffourées devant les locaux de Guadeloupe La 1ère, le président du RN envisage de porter plainte.",
+            "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
           [
             "France",
             "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
@@ -910,6 +933,14 @@
             "https://www.franceinfo.fr/replay-radio/l-interview-eco/l-intelligence-artificielle-c-est-la-cle-pour-ameliorer-le-service-affirme-le-cofondateur-du-neo-assureur-alan_8290889.html#xtor=RSS-3-%5Beconomie%5D",
             "franceinfo- Éco / Conso",
             ""
+          ],
+          [
+            "Économie",
+            "Paris : les émeutes de l'automne ont-elles refroidi les touristes étrangers pour Noël ?",
+            "Après les émeutes et les pillages qui ont marqué plusieurs samedis d'octobre et novembre, les professionnels du tourisme parisien constatent un recul des réservations. Hôteliers et restaurateurs tentent désormais de rassurer les visiteurs à l'approche des fête",
+            "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
           ]
         ],
         "tech": [
@@ -942,6 +973,14 @@
             "Ne vous laissez pas avoir par les réseaux sociaux : vous pourrez faire des virements à Noël",
             "Comme tous les ans, des titres alarmistes annoncent des virements bancaires « impossibles » pendant les fêtes. La fermeture du système européen ne dure pourtant que trois jours à Noël, soit un simple week-end prolongé, et ne concerne pas les virements instanta",
             "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Pourquoi BYD s’intéresse à un second terrain en France ?",
+            "Quelques jours après avoir confirmé ses discussions pour reprendre l’usine d’Hambach en Moselle, le patron de BYD a été aperçu arpentant un terrain de 150 hectares à Rivesaltes, près de Perpignan. BYD y envisage une usine de batteries.",
+            "https://www.numerama.com/vroom/2392473-pourquoi-byd-sinteresse-a-un-second-terrain-en-france.html",
             "Numerama",
             ""
           ]
@@ -978,6 +1017,14 @@
             "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
             "ActuIA",
             ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+            "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits, l'ingénierie et la vente. Le groupe dit n'avoir pris aucune décision sur d'autres mesures. En octobre, il fais",
+            "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+            "ActuIA",
+            ""
           ]
         ],
         "sciences": [
@@ -1010,6 +1057,14 @@
             "Nous avons vécu une année climatique hors norme en France : le bilan de Météo-France révèle à quel point 2026 sort de tous nos repères",
             "Des sols gorgés d’eau en février, à une sécheresse extrême jusqu’à l’automne, en passant par des canicules interminables et des incendies records… mais aussi, un soleil qui a brillé plus que jamais ! Découvrez les chiffres météo les plus fous de 2026.",
             "https://www.futura-sciences.com/planete/actualites/meteo-nous-avons-vecu-annee-climatique-hors-norme-france-bilan-meteo-france-revele-point-2026-sort-tous-nos-reperes-139918/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Un géant chinois de l’armement dévoile ses robots humanoïdes de combat et ses « loups » mécaniques : la démonstration a de quoi inquiéter",
+            "« Ce n’est pas notre guerre, mais celle des robots. » C’est peut-être ce que l’on entendra d’ici quelques années, lorsque des robots humanoïdes soldats accompagnés d’une meute de drones et d’autres robots prendront des positions sur les champs de bataille du f",
+            "https://www.futura-sciences.com/tech/actualites/guerre-futur-geant-chinois-armement-devoile-robots-humanoides-combat-loups-mecaniques-demonstration-inquieter-139909/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ]
@@ -1046,6 +1101,14 @@
             "https://www.jeuxvideo.com/news/2118669/de-la-prison-pour-le-joueur-a-l-origine-du-portage-pc-de-gta-6-le-plus-ambitieux.htm",
             "JeuxVideo.com",
             ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Soluce Chapitre 5 GTA 6 : Liste des missions, comment les finir ?",
+            "Il est temps de dire au revoir à Jason et Lucia, avec la fin de notre soluce de l'histoire de GTA VI. Un grand jeu, mais comme toutes les bonnes choses ont une fin, il est temps de voir quelle conclusion est réservée à notre couple de malfrats.",
+            "https://www.jeuxvideo.com/news/2118909/soluce-chapitre-5-gta-6-liste-des-missions-comment-les-finir.htm",
+            "JeuxVideo.com",
+            ""
           ]
         ],
         "musique": [
@@ -1078,6 +1141,14 @@
             "Comment trouver ton sosie Spotify",
             "Ton Wrapped 2026, ton récap musical est dispo ! Spotify y a ajouté une nouvelle fonctionnalité : savoir d'où vient ton sosie musical. Mais les réseaux ont voulu que tu puisses vraiment retrouver la personne... #actu #spotify #spotifywrapped",
             "https://www.franceinfo.fr/culture/musique/comment-trouver-ton-sosie-spotify_8314419.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "\"20h30 le dimanche\". Avec Étienne Daho et Leïla Bekhti",
+            "Des personnalités et des citoyens se confient à Laurent Delahousse après le journal de 20 heures sur France 2 : \"story\", entretien, rencontre(s)...",
+            "https://www.franceinfo.fr/replay-magazine/france-2/19h-le-dimanche/20h30-le-dimanche-avec-etienne-daho-et-leila-bekhti_8307690.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
             "franceinfo- Musique",
             ""
           ]
@@ -1114,6 +1185,14 @@
             "https://www.franceinfo.fr/tour-de-france/un-sprint-pour-le-maillot-jaune-puis-des-terrains-vallonnes-et-des-chemins-blancs-le-trace-des-premieres-etapes-du-tour-de-france-2028-devoile_8314743.html#xtor=RSS-3-%5Bsports%5D",
             "franceinfo- Sports",
             ""
+          ],
+          [
+            "Sport",
+            "Eric Perrot troisième du sprint remporté par le surprenant Norvégien Einar Hedegart lors de la 2e étape de Coupe du monde de biathlon",
+            "Le Français, avec une faute au tir, a réussi, vendredi, à décrocher un nouveau podium et partira à 19'' de la tête lors de la poursuite.",
+            "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/eric-perrot-troisieme-du-sprint-remporte-par-le-surprenant-norvegien-einar-hedegart-lors-de-la-2e-etape-de-coupe-du-monde-de-biathlon_8314521.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
           ]
         ],
         "culture": [
@@ -1148,10 +1227,28 @@
             "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bculture%5D",
             "franceinfo- Culture",
             ""
+          ],
+          [
+            "Culture",
+            "Yssingeaux, petite commune rurale auvergnate, abrite la plus grande école de pâtisserie au monde",
+            "En Haute-Loire, Yssingeaux est surnommée la capitale internationale de la pâtisserie, car elle abrite la plus grande école du monde dédiée aux arts sucrés. Reportage dans les coulisses de cette institution qui, chaque année, forme plus de 1 500 pâtissiers venu",
+            "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/yssingeaux-petite-commune-rurale-auvergnate-abrite-la-plus-grande-ecole-de-patisserie-au-monde_8315022.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "Archives de France",
+            "Consultez la prochaine édition IA pour l'événement historique du jour (avant 1970).",
+            "",
+            "Archives historiques",
+            ""
           ]
         ]
       },
-      "footer": "Généré automatiquement le 04/12/2026 à 21:02 UTC."
+      "footer": "Généré automatiquement le 04/12/2026 à 21:25 UTC."
     }
   ]
 }
