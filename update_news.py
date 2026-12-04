@@ -215,7 +215,7 @@ def main():
     maintenant = datetime.datetime.now(datetime.timezone.utc)
     hier = maintenant - datetime.timedelta(days=1)
     date_id = maintenant.strftime("%Y-%m-%d")
-    date_label = hier.strftime("Édition du %d/%m/%Y")
+    date_label = maintenant.strftime("Édition du %d/%m/%Y")
 
     bruts = collecter_articles()
     synthese = generer_avec_ia(bruts, date_label)
