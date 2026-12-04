@@ -765,7 +765,7 @@
     },
     {
       "id": "2026-12-04",
-      "date": "Édition du 03/12/2026",
+      "date": "Édition du 04/12/2026",
       "figures": [
         {
           "l": "Rubriques",
@@ -786,15 +786,15 @@
       "top": [
         [
           "monde",
-          "Incendie dans un site nucléaire en Russie"
+          "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique"
         ],
         [
           "france",
-          "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou"
+          "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds"
         ],
         [
           "economie",
-          "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027"
+          "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds"
         ]
       ],
       "summary": {
@@ -811,6 +811,14 @@
       },
       "items": {
         "monde": [
+          [
+            "Monde",
+            "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+            "Des médias pros russes diffusent une prétendue conversation entre Emmanuel Macron et Andy Burnham, dans laquelle le président français souhaiterait prolonger la guerre en Ukraine. Paris et Londres dénoncent un faux document après la convocation de leurs représ",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
           [
             "Monde",
             "Incendie dans un site nucléaire en Russie",
@@ -834,17 +842,25 @@
             "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison_8315325.html#xtor=RSS-3-%5Bmonde%5D",
             "franceinfo- Monde",
             ""
-          ],
-          [
-            "Monde",
-            "Russie : une explosion suivie d'un incendie fait cinq morts sur un site nucléaire",
-            "Une explosion a fait cinq morts et provoqué un incendie, dans la nuit du jeudi 3 au vendredi 4 décembre, à 400 km de Moscou, dans un centre de munitions du site nucléaire de Sarov.",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/russie-une-explosion-suivie-d-un-incendie-fait-cinq-morts-sur-un-site-nucleaire_8315328.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
           ]
         ],
         "france": [
+          [
+            "France",
+            "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
+            "A quoi peut ressembler la vie d’un habitant d’une commune traversée par un poids lourd toutes les cinq minutes ? A Saint-Sulpice-sur-Lèze, en Haute-Garonne, 350 camions circulent dans le centre-ville chaque jour alors qu’un panneau leur en interdit l’accès. La",
+            "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+            "Des médias pros russes diffusent une prétendue conversation entre Emmanuel Macron et Andy Burnham, dans laquelle le président français souhaiterait prolonger la guerre en Ukraine. Paris et Londres dénoncent un faux document après la convocation de leurs représ",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
           [
             "France",
             "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
@@ -860,25 +876,17 @@
             "https://www.franceinfo.fr/hautes-alpes/qui-est-cette-momie-trouvee-dans-un-glacier-suisse_8315256.html#xtor=RSS-3-%5Bfrance%5D",
             "franceinfo- France",
             ""
-          ],
-          [
-            "France",
-            "\"On a eu un sous-investissement en cybersécurité pendant des années\", explique un spécialiste après le piratage du CHU de Bordeaux",
-            "Les données de plus de quatre millions de patients ont été piratées le 23 novembre 2026. Gérôme Billois précise que ces attaques permettent aux voleurs de gagner de l'argent de plusieurs manières. Il donne également des conseils pour se protéger des escroqueri",
-            "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/on-a-eu-un-sous-investissement-en-cybersecurite-pendant-des-annees-explique-un-specialiste-apres-le-piratage-du-chu-de-bordeaux_8315175.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
-          ],
-          [
-            "France",
-            "\"C'est la plus belle vue de toute la Provence\" : citadelle, falaises et agneau d'exception… À la découverte de Sisteron",
-            "Dominée par sa citadelle et son impressionnant rocher de la Baume, Sisteron révèle ses ruelles médiévales, ses paysages alpins et ses traditions d'élevage ovin. Située dans les Alpes-de-Haute-Provence, la ville séduit aussi les visiteurs grâce au goût de son c",
-            "https://www.franceinfo.fr/culture/patrimoine/c-est-la-plus-belle-vue-de-toute-la-provence-citadelle-falaises-et-agneau-d-exception-a-la-decouverte-de-sisteron_8315019.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
           ]
         ],
         "economie": [
+          [
+            "Économie",
+            "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
+            "A quoi peut ressembler la vie d’un habitant d’une commune traversée par un poids lourd toutes les cinq minutes ? A Saint-Sulpice-sur-Lèze, en Haute-Garonne, 350 camions circulent dans le centre-ville chaque jour alors qu’un panneau leur en interdit l’accès. La",
+            "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
           [
             "Économie",
             "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
@@ -900,14 +908,6 @@
             "\"L'intelligence artificielle, c'est la clé\" pour améliorer le service, affirme le cofondateur du néo-assureur Alan",
             "Jean-Charles Samuelian-Werve, cofondateur et directeur général d'Alan, était l'invité de franceinfo le vendredi 4 décembre.",
             "https://www.franceinfo.fr/replay-radio/l-interview-eco/l-intelligence-artificielle-c-est-la-cle-pour-ameliorer-le-service-affirme-le-cofondateur-du-neo-assureur-alan_8290889.html#xtor=RSS-3-%5Beconomie%5D",
-            "franceinfo- Éco / Conso",
-            ""
-          ],
-          [
-            "Économie",
-            "Paris : les émeutes de l'automne ont-elles refroidi les touristes étrangers pour Noël ?",
-            "Après les émeutes et les pillages qui ont marqué plusieurs samedis d'octobre et novembre, les professionnels du tourisme parisien constatent un recul des réservations. Hôteliers et restaurateurs tentent désormais de rassurer les visiteurs à l'approche des fête",
-            "https://www.franceinfo.fr/economie/tourisme/paris-les-emeutes-de-l-automne-ont-elles-refroidi-les-touristes-etrangers-pour-noel_8314977.html#xtor=RSS-3-%5Beconomie%5D",
             "franceinfo- Éco / Conso",
             ""
           ]
@@ -983,6 +983,14 @@
         "sciences": [
           [
             "Sciences & Espace",
+            "Il y a quatre siècles et demi, une explosion d’étoile stupéfiait les astronomes. Aujourd'hui, ils la filment !",
+            "Plus de quatre siècles et demi après avoir illuminé le ciel terrestre, la supernova de Tycho continue de livrer ses secrets aux astrophysiciens. Grâce à des observations couvrant près de trente ans, une équipe d’astronomes a réalisé un film montrant l’expansio",
+            "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-quatre-siecles-demi-explosion-etoile-stupefiait-astronomes-aujourdhui-ils-filment-139869/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
             "Ils pensaient avoir réduit la pollution en installant des poêles à bois modernes : des capteurs révèlent ce qui se passe réellement dans leur salon",
             "L’installation d’un poêle à bois qualifié « haute performance » pour réaliser des économies d’énergies semble être un choix pertinent, tant pour l’environnement que pour l’air que vous respirez. Une étude britannique publiée le 1er juillet 2025 dans la revue S",
             "https://www.futura-sciences.com/maison/actualites/chauffage-bois-ils-pensaient-avoir-reduit-pollution-installant-poeles-bois-modernes-capteurs-revelent-ce-passe-reellement-leur-salon-139857/#xtor%3DRSS-8",
@@ -1004,17 +1012,25 @@
             "https://www.futura-sciences.com/planete/actualites/meteo-nous-avons-vecu-annee-climatique-hors-norme-france-bilan-meteo-france-revele-point-2026-sort-tous-nos-reperes-139918/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
-          ],
-          [
-            "Sciences & Espace",
-            "Un géant chinois de l’armement dévoile ses robots humanoïdes de combat et ses « loups » mécaniques : la démonstration a de quoi inquiéter",
-            "« Ce n’est pas notre guerre, mais celle des robots. » C’est peut-être ce que l’on entendra d’ici quelques années, lorsque des robots humanoïdes soldats accompagnés d’une meute de drones et d’autres robots prendront des positions sur les champs de bataille du f",
-            "https://www.futura-sciences.com/tech/actualites/guerre-futur-geant-chinois-armement-devoile-robots-humanoides-combat-loups-mecaniques-demonstration-inquieter-139909/#xtor%3DRSS-8",
-            "Les dernières actualités de Futu",
-            ""
           ]
         ],
         "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Nintendo : produire un jeu physique coûte 10 fois plus cher, les joueurs impactés",
+            "Collectionner ses jeux sur une étagère a toujours fait partie de l'ADN Nintendo. Sur la première Switch, glisser une petite cartouche dans la console et lancer sa partie sans attendre restait un plaisir simple, presque rassurant face à des concurrents déjà trè",
+            "https://www.jeuxvideo.com/news/2118925/nintendo-produire-un-jeu-physique-coute-10-fois-plus-cher-les-joueurs-impactes.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Mission principale GTA 6 : Liste complète des missions, comment finir tous les chapitres ?",
+            "Bienvenue sur notre soluce complète de l'histoire de GTA VI, le jeu événement de ces 10 dernières années si ce n'est plus. Ici nous faisons le répertoire de nos guides complets dédiés à chaque chapitre de l'histoire, avec des astuces et des aides de jeu pour l",
+            "https://www.jeuxvideo.com/news/2116101/tous-les-chapitres-gta-6-comment-finir-la-mission-principale-de-jason-et-lucia.htm",
+            "JeuxVideo.com",
+            ""
+          ],
           [
             "Jeux Vidéo & Pop Culture",
             "Bunker du Président Russo GTA 6 : Position, codes, comment terminer cette quête secrète pour débloquer le tank ?",
@@ -1028,22 +1044,6 @@
             "De la prison pour le joueur à l'origine du portage PC de GTA 6 le plus ambitieux",
             "Privés de GTA 6 à sa sortie sur consoles le 19 novembre, des internautes ont entrepris de porter eux-mêmes le jeu sur PC à l'aide de l'IA. Mais le créateur du projet le plus ambitieux, baptisé Leonida Legacy, a brutalement mis fin à l'aventure ce 3 décembre su",
             "https://www.jeuxvideo.com/news/2118669/de-la-prison-pour-le-joueur-a-l-origine-du-portage-pc-de-gta-6-le-plus-ambitieux.htm",
-            "JeuxVideo.com",
-            ""
-          ],
-          [
-            "Jeux Vidéo & Pop Culture",
-            "Soluce Chapitre 5 GTA 6 : Liste des missions, comment les finir ?",
-            "Il est temps de dire au revoir à Jason et Lucia, avec la fin de notre soluce de l'histoire de GTA VI. Un grand jeu, mais comme toutes les bonnes choses ont une fin, il est temps de voir quelle conclusion est réservée à notre couple de malfrats.",
-            "https://www.jeuxvideo.com/news/2118909/soluce-chapitre-5-gta-6-liste-des-missions-comment-les-finir.htm",
-            "JeuxVideo.com",
-            ""
-          ],
-          [
-            "Jeux Vidéo & Pop Culture",
-            "GTA 6 : Top 5 des plus beaux endroits de Leonida !",
-            "L'atmosphère ensoleillée et sauvage de l'État de Leonida sublime chaque grande virée dans le jeu vidéo très attendu GTA 6.",
-            "https://www.jeuxvideo.com/videos/chroniques/2118764/gta-6-top-5-des-plus-beaux-endroits-de-leonida.htm",
             "JeuxVideo.com",
             ""
           ]
@@ -1151,7 +1151,7 @@
           ]
         ]
       },
-      "footer": "Généré automatiquement le 04/12/2026 à 20:06 UTC."
+      "footer": "Généré automatiquement le 04/12/2026 à 21:02 UTC."
     }
   ]
 }
