@@ -1,132 +1,128 @@
 import json
 import os
-import re
-from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
-from google import genai
-from google.genai import types
+from datetime import datetime, timedelta, timezone
+import feedparser
+import requests
 
-JOURS_FR = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
-MOIS_FR = [
-    "", "janvier", "février", "mars", "avril", "mai", "juin",
-    "juillet", "août", "septembre", "octobre", "novembre", "décembre"
-]
+FLUX_RSS = {
+    "Monde": [
+        "https://www.francetvinfo.fr/monde.rss",
+        "https://www.lemonde.fr/international/rss_full.xml",
+    ],
+    "France": [
+        "https://www.francetvinfo.fr/france.rss",
+        "https://www.lemonde.fr/politique/rss_full.xml",
+    ],
+    "Economie": [
+        "https://www.francetvinfo.fr/economie.rss",
+        "https://www.lemonde.fr/economie/rss_full.xml",
+    ],
+    "Tech": [
+        "https://www.numerama.com/feed/",
+        "https://www.francetvinfo.fr/internet.rss",
+    ],
+    "Sport": [
+        "https://www.francetvinfo.fr/sports.rss",
+        "https://dwh.lequipe.fr/api/edito/rss?path=/Tous-sports",
+    ],
+    "Culture": [
+        "https://www.francetvinfo.fr/culture.rss",
+        "https://www.futura-sciences.com/rss/actualites.xml",
+    ],
+}
 
-def format_date_fr(dt: datetime) -> str:
-    jour_semaine = JOURS_FR[dt.weekday()]
-    jour = "1er" if dt.day == 1 else str(dt.day)
-    mois = MOIS_FR[dt.month]
-    return f"{jour_semaine} {jour} {mois} {dt.year}"
+def collecter_articles():
+    brut = {}
+    for rubrique, urls in FLUX_RSS.items():
+        articles = []
+        for url in urls:
+            flux = feedparser.parse(url)
+            for entree in flux.entries[:6]:
+                articles.append({
+                    "titre": entree.get("title", "").strip(),
+                    "resume": entree.get("summary", "")[:280].strip(),
+                    "lien": entree.get("link", "").strip(),
+                    "source": flux.feed.get("title", "Actualités")[:35],
+                })
+        brut[rubrique] = articles[:10]
+    return brut
+
+def construire_secours(brut, date_str, label_date):
+    sections = []
+    for nom, arts in brut.items():
+        items = []
+        for a in arts[:5]:
+            items.append({
+                "title": a["titre"],
+                "summary": a["resume"] or a["titre"],
+                "source": a["source"],
+                "url": a["lien"],
+                "tag": nom,
+            })
+        sections.append({"name": nom, "items": items})
+    return {
+        "date": date_str,
+        "label": label_date,
+        "top": [s["items"][0]["title"] for s in sections[:3] if s["items"]],
+        "sections": sections,
+        "figures": [],
+        "micro": [],
+    }
+
+def synthetiser_ia(brut, date_str, label_date):
+    token = os.environ.get("GITHUB_TOKEN", "")
+    if not token:
+        return construire_secours(brut, date_str, label_date)
+
+    consigne = (
+        f"Tu es journaliste. Synthetise ces actualites du {label_date} en JSON strict "
+        "avec les cles : date, label, top (3 titres), sections (liste de {name, items:[{title,summary,source,url,tag}]}), "
+        "figures (3 {value,label}), micro (2 {label,text}). Garde uniquement les URL fournies."
+    )
+    rep = requests.post(
+        "https://models.inference.ai.azure.com/chat/completions",
+        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+        json={
+            "model": "gpt-4o-mini",
+            "response_format": {"type": "json_object"},
+            "messages": [
+                {"role": "system", "content": consigne},
+                {"role": "user", "content": json.dumps(brut, ensure_ascii=False)},
+            ],
+        },
+        timeout=45,
+    )
+    rep.raise_for_status()
+    data = json.loads(rep.json()["choices"][0]["message"]["content"])
+    data["date"] = date_str
+    data["label"] = label_date
+    return data
 
 def main():
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise RuntimeError("La variable d'environnement GEMINI_API_KEY est manquante.")
+    hier = datetime.now(timezone.utc) - timedelta(days=1)
+    date_str = hier.strftime("%Y-%m-%d")
+    label_date = hier.strftime("%d/%m/%Y")
 
-    client = genai.Client(api_key=api_key)
+    brut = collecter_articles()
+    try:
+        edition = synthetiser_ia(brut, date_str, label_date)
+    except Exception as e:
+        print("Bascule mode secours :", e)
+        edition = construire_secours(brut, date_str, label_date)
 
-    paris_tz = ZoneInfo("Europe/Paris")
-    hier = datetime.now(paris_tz) - timedelta(days=1)
-    date_id = hier.strftime("%Y-%m-%d")
-    date_fr = format_date_fr(hier)
+    try:
+        with open("editions.json", "r", encoding="utf-8") as f:
+            contenu = json.load(f)
+    except FileNotFoundError:
+        contenu = {"editions": []}
 
-    prompt = f"""
-Tu es rédacteur en chef d'une revue de presse quotidienne française sobre, précise et rigoureusement sourcée.
-Collecte les actualités vérifiées d'hier ({date_fr}) en France et dans le monde grâce à la recherche Google.
-
-Règles strictes de qualité :
-- N'invente AUCUNE information ni AUCUNE URL. Utilise uniquement des liens réels et vérifiables issus de tes recherches.
-- Privilégie la fiabilité et la pertinence : 5 faits maximum par rubrique (moins si l'actualité est creuse), et 1 seul fait pour "bonne_nouvelle".
-- Chaque fait dans "items" est un tableau de 5 ou 6 chaînes :
-  [tag, titre, resume, url_source, nom_media] ou [tag, titre, resume, url_source, nom_media, pourquoi_ca_compte]
-
-Renvoie UNIQUEMENT un objet JSON valide respectant exactement ce schéma :
-{{
-  "id": "{date_id}",
-  "date": "Actualités du {date_fr}",
-  "footer": "Actualités du {date_fr}. Chaque carte renvoie à sa source.",
-  "figures": [
-    {{ "l": "CAC 40", "v": "valeur · variation", "c": "fin" }},
-    {{ "l": "Indicateur 2", "v": "valeur", "c": "fin" }},
-    {{ "l": "Sport / Événement", "v": "résultat", "c": "foot" }}
-  ],
-  "micro": {{
-    "stat": {{ "value": "Chiffre marquant", "desc": "Explication concise en 1 à 2 phrases." }},
-    "quote": {{ "text": "« Citation marquante d'hier »", "author": "Auteur et contexte" }},
-    "concept": {{ "term": "Terme technique de l'actu", "def": "Définition pédagogique en 2 phrases." }},
-    "match": {{
-      "title": "Titre du comparatif",
-      "leftLabel": "🇫🇷 Côté A",
-      "leftText": "Fait ou chiffre A",
-      "rightLabel": "🌍 Côté B",
-      "rightText": "Fait ou chiffre B"
-    }}
-  }},
-  "summary": {{
-    "agenda": "Résumé 1 ligne des dates à venir",
-    "politique": "Résumé 1 ligne",
-    "international": "Résumé 1 ligne",
-    "finance": "Résumé 1 ligne",
-    "pouvoir_achat": "Résumé 1 ligne",
-    "tech": "Résumé 1 ligne",
-    "social": "Résumé 1 ligne",
-    "foot": "Résumé 1 ligne",
-    "sciences": "Résumé 1 ligne",
-    "culture": "Résumé 1 ligne",
-    "bonne_nouvelle": "Résumé 1 ligne"
-  }},
-  "items": {{
-    "agenda": [],
-    "politique": [],
-    "international": [],
-    "finance": [],
-    "pouvoir_achat": [],
-    "tech": [],
-    "social": [],
-    "foot": [],
-    "sciences": [],
-    "culture": [],
-    "bonne_nouvelle": []
-  }},
-  "top": [
-    ["id_rubrique", "Info majeure 1 en une phrase"],
-    ["id_rubrique", "Info majeure 2 en une phrase"],
-    ["id_rubrique", "Info majeure 3 en une phrase"]
-  ]
-}}
-"""
-
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[{"google_search": {}}],
-            response_mime_type="application/json",
-            temperature=0.2,
-        ),
-    )
-
-    raw_text = response.text.strip()
-    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text)
-    nouvelle_edition = json.loads(raw_text)
-
-    # Validation minimale de la structure
-    assert "items" in nouvelle_edition and "top" in nouvelle_edition, "Structure JSON invalide"
-
-    with open("editions.json", "r", encoding="utf-8") as f:
-        data = json.load(f)
-
-    # Remplace l'édition si elle existe déjà pour cette date, sinon l'ajoute
-    data["editions"] = [e for e in data.get("editions", []) if e.get("id") != date_id]
-    data["editions"].append(nouvelle_edition)
-
-    # Conserve les 60 dernières éditions maximum pour garder un fichier léger
-    data["editions"] = data["editions"][-60:]
+    editions = [ed for ed in contenu.get("editions", []) if ed.get("date") != date_str]
+    editions.insert(0, edition)
+    contenu["editions"] = editions[:30]
 
     with open("editions.json", "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+        json.dump(contenu, f, ensure_ascii=False, indent=2)
 
-    print(f"Édition {date_id} générée et ajoutée avec succès.")
 
 if __name__ == "__main__":
     main()
