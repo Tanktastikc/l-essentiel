@@ -98,6 +98,43 @@ def collecter_articles():
         bruts[rubrique] = articles[:5]
     return bruts
 
+def chercher_retro_wikipedia():
+    maintenant = datetime.datetime.now(datetime.timezone.utc)
+    mois = maintenant.strftime("%m")
+    jour = maintenant.strftime("%d")
+    url_api = f"https://fr.wikipedia.org/api/rest_v1/feed/onthisday/events/{mois}/{jour}"
+    headers = {"User-Agent": "LEssentielJournal/1.0"}
+    mots_france = ("france", "français", "française", "paris", "roi de france", "république", "napoleon", "napoléon", "gaulle", "versailles", "lyon", "marseille")
+
+    try:
+        r = requests.get(url_api, headers=headers, timeout=10)
+        if r.status_code == 200:
+            events = r.json().get("events", [])
+            # 1. Chercher en priorité un événement lié à la France avant 1970
+            avant_1970 = [e for e in events if e.get("year", 9999) < 1970]
+            france_events = [
+                e for e in avant_1970
+                if any(m in e.get("text", "").lower() for m in mots_france)
+            ]
+            choix = france_events[0] if france_events else (avant_1970[0] if avant_1970 else None)
+
+            if choix:
+                annee = choix.get("year")
+                texte = choix.get("text", "")
+                pages = choix.get("pages", [])
+                titre_page = pages[0].get("normalizedtitle", f"Événement de {annee}") if pages else f"Événement de {annee}"
+                lien = pages[0].get("content_urls", {}).get("desktop", {}).get("page", "https://fr.wikipedia.org/wiki/Histoire_de_France") if pages else "https://fr.wikipedia.org/wiki/Histoire_de_France"
+                extrait = pages[0].get("extract", texte) if pages else texte
+                return [
+                    ["Rétro", f"{annee} — {titre_page}", extrait, lien, "Wikipédia", texte]
+                ]
+    except Exception:
+        pass
+
+    return [
+        ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
+    ]
+
 def construire_secours(bruts):
     items, summary, top = {}, {}, []
     for rub, arts in bruts.items():
@@ -110,9 +147,7 @@ def construire_secours(bruts):
         if arts and len(top) < 3:
             top.append([sid, arts[0]["titre"]])
 
-    items["retro"] = [
-        ["Rétro", "Éphéméride — Histoire de France", "Retrouvez les grands événements qui ont marqué l'histoire de France avant 1970 dans les archives du journal.", "https://fr.wikipedia.org/wiki/Portail:Histoire_de_France", "Archives historiques", "Repère historique de France avant 1970."]
-    ]
+    items["retro"] = chercher_retro_wikipedia()
     summary["retro"] = "Éphéméride historique."
 
     return {
