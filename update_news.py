@@ -15,7 +15,7 @@ FLUX_RSS = {
         "https://www.francetvinfo.fr/france.rss",
         "https://www.lemonde.fr/politique/rss_full.xml",
     ],
-    "Economie": [
+    "Économie": [
         "https://www.francetvinfo.fr/economie.rss",
         "https://www.lemonde.fr/economie/rss_full.xml",
     ],
