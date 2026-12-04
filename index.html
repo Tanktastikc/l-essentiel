@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c8401e">
 <link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon.png">
 <link rel="alternate" type="application/rss+xml" title="L’Essentiel (RSS)" href="./feed.xml">
 <title>L’Essentiel : l’actualité quotidienne</title>
 <style>
@@ -924,6 +925,36 @@ fetch('editions.json?v=' + Date.now())
     $('date').textContent = 'Erreur de chargement';
     $('out').innerHTML = '<div class="empty-search">Impossible de charger <code>editions.json</code>.</div>';
   });
+
+(function() {
+  var btn = document.getElementById('installBtn');
+  if (!btn) return;
+  var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
+  if (isStandalone) return;
+
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function(e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    btn.style.display = 'inline-flex';
+  });
+
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  if (isIOS) btn.style.display = 'inline-flex';
+
+  btn.addEventListener('click', function() {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function(choice) {
+        if (choice.outcome === 'accepted') btn.style.display = 'none';
+        deferredPrompt = null;
+      });
+    } else if (isIOS) {
+      alert("Pour installer L’Essentiel sur iPhone/iPad :\n1. Appuyez sur le bouton Partager (carré avec flèche vers le haut) en bas de Safari.\n2. Choisissez « Sur l’écran d’accueil ».");
+    }
+  });
+})();
+  
 </script>
 </body>
 </html>
