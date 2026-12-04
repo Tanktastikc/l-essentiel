@@ -100,7 +100,7 @@ def collecter_articles():
 def construire_secours(bruts):
     items, summary, top = {}, {}, []
     for rub, arts in bruts.items():
-        sid = LABEL_TO_ID[rub]
+        sid = LABEL_TO_ID.get(rub, rub.lower())
         items[sid] = [
             [rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""]
             for a in arts[:4]
@@ -142,15 +142,16 @@ def generer_avec_ia(bruts, date_str):
     )
     try:
         rep = requests.post(
-            "https://models.inference.ai.azure.com/chat/completions",
+            "https://models.github.ai/inference/chat/completions",
             headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
             json={
-                "model": "gpt-4o-mini",
+                "model": "openai/gpt-4o-mini",
                 "messages": [{"role": "user", "content": prompt}],
                 "response_format": {"type": "json_object"},
                 "temperature": 0.3,
             },
             timeout=55,
+        )
         )
         rep.raise_for_status()
         data = json.loads(rep.json()["choices"][0]["message"]["content"])
