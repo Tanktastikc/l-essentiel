@@ -4,6 +4,7 @@ import os
 import re
 import xml.sax.saxutils as sax
 import feedparser
+import urllib.parse
 import requests
 
 FLUX_RSS = {
@@ -123,73 +124,70 @@ def chercher_retro_wikipedia():
     jour = maintenant.strftime("%d")
     url_api = f"https://fr.wikipedia.org/api/rest_v1/feed/onthisday/events/{mois}/{jour}"
     headers = {"User-Agent": "LeCondenseJournal/1.0"}
-    mots_france = ("france", "français", "française", "paris", "roi de france", "république", "napoleon", "napoléon", "gaulle", "versailles", "lyon", "marseille")
 
-    try:
-        r = requests.get(url_api, headers=headers, timeout=10)
-        if r.status_code == 200:
-            events = r.json().get("events", [])
-            # 1. Chercher en priorité un événement lié à la France avant 1970
-            avant_1970 = [e for e in events if e.get("year", 9999) < 1970]
-            france_events = [
-                e for e in avant_1970
-                if any(m in e.get("text", "").lower() for m in mots_france)
-            ]
-            choix = france_events[0] if france_events else (avant_1970[0] if avant_1970 else None)
-
-            if choix:
-                annee = choix.get("year")
-                texte = choix.get("text", "")
-                pages = choix.get("pages", [])
-                titre_page = pages[0].get("normalizedtitle", f"Événement de {annee}") if pages else f"Événement de {annee}"
-                lien = pages[0].get("content_urls", {}).get("desktop", {}).get("page", "https://fr.wikipedia.org/wiki/Histoire_de_France") if pages else "https://fr.wikipedia.org/wiki/Histoire_de_France"
-                extrait = pages[0].get("extract", texte) if pages else texte
-                return [
-                    ["Rétro", f"{annee} — {titre_page}", extrait, lien, "Wikipédia", texte]
-                ]
-    except Exception:
-        pass
-
-    return [
-        ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
-    ]
-
-def chercher_retro_wikipedia():
-    maintenant = datetime.datetime.now(datetime.timezone.utc)
-    mois = maintenant.strftime("%m")
-    jour = maintenant.strftime("%d")
-    url_api = f"https://fr.wikipedia.org/api/rest_v1/feed/onthisday/events/{mois}/{jour}"
-    headers = {"User-Agent": "LEssentielJournal/1.0"}
-    mots_france = ("france", "français", "française", "paris", "roi de france", "république", "napoleon", "napoléon", "gaulle", "versailles", "lyon", "marseille")
+    mots_france = (
+        "france", "français", "française", "paris", "roi de france", "république",
+        "napoleon", "napoléon", "gaulle", "versailles", "lyon", "marseille", "louis "
+    )
+    mots_importants = (
+        "guerre", "bataille", "traité", "révolution", "indépendance", "constitution",
+        "empire", "roi", "président", "découverte", "invention", "loi", "abolition",
+        "fondation", "chute", "armistice", "mort", "couronnement", "sacre", "victoire"
+    )
 
     try:
         r = requests.get(url_api, headers=headers, timeout=10)
         if r.status_code == 200:
             events = r.json().get("events", [])
             avant_1970 = [e for e in events if e.get("year", 9999) < 1970]
-            france_events = [
-                e for e in avant_1970
-                if any(m in e.get("text", "").lower() for m in mots_france)
-            ]
-            choix = france_events[0] if france_events else (avant_1970[0] if avant_1970 else None)
+
+            # Classement par importance historique (France en priorité + événement majeur)
+            candidats = []
+            for e in avant_1970:
+                texte = e.get("text", "")
+                texte_min = texte.lower()
+                pages = e.get("pages", [])
+                if not pages:
+                    continue
+
+                score = 0
+                if any(m in texte_min for m in mots_france):
+                    score += 5
+                score += sum(2 for m in mots_importants if m in texte_min)
+                candidats.append((score, e))
+
+            candidats.sort(key=lambda x: x[0], reverse=True)
+            choix = candidats[0][1] if candidats else (avant_1970[0] if avant_1970 else None)
 
             if choix:
-                annee = choix.get("year")
-                texte = choix.get("text", "")
+                annee = str(choix.get("year"))
+                texte = choix.get("text", "").strip()
                 pages = choix.get("pages", [])
-                titre_page = pages[0].get("normalizedtitle", f"Événement de {annee}") if pages else f"Événement de {annee}"
-                lien = pages[0].get("content_urls", {}).get("desktop", {}).get("page", "https://fr.wikipedia.org/wiki/Histoire_de_France") if pages else "https://fr.wikipedia.org/wiki/Histoire_de_France"
-                extrait = pages[0].get("extract", texte) if pages else texte
+
+                # On prend la vraie page du sujet (en évitant les pages qui sont juste l'année ou le jour)
+                page_cible = next(
+                    (p for p in pages if not p.get("title", "").isdigit() and "_" not in p.get("title", "")[:2]),
+                    pages[0] if pages else None
+                )
+
+                titre_page = page_cible.get("normalizedtitle", f"Événement de {annee}") if page_cible else f"Événement de {annee}"
+                lien_base = page_cible.get("content_urls", {}).get("desktop", {}).get("page", "https://fr.wikipedia.org/wiki/Histoire_de_France") if page_cible else "https://fr.wikipedia.org/wiki/Histoire_de_France"
+                extrait = page_cible.get("extract", texte) if page_cible else texte
+
+                # Ajout du fragment #:~:text= pour scroller et surligner directement l'événement sur la page
+                mots_clefs = " ".join(texte.split()[:6]).rstrip(".,;:")
+                fragment = urllib.parse.quote(mots_clefs)
+                lien_direct = f"{lien_base}#:~:text={fragment}"
+
                 return [
-                    ["Rétro", f"{annee} — {titre_page}", extrait, lien, "Wikipédia", texte]
+                    ["Rétro", f"{annee} — {titre_page}", extrait, lien_direct, "Wikipédia", texte]
                 ]
     except Exception:
         pass
 
     return [
-        ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
+        ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel#:~:text=Exposition%20universelle%20de%201889", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
     ]
-
 
 def construire_secours(bruts):
     items, summary, top = {}, {}, []
@@ -300,8 +298,10 @@ def generer_avec_ia(bruts, date_str):
         )
         rep.raise_for_status()
         data = json.loads(rep.json()["choices"][0]["message"]["content"])
-        if "items" in data and data["items"]:
-            return data
+        if "items" in data:
+            data["items"]["retro"] = chercher_retro_wikipedia()
+            
+        return data
     except Exception as err:
         print("Repli RSS suite à erreur IA :", err)
     return construire_secours(bruts)
