@@ -1261,7 +1261,7 @@
         },
         {
           "l": "Articles",
-          "v": "47",
+          "v": "46",
           "c": "fin"
         },
         {
@@ -1277,11 +1277,11 @@
         ],
         [
           "tech",
-          "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher"
+          "En attendant Avengers: Doomsday, on vous résume Avengers: Infinity War"
         ],
         [
           "sciences",
-          "En 2001, pendant son voyage de noces, il soulève des pierres au bord d'un torrent thaïlandais. Dessous vivait un mille-pattes géant qui nage"
+          "Depuis 2022, le télescope Hubble a déjà perdu 45 kilomètres d’altitude et se rapproche dangereusement de la Terre : la Nasa cherche de l’aide pour le sauver"
         ]
       ],
       "summary": {
@@ -1291,10 +1291,10 @@
         "jv": "5 actualités sélectionnées.",
         "musique": "5 actualités sélectionnées.",
         "culture": "3 actualités sélectionnées.",
-        "sport": "4 actualités sélectionnées.",
+        "sport": "5 actualités sélectionnées.",
         "economie": "5 actualités sélectionnées.",
-        "france": "5 actualités sélectionnées.",
-        "monde": "4 actualités sélectionnées.",
+        "france": "4 actualités sélectionnées.",
+        "monde": "3 actualités sélectionnées.",
         "retro": "Éphéméride historique."
       },
       "items": {
@@ -1343,6 +1343,14 @@
         "tech": [
           [
             "Tech",
+            "En attendant Avengers: Doomsday, on vous résume Avengers: Infinity War",
+            "Le 16 décembre 2026, les Avengers retrouveront le chemin des salles obscures dans Avengers: Doomsday. Pour ce cinquième jour de notre calendrier de l’Avent consacré aux films à revoir avant le prochain Marvel, retour sur Avengers: Infinity War, l’épisode qui a",
+            "https://www.numerama.com/pop-culture/2392865-en-attendant-avengers-doomsday-on-vous-resume-avengers-infinity-war.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
             "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
             "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent ab",
             "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
@@ -1372,17 +1380,17 @@
             "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html",
             "Numerama",
             ""
-          ],
-          [
-            "Tech",
-            "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
-            "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
-            "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
-            "Numerama",
-            ""
           ]
         ],
         "sciences": [
+          [
+            "Sciences & Espace",
+            "Depuis 2022, le télescope Hubble a déjà perdu 45 kilomètres d’altitude et se rapproche dangereusement de la Terre : la Nasa cherche de l’aide pour le sauver",
+            "Depuis 36 ans, le télescope spatial Hubble révolutionne notre compréhension de l’Univers. Mais son orbite se dégrade inexorablement et, sans intervention, il pourrait se désintégrer dans l’atmosphère terrestre dans moins de dix ans. La Nasa explore désormais p",
+            "https://www.futura-sciences.com/sciences/actualites/astronomie-depuis-2022-telescope-hubble-deja-perdu-45-kilometres-altitude-rapproche-dangereusement-terre-nasa-cherche-aide-sauver-139796/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
           [
             "Sciences & Espace",
             "En 2001, pendant son voyage de noces, il soulève des pierres au bord d'un torrent thaïlandais. Dessous vivait un mille-pattes géant qui nage",
@@ -1414,17 +1422,17 @@
             "https://www.futura-sciences.com/tech/actualites/guerre-futur-180-millions-dollars-avions-perdus-retour-porte-avions-truman-humiliation-us-navy-g6r7-139883/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
-          ],
-          [
-            "Sciences & Espace",
-            "500 milliards de téléphones : c’est ce que pourrait produire le lithium découvert sous ces montagnes",
-            "Une vaste découverte de lithium dans les Appalaches pourrait rebattre les cartes de l’approvisionnement américain. À l’heure où la demande explose, ce gisement stratégique relance l’espoir d’une plus grande indépendance des États-Unis face aux importations.",
-            "https://www.futura-sciences.com/planete/actualites/terre-500-milliards-telephones-cest-ce-pourrait-produire-lithium-decouvert-sous-ces-montagnes-g6r7-139881/#xtor%3DRSS-8",
-            "Les dernières actualités de Futu",
-            ""
           ]
         ],
         "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Declasse Mamba GT GTA 6 : Où trouver la clé pour voler cette voiture ?",
+            "Impossible de démarrer ce bolide de collection avec un Cloneur de clé : la Declasse Mamba GT exige une infiltration discrète. Découvrez comment débloquer la mission « Dale Mamba » de Randy, trouver la clé dans le manoir et livrer le véhicule intact dans Grand ",
+            "https://www.jeuxvideo.com/news/2118791/declasse-mamba-gt-gta-6-ou-trouver-la-cle-pour-voler-cette-voiture.htm",
+            "JeuxVideo.com",
+            ""
+          ],
           [
             "Jeux Vidéo & Pop Culture",
             "Abandonner un jeu vidéo est une victoire, pas un échec",
@@ -1456,17 +1464,17 @@
             "https://www.jeuxvideo.com/news/2118676/ce-n-est-pas-une-bonne-nouvelle-la-nouvelle-video-de-the-witcher-4-illustre-un-des-problemes-du-jeu-video-moderne.htm",
             "JeuxVideo.com",
             ""
-          ],
-          [
-            "Jeux Vidéo & Pop Culture",
-            "28 nominations, 0 victoire : le studio maudit des Game Awards",
-            "Depuis la création des Game Awards en 2014, ce studio américain a accumulé 28 nominations sans remporter la moindre récompense. À l'approche de l'édition prévue le 10 décembre 2026 à Los Angeles, le studio de PlayStation dispose de deux nouvelles occasions de ",
-            "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
-            "JeuxVideo.com",
-            ""
           ]
         ],
         "musique": [
+          [
+            "Musique & Sorties",
+            "Pour leur première participation à l'Eurovision, les Canadiens choisissent le chanteur TALK, un artiste qui revendique sa singularité et un côté théâtral",
+            "L'artiste de 30 ans, originaire de l'Ontario, maîtrise l'anglais et le français, langues officielles du Canada. Il sera le premier représentant d'un pays nord-américain à participer au concours.",
+            "https://www.franceinfo.fr/culture/musique/pour-leur-premiere-participation-a-l-eurovision-les-canadiens-choisissent-le-chanteur-talk-un-artiste-qui-revendique-sa-singularite-et-un-cote-theatral_8316045.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
           [
             "Musique & Sorties",
             "Donald Trump accorde une grâce posthume à la chanteuse de jazz Billie Holiday et donne le nom de l'acteur John Wayne à une forêt",
@@ -1496,14 +1504,6 @@
             "\"Devenir Loup\" : le chanteur et musicien rochelais Mathieu Lescop signe un premier roman très personnel, au style fantastique et cinématographique",
             "Le héros du livre souffre d'un trouble psychiatrique méconnu : la lycanthropie. Les personnes atteintes se croient transformées en loup, le fameux loup-garou des mythes et légendes. Un roman original, musical et intime.",
             "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
-            "franceinfo- Musique",
-            ""
-          ],
-          [
-            "Musique & Sorties",
-            "On vous explique la trend du “jumeau musical” lancée par Spotify",
-            "Spotify a dévoilé son “Wrapped 2026” et son lot de nouveautés, mercredi 2 décembre. Parmi elles, “l’audio twin” : une fonctionnalité qui vous associe, de façon anonyme, à un autre auditeur quelque part dans le monde, qui partage vos goûts musicaux. De quoi piq",
-            "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
             "franceinfo- Musique",
             ""
           ]
@@ -1537,34 +1537,42 @@
         "sport": [
           [
             "Sport",
-            "De géant du foot anglais à avant-dernier de Premier League, la lente descente aux enfers de Manchester United",
-            "Depuis plus de dix ans, les Red Devils ne sont plus aussi effrayants qu'avant. Ils vivent actuellement un début de saison catastrophique et peinent à redresser la barre malgré un nouveau changement d'entraîneur.",
-            "https://www.franceinfo.fr/sports/foot/premier-league/de-geant-du-foot-anglais-a-avant-dernier-de-premier-league-la-lente-descente-aux-enfers-de-manchester-united_8314920.html#xtor=RSS-3-%5Bsports%5D",
-            "franceinfo- Sports",
+            "Florian Maurice revient sur la seconde nomination de Julien Stéphan à Rennes : « Le propriétaire a fait un choix que je ne considérais pas bon »",
+            "Ancien directeur sportif de Rennes et de Nice, désormais à Troyes, Florian Maurice explique le rôle qui est le sien et en profite pour revenir sur la seconde nomination de Julien Stéphan sur le banc des Rouge et Noir, un choix qui n'était pas le sien.",
+            "https://www.lequipe.fr/Football/Actualites/Florian-maurice-revient-sur-la-seconde-nomination-de-julien-stephan-a-rennes-le-proprietaire-a-fait-un-choix-que-je-ne-considerais-pas-bon/1748219#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
             ""
           ],
           [
             "Sport",
-            "Retour de maternité pour Nze Minko, Schneider et Valentini, Foppa absente : l'équipe de France de handball à l'assaut d'un sacre à l'Euro",
-            "Les Bleues de Sébastien Gardillou retrouvent une grande partie de leurs cadres un an après la troisième place au Mondial. Elles débutent l'Euro samedi à Katowice, contre l'hôte polonais, huit ans après leur dernier titre.",
-            "https://www.franceinfo.fr/sports/handball/retour-de-maternite-pour-nze-minko-schneider-et-valentini-foppa-absente-l-equipe-de-france-de-handball-a-l-assaut-d-un-sacre-a-l-euro_8310852.html#xtor=RSS-3-%5Bsports%5D",
-            "franceinfo- Sports",
+            "Constituer un staff, un casse-tête très politique",
+            "Constituer un staff, un casse-tête très politique",
+            "https://www.lequipe.fr/Football/Article/-il-faut-avoir-la-certitude-qu-on-ne-te-mette-pas-de-peau-de-banane-pourquoi-constituer-un-staff-peut-etre-un-casse-tete-tres-politique/1748221#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
             ""
           ],
           [
             "Sport",
-            "La décision pour l'appel d'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel",
-            "La Ligue de football professionnel devait donner son verdict après le premier tour de l'appel d'offres vendredi, mais a repoussé une première fois son conseil d'administration avant de le décaler.",
-            "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html#xtor=RSS-3-%5Bsports%5D",
-            "franceinfo- Sports",
+            "Dossevi : «Chez Hazard, je retrouvais un peu de Ronaldo»",
+            "Dossevi : «Chez Hazard, je retrouvais un peu de Ronaldo»",
+            "https://www.lequipe.fr/Football/Article/Parole-d-ex-matthieu-dossevi-revient-sur-sa-carriere-et-ses-discussions-tactiques-avec-alain-casanova-a-toulouse-coach-faites-moi-confiance-vous-allez-voir-la-difference/1748200#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
             ""
           ],
           [
             "Sport",
-            "Le PSG se promène à Toulouse et enchaîne un dixième succès en Ligue 1",
-            "Le champion de France en titre a offert une nouvelle fois un visage séduisant et pourrait prendre le large au classement.",
-            "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-%5Bsports%5D",
-            "franceinfo- Sports",
+            "« Bon sur sa ligne, en progression dans le jeu au pied, impressionnant avec son jump vertical » : Kilian Belazzoug, un nouvel espoir dans le but rennais",
+            "En l'absence de Brice Samba, opéré d'une hanche, le gardien international Espoirs algérien Kilian Belazzoug, formé au club, a l'opportunité de prendre son envol avec le Stade Rennais.",
+            "https://www.lequipe.fr/Football/Article/-bon-sur-sa-ligne-en-progression-dans-le-jeu-au-pied-impressionnant-avec-son-jump-vertical-killian-belazzoug-un-nouvel-espoir-dans-le-but-rennais/1748536#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Pourquoi le Maroc a-t-il tout raflé lors des CAF Awards ?",
+            "Pourquoi le Maroc a-t-il tout raflé lors des CAF Awards ?",
+            "https://www.lequipe.fr/Football/Actualites/Podcast-afrique-football-club-pourquoi-le-maroc-a-t-il-tout-rafle-lors-des-caf-awards/1748246#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
             ""
           ]
         ],
@@ -1614,7 +1622,7 @@
           [
             "France",
             "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
-            "Un important dispositif de sécurité a été déployé dans la ville pour la tenue de ce nouveau banquet, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après les incidents à Biarritz.",
+            "Un important dispositif de sécurité a été déployé dans la ville pour la tenue de cet événement, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après les incidents à Biarritz.",
             "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-%5Bfrance%5D",
             "franceinfo- France",
             ""
@@ -1642,17 +1650,17 @@
             "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html#xtor=RSS-3-%5Bfrance%5D",
             "franceinfo- France",
             ""
-          ],
-          [
-            "France",
-            "Comment la mairie de Paris lutte contre les violences dans le périscolaire",
-            "Plusieurs mois après l'élection d'Emmanuel Grégoire à la mairie de Paris, le bilan des violences périscolaires ne faiblit pas. Si la municipalité assure œuvrer pour détecter les animateurs auteurs de violences éducatives et sexuelles, le mal pourrait être plus",
-            "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/comment-la-mairie-de-paris-lutte-contre-les-violences-dans-le-periscolaire_8315856.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
           ]
         ],
         "monde": [
+          [
+            "Monde",
+            "L'UE affirme que les attaques russes \"systématiques\" contre des civils ukrainiens pourraient constituer des \"crimes de guerre\"",
+            "La guerre en Ukraine, qui a débuté il y a bientôt cinq ans, a connu en 2026 une nette escalade dans les frappes à longue portée des deux côtés du front.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ue-affirme-que-les-attaques-russes-systematiques-contre-des-civils-ukrainiens-pourraient-constituer-des-crimes-de-guerre_8316087.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
           [
             "Monde",
             "\"Un coup dévastateur porté à l'État de droit\" : aux États-Unis, l'exécution de Nidal Hasan, une première depuis 1945",
@@ -1668,22 +1676,6 @@
             "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html#xtor=RSS-3-%5Bmonde%5D",
             "franceinfo- Monde",
             ""
-          ],
-          [
-            "Monde",
-            "Le géant des puces électroniques Nvidia dit avoir \"identifié des faiblesses importantes\" dans ses procédures de contrôle",
-            "L'entreprise américaine évoque le fait qu'un haut cadre, en l'occurrence le patron Jensen Huang, n'a pas fait état de liaisons et que l'équipe de direction \"a échoué à donner le ton approprié\" au sein de l'entreprise.",
-            "https://www.franceinfo.fr/internet/nvidia/le-geant-des-puces-electroniques-nvidia-dit-avoir-identifie-des-faiblesses-importantes-dans-ses-procedures-de-controle_8315868.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
-          ],
-          [
-            "Monde",
-            "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
-            "Ancien conseiller à la sécurité nationale du président, il avait été écarté de ce poste après seulement quatre mois en mai 2025.",
-            "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
           ]
         ],
         "retro": [
@@ -1697,7 +1689,7 @@
           ]
         ]
       },
-      "footer": "Généré automatiquement le 05/12/2026 à 11:12 UTC."
+      "footer": "Généré automatiquement le 05/12/2026 à 11:36 UTC."
     }
   ]
 }
