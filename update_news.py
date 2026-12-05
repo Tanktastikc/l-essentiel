@@ -7,25 +7,13 @@ import feedparser
 import requests
 
 FLUX_RSS = {
-    "Monde": [
-        "https://www.francetvinfo.fr/monde.rss",
-        "https://www.lemonde.fr/international/rss_full.xml",
-    ],
-    "France": [
-        "https://www.francetvinfo.fr/france.rss",
-        "https://www.lemonde.fr/politique/rss_full.xml",
-    ],
-    "Économie": [
-        "https://www.francetvinfo.fr/economie.rss",
-        "https://www.lemonde.fr/economie/rss_full.xml",
+   "Intelligence Artificielle": [
+        "https://www.actuia.com/feed/",
+        "https://www.numerama.com/tech/intelligence-artificielle/feed/",
     ],
     "Tech": [
         "https://www.numerama.com/feed/",
         "https://www.francetvinfo.fr/internet.rss",
-    ],
-    "Intelligence Artificielle": [
-        "https://www.actuia.com/feed/",
-        "https://www.numerama.com/tech/intelligence-artificielle/feed/",
     ],
     "Sciences & Espace": [
         "https://www.futura-sciences.com/rss/actualites.xml",
@@ -40,13 +28,25 @@ FLUX_RSS = {
         "https://www.booska-p.com/feed/",
         "https://www.lemonde.fr/musiques/rss_full.xml",
     ],
+    "Culture": [
+        "https://www.francetvinfo.fr/culture.rss",
+        "https://www.lemonde.fr/culture/rss_full.xml",
+    ],
     "Sport": [
         "https://www.francetvinfo.fr/sports.rss",
         "https://dwh.lequipe.fr/api/edito/rss?path=/Tous-sports",
     ],
-    "Culture": [
-        "https://www.francetvinfo.fr/culture.rss",
-        "https://www.lemonde.fr/culture/rss_full.xml",
+    "Économie": [
+        "https://www.francetvinfo.fr/economie.rss",
+        "https://www.lemonde.fr/economie/rss_full.xml",
+    ],
+    "France": [
+        "https://www.francetvinfo.fr/france.rss",
+        "https://www.lemonde.fr/politique/rss_full.xml",
+    ],
+    "Monde": [
+        "https://www.francetvinfo.fr/monde.rss",
+        "https://www.lemonde.fr/international/rss_full.xml",
     ],
 }
 
@@ -135,22 +135,71 @@ def chercher_retro_wikipedia():
         ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
     ]
 
+def chercher_retro_wikipedia():
+    maintenant = datetime.datetime.now(datetime.timezone.utc)
+    mois = maintenant.strftime("%m")
+    jour = maintenant.strftime("%d")
+    url_api = f"https://fr.wikipedia.org/api/rest_v1/feed/onthisday/events/{mois}/{jour}"
+    headers = {"User-Agent": "LEssentielJournal/1.0"}
+    mots_france = ("france", "français", "française", "paris", "roi de france", "république", "napoleon", "napoléon", "gaulle", "versailles", "lyon", "marseille")
+
+    try:
+        r = requests.get(url_api, headers=headers, timeout=10)
+        if r.status_code == 200:
+            events = r.json().get("events", [])
+            avant_1970 = [e for e in events if e.get("year", 9999) < 1970]
+            france_events = [
+                e for e in avant_1970
+                if any(m in e.get("text", "").lower() for m in mots_france)
+            ]
+            choix = france_events[0] if france_events else (avant_1970[0] if avant_1970 else None)
+
+            if choix:
+                annee = choix.get("year")
+                texte = choix.get("text", "")
+                pages = choix.get("pages", [])
+                titre_page = pages[0].get("normalizedtitle", f"Événement de {annee}") if pages else f"Événement de {annee}"
+                lien = pages[0].get("content_urls", {}).get("desktop", {}).get("page", "https://fr.wikipedia.org/wiki/Histoire_de_France") if pages else "https://fr.wikipedia.org/wiki/Histoire_de_France"
+                extrait = pages[0].get("extract", texte) if pages else texte
+                return [
+                    ["Rétro", f"{annee} — {titre_page}", extrait, lien, "Wikipédia", texte]
+                ]
+    except Exception:
+        pass
+
+    return [
+        ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
+    ]
+
+
 def construire_secours(bruts):
     items, summary, top = {}, {}, []
+    deja_vus = set()
+
     for rub, arts in bruts.items():
         sid = LABEL_TO_ID.get(rub, rub.lower())
-        items[sid] = [
-            [rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""]
-            for a in arts[:6]
-        ]
+        selection = []
+        for a in arts:
+            cle_lien = a["lien"].strip().lower()
+            cle_titre = re.sub(r"\W+", "", a["titre"].lower())[:50]
+            if cle_lien in deja_vus or cle_titre in deja_vus:
+                continue
+            deja_vus.add(cle_lien)
+            deja_vus.add(cle_titre)
+            selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
+            if len(selection) >= 6:
+                break
+
+        items[sid] = selection
         summary[sid] = f"{len(items[sid])} actualités sélectionnées."
-        if arts and len(top) < 3:
-            top.append([sid, arts[0]["titre"]])
+        if selection and len(top) < 3:
+            top.append([sid, selection[0][1]])
 
     items["retro"] = chercher_retro_wikipedia()
     summary["retro"] = "Éphéméride historique."
 
     return {
+
         "top": top,
         "summary": summary,
         "items": items,
@@ -181,6 +230,7 @@ def generer_avec_ia(bruts, date_str):
         "['Rétro', 'Année — Titre', 'Résumé détaillé en 3 phrases.', 'https://fr.wikipedia.org/wiki/Histoire_de_France', 'Wikipédia / Archives', 'Pourquoi cet événement a marqué l’histoire'].\n"
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
+        "RÈGLE ANTI-DOUBLON STRICTE : chaque événement ou sujet ne doit apparaître que dans UNE SEULE rubrique (la plus pertinente). Ne répète jamais la même info ou le même lien dans deux rubriques différentes.\n"
         f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
         f"Données : {json.dumps(condense, ensure_ascii=False)}"
     )
