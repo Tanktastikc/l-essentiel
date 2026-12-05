@@ -33,8 +33,13 @@ FLUX_RSS = {
         "https://www.lemonde.fr/culture/rss_full.xml",
     ],
     "Sport": [
+        "https://dwh.lequipe.fr/api/edito/rss?path=/Football",
         "https://www.francetvinfo.fr/sports.rss",
-        "https://dwh.lequipe.fr/api/edito/rss?path=/Tous-sports",
+        "https://dwh.lequipe.fr/api/edito/rss?path=/Basket",
+        "https://www.basketusa.com/feed/",
+        "https://dwh.lequipe.fr/api/edito/rss?path=/Rugby",
+        "https://www.rugbyrama.fr/rss.xml",
+        "https://www.footmercato.net/flux-rss",
     ],
     "Économie": [
         "https://www.francetvinfo.fr/economie.rss",
