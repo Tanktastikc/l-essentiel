@@ -198,20 +198,46 @@ def construire_secours(bruts):
     for rub, arts in bruts.items():
         sid = LABEL_TO_ID.get(rub, rub.lower())
         selection = []
+        for rub, arts in bruts.items():
+        sid = LABEL_TO_ID.get(rub, rub.lower())
+        selection = []
+
+        if rub == "Sport":
+            # 1. D'abord max 3 articles de Foot (priorité n°1)
+            foot_sources = ("l'équipe", "foot mercato")
+            for a in arts:
+                cle_lien = a["lien"].strip().lower()
+                cle_titre = re.sub(r"\W+", "", a["titre"].lower())[:50]
+                if cle_lien in deja_vus or cle_titre in deja_vus:
+                    continue
+                is_foot = any(s in a["source"].lower() for s in foot_sources) and not any(
+                    k in a["titre"].lower() for k in ("basket", "nba", "rugby", "top 14", "xv de france")
+                )
+                if is_foot and len(selection) < 3:
+                    deja_vus.add(cle_lien)
+                    deja_vus.add(cle_titre)
+                    selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
+
+        # 2. Complète jusqu'à 6 articles pour chaque rubrique (Basket, Rugby, etc. pour le Sport)
         for a in arts:
+            if len(selection) >= 6:
+                break
             cle_lien = a["lien"].strip().lower()
             cle_titre = re.sub(r"\W+", "", a["titre"].lower())[:50]
             if cle_lien in deja_vus or cle_titre in deja_vus:
                 continue
+            if rub == "Sport":
+                is_foot_extra = "foot" in a["source"].lower() or "foot" in a["lien"].lower()
+                if is_foot_extra:
+                    continue
             deja_vus.add(cle_lien)
             deja_vus.add(cle_titre)
             selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
-            if len(selection) >= 6:
-                break
 
-        if len(selection) < 5:
+        # 3. Filet de sécurité pour garantir toujours 6 articles uniques par rubrique
+        if len(selection) < 6:
             for a in arts:
-                if len(selection) >= 5:
+                if len(selection) >= 6:
                     break
                 if not any(x[3] == a["lien"] for x in selection):
                     selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
@@ -251,6 +277,7 @@ def generer_avec_ia(bruts, date_str):
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
         "- 'summary': dict {id_section: resume_en_1_ligne}\n"
+        "Génère EXACTEMENT 6 éléments par rubrique d'actualité (dont maximum 3 sur le football en priorité pour 'sport', complétés par 3 sur le basket, le rugby ou un événement mondial majeur), et 1 seul élément pour 'retro'.\n"
         "Pour la section 'retro' (absente des brèves RSS), génère 1 seul élément relatant un événement historique important survenu en France à cette même date (ou période) impérativement avant 1970 : "
         "['Rétro', 'Année — Titre', 'Résumé détaillé en 3 phrases.', 'https://fr.wikipedia.org/wiki/Histoire_de_France', 'Wikipédia / Archives', 'Pourquoi cet événement a marqué l’histoire'].\n"
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
