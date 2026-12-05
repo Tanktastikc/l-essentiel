@@ -46,7 +46,7 @@ FLUX_RSS = {
         "https://dwh.lequipe.fr/api/edito/rss?path=/Basket",
         "https://www.basketusa.com/feed/",
         "https://dwh.lequipe.fr/api/edito/rss?path=/Rugby",
-        "https://www.rugbyrama.fr/rss.xml
+        "https://www.rugbyrama.fr/rss.xml"
         "https://www.footmercato.net/flux-rss",
     ],
     "Économie": [
