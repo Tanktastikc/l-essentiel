@@ -1261,7 +1261,7 @@
         },
         {
           "l": "Articles",
-          "v": "51",
+          "v": "47",
           "c": "fin"
         },
         {
@@ -1272,200 +1272,32 @@
       ],
       "top": [
         [
-          "monde",
-          "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie"
+          "ia",
+          "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin"
         ],
         [
-          "france",
-          "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage"
+          "tech",
+          "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher"
         ],
         [
-          "economie",
-          "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage"
+          "sciences",
+          "En 2001, pendant son voyage de noces, il soulève des pierres au bord d'un torrent thaïlandais. Dessous vivait un mille-pattes géant qui nage"
         ]
       ],
       "summary": {
-        "monde": "5 actualités sélectionnées.",
-        "france": "5 actualités sélectionnées.",
-        "economie": "5 actualités sélectionnées.",
-        "tech": "5 actualités sélectionnées.",
         "ia": "5 actualités sélectionnées.",
+        "tech": "5 actualités sélectionnées.",
         "sciences": "5 actualités sélectionnées.",
         "jv": "5 actualités sélectionnées.",
         "musique": "5 actualités sélectionnées.",
-        "sport": "5 actualités sélectionnées.",
-        "culture": "5 actualités sélectionnées.",
+        "culture": "3 actualités sélectionnées.",
+        "sport": "4 actualités sélectionnées.",
+        "economie": "5 actualités sélectionnées.",
+        "france": "5 actualités sélectionnées.",
+        "monde": "4 actualités sélectionnées.",
         "retro": "Éphéméride historique."
       },
       "items": {
-        "monde": [
-          [
-            "Monde",
-            "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
-            "Malgré les menaces de guerre hybride menée par Moscou, la Lettonie, la Lituanie et la Pologne autorisent encore les passages à six postes-frontières. Mais avec d'importantes restrictions.",
-            "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
-          ],
-          [
-            "Monde",
-            "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
-            "Ce sont les estimations publiées dans la revue \"Nature\". Ce coût pourrait s'élever à plus de 304 milliards d'euros par an d'ici 2030, en raison de la baisse de l'activité économique et de l'inflation sur les prix à la consommation.",
-            "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
-          ],
-          [
-            "Monde",
-            "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-            "Des médias pros russes diffusent une prétendue conversation entre Emmanuel Macron et Andy Burnham, dans laquelle le président français souhaiterait prolonger la guerre en Ukraine. Paris et Londres dénoncent un faux document après la convocation de leurs représ",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
-          ],
-          [
-            "Monde",
-            "Incendie dans un site nucléaire en Russie",
-            "À 400 kilomètres à l’est de Moscou, une explosion s’est produite sur le site nucléaire de Sarov. Cette déflagration dans un centre de munitions a fait cinq morts et provoqué un incendie. Selon Moscou, aucun signe de rejet radioactif n’a été enregistré.",
-            "https://www.franceinfo.fr/monde/russie/incendie-dans-un-site-nucleaire-en-russie_8315373.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
-          ],
-          [
-            "Monde",
-            "Kim Jong-un : une escapade chinoise en grande pompe",
-            "Kim Jong-Un tout sourire faisant du shopping en Chine, une séquence qui clôt 3 jours de visite d’État, avec “d’importants accords commerciaux”, selon Kim Jung-un. Un accueil en grande pompe qui permet au dictateur de la Corée du nord de renforcer sa relation a",
-            "https://www.franceinfo.fr/monde/coree-du-nord/kim-jong-un/kim-jong-un-une-escapade-chinoise-en-grande-pompe_8315316.html#xtor=RSS-3-%5Bmonde%5D",
-            "franceinfo- Monde",
-            ""
-          ]
-        ],
-        "france": [
-          [
-            "France",
-            "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
-            "Notre série \"En toute sobriété\" met en avant des solutions locales pour réduire notre consommation et agir face à l'urgence climatique. Dans cet épisode, une agglomération a construit une nouvelle chaudière biomasse pour agrandir son réseau de chaleur et alime",
-            "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
-          ],
-          [
-            "France",
-            "Jordan Bardella bloqué par des manifestants en Guadeloupe",
-            "En déplacement en Guadeloupe, Jordan Bardella a vu son convoi bloqué pendant près de 45 minutes par des manifestants, jeudi 3 décembre. Après des échauffourées devant les locaux de Guadeloupe La 1ère, le président du RN envisage de porter plainte.",
-            "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
-          ],
-          [
-            "France",
-            "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
-            "A quoi peut ressembler la vie d’un habitant d’une commune traversée par un poids lourd toutes les cinq minutes ? À Saint-Sulpice-sur-Lèze, en Haute-Garonne, 350 camions circulent dans le centre-ville chaque jour alors qu’un panneau leur en interdit l’accès. La",
-            "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
-          ],
-          [
-            "France",
-            "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-            "Des médias pros russes diffusent une prétendue conversation entre Emmanuel Macron et Andy Burnham, dans laquelle le président français souhaiterait prolonger la guerre en Ukraine. Paris et Londres dénoncent un faux document après la convocation de leurs représ",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
-          ],
-          [
-            "France",
-            "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
-            "Le diplomate français a été convoqué après la diffusion d'un prétendu échange entre le président français Emmanuel Macron et le Premier ministre britannique, Andy Burnham, qualifié de \"faux\" par Paris et Londres.",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-%5Bfrance%5D",
-            "franceinfo- France",
-            ""
-          ]
-        ],
-        "economie": [
-          [
-            "Économie",
-            "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
-            "Notre série \"En toute sobriété\" met en avant des solutions locales pour réduire notre consommation et agir face à l'urgence climatique. Dans cet épisode, une agglomération a construit une nouvelle chaudière biomasse pour agrandir son réseau de chaleur et alime",
-            "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-%5Beconomie%5D",
-            "franceinfo- Éco / Conso",
-            ""
-          ],
-          [
-            "Économie",
-            "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
-            "Un nouveau flou juridique entoure l’utilisation de l'intelligence artificielle. Jusqu’où les agences immobilières peuvent-elles aller dans l’usage de l’IA afin de valoriser leurs biens ?",
-            "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html#xtor=RSS-3-%5Beconomie%5D",
-            "franceinfo- Éco / Conso",
-            ""
-          ],
-          [
-            "Économie",
-            "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
-            "A quoi peut ressembler la vie d’un habitant d’une commune traversée par un poids lourd toutes les cinq minutes ? À Saint-Sulpice-sur-Lèze, en Haute-Garonne, 350 camions circulent dans le centre-ville chaque jour alors qu’un panneau leur en interdit l’accès. La",
-            "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html#xtor=RSS-3-%5Beconomie%5D",
-            "franceinfo- Éco / Conso",
-            ""
-          ],
-          [
-            "Économie",
-            "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
-            "Cela représente une augmentation de 14,30 euros par 1 000 litres de lait, représentant un gain estimé entre 300 et 400 euros par mois pour les éleveurs. Cette mesure vise à soutenir les exploitations face aux conséquences de la sécheresse et à l'évolution des ",
-            "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html#xtor=RSS-3-%5Beconomie%5D",
-            "franceinfo- Éco / Conso",
-            ""
-          ],
-          [
-            "Économie",
-            "Christine Lagarde élue présidente du Forum économique mondial",
-            "Le conseil d'administration a voté à l'unanimité en sa faveur pour lui proposer de prendre la présidence de l'organisation, a affirmé le Forum économique mondial.",
-            "https://www.franceinfo.fr/economie/davos/christine-lagarde-elue-presidente-du-forum-economique-mondial_8315262.html#xtor=RSS-3-%5Beconomie%5D",
-            "franceinfo- Éco / Conso",
-            ""
-          ]
-        ],
-        "tech": [
-          [
-            "Tech",
-            "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
-            "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
-            "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
-            "Numerama",
-            ""
-          ],
-          [
-            "Tech",
-            "En attendant Avengers: Doomsday, on vous résume le tout premier film Avengers",
-            "Le 16 décembre 2026, les Avengers feront leur grand retour au cinéma dans Avengers: Doomsday. Pour ce quatrième jour de notre calendrier de l'Avent consacré aux films à voir avant la sortie du prochain Marvel, place au tout premier film Avengers.",
-            "https://www.numerama.com/pop-culture/2392317-en-attendant-avengers-doomsday-on-vous-resume-le-tout-premier-film-avengers.html",
-            "Numerama",
-            ""
-          ],
-          [
-            "Tech",
-            "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
-            "Intermarché prépare le retour de son loup « mal-aimé ». Une nouvelle publicité est attendue. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce défectueuse, la peluche ne sera pas livrée",
-            "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
-            "Numerama",
-            ""
-          ],
-          [
-            "Tech",
-            "La Lenovo Legion Go S revient à un super prix grâce à une promotion, à temps pour Noël",
-            "[Deal du jour] Juste après le Black Friday, PC Componentes fait passer la Lenovo Legion Go S à 552,21 €. Cette console portable tourne sous SteamOS, le système du Steam Deck, et vous permet d'emporter votre bibliothèque Steam partout.",
-            "https://www.numerama.com/tech/2392389-la-lenovo-legion-go-s-revient-a-un-super-prix-grace-a-une-promotion-a-temps-pour-noel.html",
-            "Numerama",
-            ""
-          ],
-          [
-            "Tech",
-            "Ne vous laissez pas avoir par les réseaux sociaux : vous pourrez faire des virements à Noël",
-            "Comme tous les ans, des titres alarmistes annoncent des virements bancaires « impossibles » pendant les fêtes. La fermeture du système européen ne dure pourtant que trois jours à Noël, soit un simple week-end prolongé, et ne concerne pas les virements instanta",
-            "https://www.numerama.com/tech/2392269-ne-vous-laissez-pas-avoir-par-les-reseaux-sociaux-vous-pourrez-faire-des-virements-a-noel.html",
-            "Numerama",
-            ""
-          ]
-        ],
         "ia": [
           [
             "Intelligence Artificielle",
@@ -1508,49 +1340,115 @@
             ""
           ]
         ],
+        "tech": [
+          [
+            "Tech",
+            "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
+            "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € avec les frais de livraison. Heureusement, une autre solution existe pour celles et ceux qui veulent ab",
+            "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "iPhone Duo : Apple revendique 400 000 applications optimisées, mais il reste du travail",
+            "En quelques semaines, le catalogue d'applications adaptées au smartphone pliant d'Apple a doublé. Une progression rapide qui ne doit toutefois pas masquer les lacunes encore présentes, notamment du côté des applications populaires et des jeux.",
+            "https://www.numerama.com/tech/2392819-iphone-duo-apple-revendique-400-000-applications-optimisees-mais-il-reste-du-travail.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?",
+            "Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Street Trash III, un mini-jeu mettant en scène des zombies. Avec ses cafés aux vitrines brisées et son ter",
+            "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Le pack Switch 2 avec Zelda: Ocarina of Time passe sous les 480 € avec un code promo",
+            "[Deal du jour] Un mois après la sortie du remake de The Legend of Zelda: Ocarina of Time, Cdiscount vend le pack Nintendo Switch 2 qui l'inclut à 479,99 € au lieu de 499,99 €, grâce au code promo 20SWITCH.",
+            "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
+            "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
+            "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
+            "Numerama",
+            ""
+          ]
+        ],
         "sciences": [
           [
             "Sciences & Espace",
-            "En 1977, un prince saoudien fait livrer un morceau d'iceberg d'Alaska en plein Iowa. Son projet : abreuver l'Arabie saoudite",
-            "Depuis les années 1970, une idée aussi folle qu’ambitieuse revient régulièrement : remorquer des icebergs depuis l’Antarctique pour approvisionner en eau douce les régions arides. Malgré plusieurs projets et des décennies d’études, cette solution spectaculaire",
-            "https://www.futura-sciences.com/planete/actualites/environnement-1977-prince-saoudien-fait-livrer-morceau-iceberg-alaska-plein-iowa-son-projet-abreuver-arabie-saoudite-prf21-139591/#xtor%3DRSS-8",
+            "En 2001, pendant son voyage de noces, il soulève des pierres au bord d'un torrent thaïlandais. Dessous vivait un mille-pattes géant qui nage",
+            "En 2001, un biologiste britannique profite de son voyage de noces en Thaïlande pour explorer les abords d'un cours d'eau. Sous une simple pierre, il tombe sur une créature au comportement totalement inattendu. Une rencontre qui ne révélera toute son importance",
+            "https://www.futura-sciences.com/planete/actualites/insecte-2001-pendant-son-voyage-noces-il-souleve-pierres-bord-torrent-thailandais-dessous-vivait-mille-pattes-geant-nage-prf21-139359/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ],
           [
             "Sciences & Espace",
-            "Marche, course à pied, yoga, tai-chi… : une vaste étude révèle l’exercice qui se démarque pour garder des os solides après 60 ans, et cela risque de vous surprendre",
-            "L’activité physique est un pilier essentiel pour prévenir et freiner la perte de densité osseuse liée à l’âge. Des chercheurs ont testé plusieurs types d’exercices pour renforcer les os. Ceux généralement recommandés ne seraient pas les plus efficaces.",
-            "https://www.futura-sciences.com/sante/actualites/osteoporose-marche-course-pied-yoga-tai-chi-vaste-etude-revele-exercice-demarque-garder-os-solides-apres-60-ans-cela-risque-vous-surprendre-139889/#xtor%3DRSS-8",
+            "NordVPN à -78 % : un VPN et des outils anti-arnaques pour les fêtes",
+            "Avec 78 % de réduction et trois mois offerts, NordVPN Premium mise sur une protection renforcée contre le phishing et les sites frauduleux, à l'approche des achats de Noël.",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-vpn-nordvpn-78-vpn-outils-anti-arnaques-fetes-12071/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ],
           [
             "Sciences & Espace",
-            "Il y a quatre siècles et demi, une explosion d’étoile stupéfiait les astronomes. Aujourd'hui, ils la filment !",
-            "Plus de quatre siècles et demi après avoir illuminé le ciel terrestre, la supernova de Tycho continue de livrer ses secrets aux astrophysiciens. Grâce à des observations couvrant près de trente ans, une équipe d’astronomes a réalisé un film montrant l’expansio",
-            "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-quatre-siecles-demi-explosion-etoile-stupefiait-astronomes-aujourdhui-ils-filment-139869/#xtor%3DRSS-8",
+            "Ils pensaient cette tombe vidée par les pilleurs : 2 300 ans plus tard, les archéologues y font une découverte inattendue",
+            "Une statuette en or représentant un ours vient d'être mise au jour dans un kourgane d'Almaty, au Kazakhstan. Datée des IVe-IIIe siècles avant notre ère, elle appartenait vraisemblablement à une coiffe cérémonielle saka. Unique en son genre sur le territoire ka",
+            "https://www.futura-sciences.com/sciences/actualites/archeologie-ils-pensaient-cette-tombe-videe-pilleurs-2-300-ans-plus-tard-archeologues-y-font-decouverte-inattendue-k8p9-139828/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ],
           [
             "Sciences & Espace",
-            "Ils pensaient avoir réduit la pollution en installant des poêles à bois modernes : des capteurs révèlent ce qui se passe réellement dans leur salon",
-            "L’installation d’un poêle à bois qualifié « haute performance » pour réaliser des économies d’énergies semble être un choix pertinent, tant pour l’environnement que pour l’air que vous respirez. Une étude britannique publiée le 1er juillet 2025 dans la revue S",
-            "https://www.futura-sciences.com/maison/actualites/chauffage-bois-ils-pensaient-avoir-reduit-pollution-installant-poeles-bois-modernes-capteurs-revelent-ce-passe-reellement-leur-salon-139857/#xtor%3DRSS-8",
+            "180 millions de dollars d’avions perdus : le retour du porte-avions Truman est une humiliation pour l’US Navy",
+            "Fiasco naval américain en mer Rouge : trois Super Hornet perdus, 180 millions de dollars engloutis. Comment le porte-avions Truman, censé affirmer la puissance américaine face aux Houthis, a enchaîné les déboires techniques et humains pendant sa mission de six",
+            "https://www.futura-sciences.com/tech/actualites/guerre-futur-180-millions-dollars-avions-perdus-retour-porte-avions-truman-humiliation-us-navy-g6r7-139883/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ],
           [
             "Sciences & Espace",
-            "Maladie de Charcot : à 58 ans, cette ancienne chanteuse a réussi à chanter de nouveau grâce à un implant",
-            "384 électrodes plantées dans le cerveau. Une femme de 58 ans qui pleure de joie en entendant sa propre voix chanter de nouveau. L'implant cérébral vient de franchir une frontière que personne n'osait vraiment espérer si tôt. Voici ce que cette avancée change c",
-            "https://www.futura-sciences.com/sante/actualites/maladie-charcot-maladie-charcot-58-ans-cette-ancienne-chanteuse-reussi-chanter-nouveau-grace-implant-k8p9-139824/#xtor%3DRSS-8",
+            "500 milliards de téléphones : c’est ce que pourrait produire le lithium découvert sous ces montagnes",
+            "Une vaste découverte de lithium dans les Appalaches pourrait rebattre les cartes de l’approvisionnement américain. À l’heure où la demande explose, ce gisement stratégique relance l’espoir d’une plus grande indépendance des États-Unis face aux importations.",
+            "https://www.futura-sciences.com/planete/actualites/terre-500-milliards-telephones-cest-ce-pourrait-produire-lithium-decouvert-sous-ces-montagnes-g6r7-139881/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ]
         ],
         "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Abandonner un jeu vidéo est une victoire, pas un échec",
+            "Arrêter un jeu avant le générique de fin est encore perçu comme un échec pour la plupart des joueurs que nous sommes. Pourtant, face à la durée de vie des titres actuels et à la pression de la compétitionner, savoir dire stop au au bon moment s'impose comme un",
+            "https://www.jeuxvideo.com/news/2117710/abandonner-un-jeu-video-est-une-victoire-pas-un-echec.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Non GTA 6 n'est pas parfait : ce GTA like vieux de 14 ans fait mieux dans ses combats",
+            "14 ans après sa sortie, ce GTA-like continue de donner la leçon à la concurrence sur un terrain précis : la bagarre de rue. Même face au mastodonte GTA 6, ce classique garde une longueur d'avance sur le combat au corps-à-corps.",
+            "https://www.jeuxvideo.com/news/2117886/non-gta-6-n-est-pas-parfait-ce-gta-like-vieux-de-14-ans-fait-mieux-dans-ses-combats.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Beignets de Taro DLC The Keepsake Sea : comment préparer cette recette 2 étoiles ?",
+            "Vous cherchez à préparer les Beignets de taro du DLC The Keepsake Sea pour les offrir à votre villageois favori, mais vous ne connaissez pas la recette ou ne savez pas où trouver les ingrédients ? Pas de problème, voici la liste complète de tout ce dont vous a",
+            "https://www.jeuxvideo.com/news/2118910/beignets-de-taro-dlc-the-keepsake-sea-comment-preparer-cette-recette-2-etoiles.htm",
+            "JeuxVideo.com",
+            ""
+          ],
           [
             "Jeux Vidéo & Pop Culture",
             "Ce n'est pas une bonne nouvelle : la nouvelle vidéo de The Witcher 4 illustre un des problèmes du jeu vidéo moderne",
@@ -1566,36 +1464,28 @@
             "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
             "JeuxVideo.com",
             ""
-          ],
-          [
-            "Jeux Vidéo & Pop Culture",
-            "Nintendo : produire un jeu physique coûte 10 fois plus cher, les joueurs impactés",
-            "Collectionner ses jeux sur une étagère a toujours fait partie de l'ADN Nintendo. Sur la première Switch, glisser une petite cartouche dans la console et lancer sa partie sans attendre restait un plaisir simple, presque rassurant face à des concurrents déjà trè",
-            "https://www.jeuxvideo.com/news/2118925/nintendo-produire-un-jeu-physique-coute-10-fois-plus-cher-les-joueurs-impactes.htm",
-            "JeuxVideo.com",
-            ""
-          ],
-          [
-            "Jeux Vidéo & Pop Culture",
-            "Mission principale GTA 6 : Liste complète des missions, comment finir tous les chapitres ?",
-            "Bienvenue sur notre soluce complète de l'histoire de GTA VI, le jeu événement de ces 10 dernières années si ce n'est plus. Ici nous faisons le répertoire de nos guides complets dédiés à chaque chapitre de l'histoire, avec des astuces et des aides de jeu pour l",
-            "https://www.jeuxvideo.com/news/2116101/tous-les-chapitres-gta-6-comment-finir-la-mission-principale-de-jason-et-lucia.htm",
-            "JeuxVideo.com",
-            ""
-          ],
-          [
-            "Jeux Vidéo & Pop Culture",
-            "Bunker du Président Russo GTA 6 : Position, codes, comment terminer cette quête secrète pour débloquer le tank ?",
-            "Entre bunkers enfouis, lavage de cerveau et complots, l'enquête autour de l'assassinat du président Russo cache les plus gros secrets de Leonida. Découvrez le guide complet pour résoudre cette énigme, débloquer trois armes uniques, un tank illimité et un bonus",
-            "https://www.jeuxvideo.com/news/2118536/bunker-du-president-russo-gta-6-position-codes-comment-terminer-cette-quete-secrete-pour-debloquer-le-tank.htm",
-            "JeuxVideo.com",
-            ""
           ]
         ],
         "musique": [
           [
             "Musique & Sorties",
-            "Léon Marchand, le champion qui a \"le goût du voyage, le goût de l'aventure\"... et de la musique",
+            "Donald Trump accorde une grâce posthume à la chanteuse de jazz Billie Holiday et donne le nom de l'acteur John Wayne à une forêt",
+            "L'iconique interprète de \"Strange fruit\" avait été condamnée en 1947 à une peine de prison pour détention de stupéfiants. L'acteur est critiqué pour des propos racistes et sectaires tenus dans le passé.",
+            "https://www.franceinfo.fr/culture/musique/donald-trump-accorde-une-grace-posthume-a-la-chanteuse-de-jazz-billie-holiday-morte-en-1959-et-donne-le-nom-de-l-acteur-john-wayne-decede-en-1979-a-une-foret_8315952.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Jean-Jacques Goldman fait une apparition surprise au Téléthon 2026",
+            "Enorme surprise hier soir sur le plateau du Téléthon : Jean-Jacques Goldman, très discret dans les médias, a répondu à l'invitation de Patrick Fiori, parrain de l'édition 2026. Il a offert un cadeau exceptionnel à la tombola de l'événement. Pour faire un don, ",
+            "https://www.franceinfo.fr/societe/telethon/jean-jacques-goldman-fait-une-apparition-surprise-au-telethon-2026_8315979.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Léon Marchand : après les bassins, une carrière de musicien ?",
             "Léon Marchand est la star des Mondiaux de natation en petit bassin, à Pékin, en Chine. Le champion olympique de 24 ans, a déjà battu trois records du monde, cette semaine. Mais il pense déjà à l'après. Et pourquoi pas la musique, son autre passion ?",
             "https://www.franceinfo.fr/replay-radio/portraits-d-actu/leon-marchand-le-champion-qui-a-le-gout-du-voyage-le-gout-de-l-aventure-et-de-la-musique_8293166.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
             "franceinfo- Musique",
@@ -1616,33 +1506,35 @@
             "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
             "franceinfo- Musique",
             ""
-          ],
+          ]
+        ],
+        "culture": [
           [
-            "Musique & Sorties",
-            "\"J'espère que tu vas bien\" : les utilisateurs de Spotify recherchent leurs \"jumeaux musicaux\" ukrainiens et s'inquiètent pour leur sécurité",
-            "Le \"Wrapped 2026\" de la plateforme de streaming musical Spotify propose une nouvelle fonctionnalité, celle de découvrir son \"jumeau musical\". Dans cet article, le média public ukrainien Suspilne raconte comment Spotify a, par inadvertance, mis en relation des ",
-            "https://www.franceinfo.fr/culture/musique/j-espere-que-tu-vas-bien-les-utilisateurs-de-spotify-recherchent-leurs-jumeaux-musicaux-ukrainiens-et-s-inquietent-pour-leur-securite_8314875.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
-            "franceinfo- Musique",
+            "Culture",
+            "\"Ça va lancer un petit peu les festivités\" de fin d'année : à Lyon, la Fête des Lumières attendue pour relancer l'activité après des semaines difficiles",
+            "Avec 27 œuvres lumineuses au programme pendant quatre jours, la manifestation doit attirer deux millions de visiteurs. Un rendez-vous très attendu par les commerçants, hôteliers et restaurateurs.",
+            "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/ca-va-lancer-un-petit-peu-les-festivites-de-fin-d-annee-a-lyon-la-fete-des-lumieres-attendue-pour-relancer-l-activite-apres-des-semaines-difficiles_8316024.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
             ""
           ],
           [
-            "Musique & Sorties",
-            "Comment trouver ton sosie Spotify",
-            "Ton Wrapped 2026, ton récap musical est dispo ! Spotify y a ajouté une nouvelle fonctionnalité : savoir d'où vient ton sosie musical. Mais les réseaux ont voulu que tu puisses vraiment retrouver la personne... #actu #spotify #spotifywrapped",
-            "https://www.franceinfo.fr/culture/musique/comment-trouver-ton-sosie-spotify_8314419.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
-            "franceinfo- Musique",
+            "Culture",
+            "Bérénice Béjo, dans \"Alice\" : \"Alice Guy a été effacée de l'histoire du cinéma\"",
+            "Bérénice Béjo incarne la première femme réalisatrice, longtemps laissée dans l'ombre, à l'incroyable destin de Paris à New York. Elle s'appelle Alice Guy.",
+            "https://www.franceinfo.fr/replay-radio/l-empire-des-series/berenice-bejo-dans-alice-alice-guy-a-ete-effacee-de-l-histoire-du-cinema_8293208.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "En Laponie, les lutins du Père Noël partagent leur quotidien sur TikTok",
+            "Chaque année, les groupes touristiques finlandais recrutent des saisonniers pour incarner les lutins pendant la période des fêtes. Parmi eux, des Français qui racontent leurs journées de travail sur les réseaux sociaux.",
+            "https://www.franceinfo.fr/replay-radio/l-il-de-julie/en-laponie-les-lutins-du-pere-noel-partagent-leur-quotidien-sur-tiktok_8293196.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
             ""
           ]
         ],
         "sport": [
-          [
-            "Sport",
-            "Léon Marchand, le champion qui a \"le goût du voyage, le goût de l'aventure\"... et de la musique",
-            "Léon Marchand est la star des Mondiaux de natation en petit bassin, à Pékin, en Chine. Le champion olympique de 24 ans, a déjà battu trois records du monde, cette semaine. Mais il pense déjà à l'après. Et pourquoi pas la musique, son autre passion ?",
-            "https://www.franceinfo.fr/replay-radio/portraits-d-actu/leon-marchand-le-champion-qui-a-le-gout-du-voyage-le-gout-de-l-aventure-et-de-la-musique_8293166.html#xtor=RSS-3-%5Bsports%5D",
-            "franceinfo- Sports",
-            ""
-          ],
           [
             "Sport",
             "De géant du foot anglais à avant-dernier de Premier League, la lente descente aux enfers de Manchester United",
@@ -1676,45 +1568,121 @@
             ""
           ]
         ],
-        "culture": [
+        "economie": [
           [
-            "Culture",
-            "Nos écrans font de nous des \"petits lecteurs\"",
-            "La France est-elle encore un pays de lecture ? C’est une des questions qui était posé aux Assises du livre à la BnF mardi 1er décembre. En 2025, 79% de Français ont lu au moins un livre, un chiffre en hausse mais derrière se cache la baisse, d’une manière géné",
-            "https://www.franceinfo.fr/culture/nos-ecrans-font-de-nous-des-petits-lecteurs_8314995.html#xtor=RSS-3-%5Bculture%5D",
-            "franceinfo- Culture",
+            "Économie",
+            "Noël se prépare… avec le traditionnel sapin",
+            "Les sapins débarquent partout, en jardinerie ou dans les supermarchés, avec des prix très variables. Quels sont les bons conseils à retenir avant d'acheter celui qui ornera votre salon ?",
+            "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/noel-se-prepare-avec-le-traditionnel-sapin_8293178.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
             ""
           ],
           [
-            "Culture",
-            "\"Fatherland\", \"Un peu avant minuit\", \"Mon fils président\" : quels sont les films à voir (ou pas) cette semaine au cinéma ?",
-            "Découvrez les critiques de notre sélection des films sortis en salles le mercredi 2 décembre 2026.",
-            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/fatherland-un-peu-avant-minuit-mon-fils-president-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8314734.html#xtor=RSS-3-%5Bculture%5D",
-            "franceinfo- Culture",
+            "Économie",
+            "Les milliers de naufragés du dispositif de démission-reconversion",
+            "Le dispositif de démission-reconversion est censé permettre de se reconvertir en toute sécurité. Pourtant, des milliers de salariés se sont retrouvés piégés, dans l’impossibilité de toucher une allocation-chômage après avoir démissionné de leur entreprise",
+            "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/les-milliers-de-naufrages-du-dispositif-de-demission-reconversion_8293175.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
             ""
           ],
           [
-            "Culture",
-            "\"Les gadgets de James Bond ne sont pas complètement fictifs\" : sept objets du monde secret des espions décryptés par l'historien du renseignement Bruno Fuligni",
-            "L'auteur sort un livre intrigant et riche qui retrace le parcours de rares pièces de collection du monde des agents.",
-            "https://www.franceinfo.fr/culture/livres/beaux-livres/les-gadgets-de-james-bond-ne-sont-pas-completement-fictifs-sept-objets-du-monde-secret-des-espions-decryptes-par-l-historien-du-renseignement-bruno-fuligni_8305875.html#xtor=RSS-3-%5Bculture%5D",
-            "franceinfo- Culture",
+            "Économie",
+            "Présidentielle 2027 : la discrète campagne des lobbys auprès des candidats",
+            "Déjeuners, débats, grands oraux… Les organisations professionnelles et les grandes entreprises multiplient les invitations pour tenter de peser sur les programmes et les premières décisions du futur président.",
+            "https://www.franceinfo.fr/replay-radio/le-brief-politique/presidentielle-2027-la-discrete-campagne-des-lobbys-aupres-des-candidats_8293157.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
             ""
           ],
           [
-            "Culture",
-            "Haute-Loire : ce petit village de 7 000 habitants est devenu une capitale mondiale de la pâtisserie",
-            "À Yssingeaux, en Haute-Loire, une école de pâtisserie attire chaque année des étudiants venus du monde entier. Installée dans cette petite commune de 7 000 habitants depuis plus de 40 ans, elle forme des professionnels et contribue aussi à dynamiser l'économie",
-            "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/haute-loire-ce-petit-village-de-7-000-habitants-est-devenu-une-capitale-mondiale-de-la-patisserie_8315418.html#xtor=RSS-3-%5Bculture%5D",
-            "franceinfo- Culture",
+            "Économie",
+            "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
+            "Notre série \"En toute sobriété\" met en avant des solutions locales pour réduire notre consommation et agir face à l'urgence climatique. Dans cet épisode, une agglomération a construit une nouvelle chaudière biomasse pour agrandir son réseau de chaleur et alime",
+            "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
             ""
           ],
           [
-            "Culture",
-            "L'Allemagne restitue à la Grèce des objets préhistoriques spoliés par les nazis",
-            "Plus de 8 000 objets archéologiques provenant de fouilles avaient été emportés en Allemagne en 1941.",
-            "https://www.franceinfo.fr/culture/patrimoine/l-allemagne-restitue-a-la-grece-des-objets-prehistoriques-spolies-par-les-nazis_8315124.html#xtor=RSS-3-%5Bculture%5D",
-            "franceinfo- Culture",
+            "Économie",
+            "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
+            "Un nouveau flou juridique entoure l’utilisation de l'intelligence artificielle. Jusqu’où les agences immobilières peuvent-elles aller dans l’usage de l’IA afin de valoriser leurs biens ?",
+            "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ]
+        ],
+        "france": [
+          [
+            "France",
+            "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
+            "Un important dispositif de sécurité a été déployé dans la ville pour la tenue de ce nouveau banquet, auquel des manifestants entendent s'opposer, avec un risque élevé de tensions une semaine après les incidents à Biarritz.",
+            "https://www.franceinfo.fr/societe/le-canon-francais/deux-personnes-interpellees-en-amont-d-un-nouveau-banquet-du-canon-francais-a-vannes-annonce-le-prefet-du-morbihan_8315973.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression",
+            "En conflit ouvert avec le maire de droite Rémi Muzeau, cette élue locale a été hospitalisée après une agression devant son domicile.",
+            "https://www.franceinfo.fr/politique/ps/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression_8315904.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Le banquet du Canon français continue de susciter la polémique",
+            "Une semaine après des incidents à Biarritz (Pyrénées-Atlantiques), le banquet du Canon français se déplace à Vannes (Morbihan), samedi 5 décembre, dans une ambiance toujours tendue. Un dispositif policier très important est mis en place pour encadrer les oppos",
+            "https://www.franceinfo.fr/societe/le-canon-francais/le-banquet-du-canon-francais-continue-de-susciter-la-polemique_8315877.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "À quelques heures d'un nouveau banquet, à Vannes, le directeur exécutif du Canon français \"souhaite que la polémique se calme\"",
+            "Une semaine après les incidents qui ont émaillé la tenue d'un banquet du Canon français à Biarritz, un nouveau \"repas festif\" est organisé samedi à Vannes. Un important dispositif policier est déployé.",
+            "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Comment la mairie de Paris lutte contre les violences dans le périscolaire",
+            "Plusieurs mois après l'élection d'Emmanuel Grégoire à la mairie de Paris, le bilan des violences périscolaires ne faiblit pas. Si la municipalité assure œuvrer pour détecter les animateurs auteurs de violences éducatives et sexuelles, le mal pourrait être plus",
+            "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/comment-la-mairie-de-paris-lutte-contre-les-violences-dans-le-periscolaire_8315856.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ]
+        ],
+        "monde": [
+          [
+            "Monde",
+            "\"Un coup dévastateur porté à l'État de droit\" : aux États-Unis, l'exécution de Nidal Hasan, une première depuis 1945",
+            "Condamné pour avoir tué 13 personnes sur la base de Fort Hood, au Texas, en 2009, cet ancien psychiatre militaire a vu son dernier recours rejeté par la Cour suprême américaine.",
+            "https://www.franceinfo.fr/monde/usa/un-coup-devastateur-porte-a-l-etat-de-droit-aux-etats-unis-l-execution-de-nidal-hasan-une-premiere-depuis-1945_8315886.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "\"Du fioul dans les artères\" : belle histoire d'amour dans le milieu éreintant du transport routier",
+            "Matteu Maestracci évoque cette semaine les films \"Du fioul dans les artères\" de Pierre Le Gall et \"Fatherland\" de Pawel Pawlikowski.",
+            "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Le géant des puces électroniques Nvidia dit avoir \"identifié des faiblesses importantes\" dans ses procédures de contrôle",
+            "L'entreprise américaine évoque le fait qu'un haut cadre, en l'occurrence le patron Jensen Huang, n'a pas fait état de liaisons et que l'équipe de direction \"a échoué à donner le ton approprié\" au sein de l'entreprise.",
+            "https://www.franceinfo.fr/internet/nvidia/le-geant-des-puces-electroniques-nvidia-dit-avoir-identifie-des-faiblesses-importantes-dans-ses-procedures-de-controle_8315868.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+            "Ancien conseiller à la sécurité nationale du président, il avait été écarté de ce poste après seulement quatre mois en mai 2025.",
+            "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
             ""
           ]
         ],
@@ -1729,7 +1697,7 @@
           ]
         ]
       },
-      "footer": "Généré automatiquement le 05/12/2026 à 06:20 UTC."
+      "footer": "Généré automatiquement le 05/12/2026 à 11:12 UTC."
     }
   ]
 }
