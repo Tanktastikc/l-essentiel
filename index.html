@@ -160,6 +160,12 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
   .k{flex:0 0 auto;padding:8px 10px}
   h1{font-size:1.65em}
 }
+
+.tabs-wrap{display:flex;align-items:center;gap:6px;margin:8px 0}
+.tabs,#nav{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;flex:1;padding:4px 2px}
+.tabs::-webkit-scrollbar,#nav::-webkit-scrollbar{display:none}
+.tab,#nav > *{flex-shrink:0;white-space:nowrap}
+.tab-arrow{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-weight:bold}
 </style>
 </head>
 <body>
@@ -197,7 +203,11 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
 </div>
 
 <div class="sum" id="sum" hidden></div>
-<nav id="nav"></nav>
+<div class="tabs-wrap">
+  <button type="button" class="tab-arrow" onclick="document.getElementById('nav').scrollBy({left: -180, behavior: 'smooth'})" aria-label="Défiler à gauche">‹</button>
+  <nav id="nav" class="tabs"></nav>
+  <button type="button" class="tab-arrow" onclick="document.getElementById('nav').scrollBy({left: 180, behavior: 'smooth'})" aria-label="Défiler à droite">›</button>
+</div>
 
 <div class="pref-panel" id="prefPanel" hidden>
   <h4>Afficher / masquer mes rubriques</h4>
@@ -927,7 +937,41 @@ fetch('editions.json?v=' + Date.now())
     }
   });
 })();
-  
+
+// ... ton code existant (installBtn) ...
+
+  (function() {
+    var rBtn = document.getElementById('randomBtn');
+    if (!rBtn) return;
+    rBtn.onclick = function() {
+      var ed = (typeof E !== 'undefined' && E[cur]) ? E[cur] : null;
+      if (!ed || !ed.items) return;
+      var tous = [];
+      Object.keys(ed.items).forEach(function(secId) {
+        (ed.items[secId] || []).forEach(function(art, idx) {
+          tous.push({ secId: secId, idx: idx, art: art });
+        });
+      });
+      if (!tous.length) return;
+      var choix = tous[Math.floor(Math.random() * tous.length)];
+      var secEl = document.getElementById('sec-' + choix.secId) || document.querySelector('[data-sec="' + choix.secId + '"]');
+      if (secEl) {
+        secEl.classList.remove('collapsed', 'closed');
+        var body = secEl.querySelector('.sec-body, .items, .cards');
+        if (body) body.style.display = '';
+        secEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      var cartes = secEl ? secEl.querySelectorAll('.card, .item, article') : [];
+      var carte = cartes[choix.idx];
+      if (carte) {
+        carte.style.outline = '2px solid var(--acc)';
+        setTimeout(function() { carte.style.outline = ''; }, 2500);
+        carte.click();
+      }
+    };
+  })();
 </script>
 </body>
 </html>
+
+
