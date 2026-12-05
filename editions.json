@@ -1261,7 +1261,7 @@
         },
         {
           "l": "Articles",
-          "v": "46",
+          "v": "61",
           "c": "fin"
         },
         {
@@ -1285,16 +1285,16 @@
         ]
       ],
       "summary": {
-        "ia": "5 actualités sélectionnées.",
-        "tech": "5 actualités sélectionnées.",
-        "sciences": "5 actualités sélectionnées.",
-        "jv": "5 actualités sélectionnées.",
-        "musique": "5 actualités sélectionnées.",
-        "culture": "3 actualités sélectionnées.",
-        "sport": "5 actualités sélectionnées.",
-        "economie": "5 actualités sélectionnées.",
-        "france": "4 actualités sélectionnées.",
-        "monde": "3 actualités sélectionnées.",
+        "ia": "6 actualités sélectionnées.",
+        "tech": "6 actualités sélectionnées.",
+        "sciences": "6 actualités sélectionnées.",
+        "jv": "6 actualités sélectionnées.",
+        "musique": "6 actualités sélectionnées.",
+        "culture": "6 actualités sélectionnées.",
+        "sport": "6 actualités sélectionnées.",
+        "economie": "6 actualités sélectionnées.",
+        "france": "6 actualités sélectionnées.",
+        "monde": "6 actualités sélectionnées.",
         "retro": "Éphéméride historique."
       },
       "items": {
@@ -1336,6 +1336,14 @@
             "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
             "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits, l'ingénierie et la vente. Le groupe dit n'avoir pris aucune décision sur d'autres mesures. En octobre, il fais",
             "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "L'IA moins chère peut-elle appauvrir tout le monde ?",
+            "L'IA ne fait pas que déplacer la richesse : elle peut en supprimer, quand elle produit ce que personne ne lit, efface un signal comme la lettre de motivation sur Freelancer.com, se vend sous son coût dans les forfaits ou pousse chacun à reconstruire son outil ",
+            "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
             "ActuIA",
             ""
           ]
@@ -1380,6 +1388,14 @@
             "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html",
             "Numerama",
             ""
+          ],
+          [
+            "Tech",
+            "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
+            "À la une sur Vroom cette semaine : la France dit finalement être en faveur de l'homologation du Tesla FSD en Europe, Renault teste de nouvelles cellules de batteries et on a essayé la BMW i3, sans doute la meilleure berline électrique du moment.",
+            "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
+            "Numerama",
+            ""
           ]
         ],
         "sciences": [
@@ -1420,6 +1436,14 @@
             "180 millions de dollars d’avions perdus : le retour du porte-avions Truman est une humiliation pour l’US Navy",
             "Fiasco naval américain en mer Rouge : trois Super Hornet perdus, 180 millions de dollars engloutis. Comment le porte-avions Truman, censé affirmer la puissance américaine face aux Houthis, a enchaîné les déboires techniques et humains pendant sa mission de six",
             "https://www.futura-sciences.com/tech/actualites/guerre-futur-180-millions-dollars-avions-perdus-retour-porte-avions-truman-humiliation-us-navy-g6r7-139883/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "500 milliards de téléphones : c’est ce que pourrait produire le lithium découvert sous ces montagnes",
+            "Une vaste découverte de lithium dans les Appalaches pourrait rebattre les cartes de l’approvisionnement américain. À l’heure où la demande explose, ce gisement stratégique relance l’espoir d’une plus grande indépendance des États-Unis face aux importations.",
+            "https://www.futura-sciences.com/planete/actualites/terre-500-milliards-telephones-cest-ce-pourrait-produire-lithium-decouvert-sous-ces-montagnes-g6r7-139881/#xtor%3DRSS-8",
             "Les dernières actualités de Futu",
             ""
           ]
@@ -1464,6 +1488,14 @@
             "https://www.jeuxvideo.com/news/2118676/ce-n-est-pas-une-bonne-nouvelle-la-nouvelle-video-de-the-witcher-4-illustre-un-des-problemes-du-jeu-video-moderne.htm",
             "JeuxVideo.com",
             ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "28 nominations, 0 victoire : le studio maudit des Game Awards",
+            "Depuis la création des Game Awards en 2014, ce studio américain a accumulé 28 nominations sans remporter la moindre récompense. À l'approche de l'édition prévue le 10 décembre 2026 à Los Angeles, le studio de PlayStation dispose de deux nouvelles occasions de ",
+            "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
+            "JeuxVideo.com",
+            ""
           ]
         ],
         "musique": [
@@ -1506,6 +1538,14 @@
             "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
             "franceinfo- Musique",
             ""
+          ],
+          [
+            "Musique & Sorties",
+            "On vous explique la trend du “jumeau musical” lancée par Spotify",
+            "Spotify a dévoilé son “Wrapped 2026” et son lot de nouveautés, mercredi 2 décembre. Parmi elles, “l’audio twin” : une fonctionnalité qui vous associe, de façon anonyme, à un autre auditeur quelque part dans le monde, qui partage vos goûts musicaux. De quoi piq",
+            "https://www.franceinfo.fr/culture/musique/on-vous-explique-la-trend-du-jumeau-musical-lancee-par-spotify_8315085.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
           ]
         ],
         "culture": [
@@ -1530,6 +1570,30 @@
             "En Laponie, les lutins du Père Noël partagent leur quotidien sur TikTok",
             "Chaque année, les groupes touristiques finlandais recrutent des saisonniers pour incarner les lutins pendant la période des fêtes. Parmi eux, des Français qui racontent leurs journées de travail sur les réseaux sociaux.",
             "https://www.franceinfo.fr/replay-radio/l-il-de-julie/en-laponie-les-lutins-du-pere-noel-partagent-leur-quotidien-sur-tiktok_8293196.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"Du fioul dans les artères\" : belle histoire d'amour dans le milieu éreintant du transport routier",
+            "Matteu Maestracci évoque cette semaine les films \"Du fioul dans les artères\" de Pierre Le Gall et \"Fatherland\" de Pawel Pawlikowski.",
+            "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "Nos écrans font de nous des \"petits lecteurs\"",
+            "La France est-elle encore un pays de lecture ? C’est une des questions qui était posé aux Assises du livre à la BnF mardi 1er décembre. En 2025, 79% de Français ont lu au moins un livre, un chiffre en hausse mais derrière se cache la baisse, d’une manière géné",
+            "https://www.franceinfo.fr/culture/nos-ecrans-font-de-nous-des-petits-lecteurs_8314995.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"Fatherland\", \"Un peu avant minuit\", \"Mon fils président\" : quels sont les films à voir (ou pas) cette semaine au cinéma ?",
+            "Découvrez les critiques de notre sélection des films sortis en salles le mercredi 2 décembre 2026.",
+            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/fatherland-un-peu-avant-minuit-mon-fils-president-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8314734.html#xtor=RSS-3-%5Bculture%5D",
             "franceinfo- Culture",
             ""
           ]
@@ -1574,6 +1638,14 @@
             "https://www.lequipe.fr/Football/Actualites/Podcast-afrique-football-club-pourquoi-le-maroc-a-t-il-tout-rafle-lors-des-caf-awards/1748246#at_medium=RSS_feeds",
             "L'Équipe - L'actualité du sport ",
             ""
+          ],
+          [
+            "Sport",
+            "Ducros, l'homme qui jouait avec les millions",
+            "Ducros, l'homme qui jouait avec les millions",
+            "https://www.lequipe.fr/Football/Article/Ou-est-passe-l-argent-de-luzenac-accuse-d-avoir-planque-les-sous-jerome-ducros-reste-cerne-par-les-dettes-notamment-aupres-de-fabien-barthez/1748032#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
           ]
         ],
         "economie": [
@@ -1616,9 +1688,25 @@
             "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html#xtor=RSS-3-%5Beconomie%5D",
             "franceinfo- Éco / Conso",
             ""
+          ],
+          [
+            "Économie",
+            "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
+            "A quoi peut ressembler la vie d’un habitant d’une commune traversée par un poids lourd toutes les cinq minutes ? À Saint-Sulpice-sur-Lèze, en Haute-Garonne, 350 camions circulent dans le centre-ville chaque jour alors qu’un panneau leur en interdit l’accès. La",
+            "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
           ]
         ],
         "france": [
+          [
+            "France",
+            "Un tramway percute une voiture à Vénissieux, faisant 10 blessés",
+            "Un tramway a déraillé après une violente collision avec une voiture à Vénissieux, faisant dix blessés dont un grave.",
+            "https://www.franceinfo.fr/faits-divers/un-tramway-percute-une-voiture-a-venissieux-faisant-10-blesses_8316141.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
           [
             "France",
             "Deux personnes interpellées en amont d'un nouveau banquet du Canon français à Vannes, annonce le préfet du Morbihan",
@@ -1650,6 +1738,14 @@
             "https://www.franceinfo.fr/societe/le-canon-francais/a-quelques-heures-d-un-nouveau-banquet-a-vannes-le-directeur-executif-du-canon-francais-souhaite-que-la-polemique-se-calme_8315874.html#xtor=RSS-3-%5Bfrance%5D",
             "franceinfo- France",
             ""
+          ],
+          [
+            "France",
+            "Comment la mairie de Paris lutte contre les violences dans le périscolaire",
+            "Plusieurs mois après l'élection d'Emmanuel Grégoire à la mairie de Paris, le bilan des violences périscolaires ne faiblit pas. Si la municipalité assure œuvrer pour détecter les animateurs auteurs de violences éducatives et sexuelles, le mal pourrait être plus",
+            "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/comment-la-mairie-de-paris-lutte-contre-les-violences-dans-le-periscolaire_8315856.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
           ]
         ],
         "monde": [
@@ -1671,9 +1767,33 @@
           ],
           [
             "Monde",
-            "\"Du fioul dans les artères\" : belle histoire d'amour dans le milieu éreintant du transport routier",
-            "Matteu Maestracci évoque cette semaine les films \"Du fioul dans les artères\" de Pierre Le Gall et \"Fatherland\" de Pawel Pawlikowski.",
-            "https://www.franceinfo.fr/replay-radio/les-experts-cinema/du-fioul-dans-les-arteres-belle-histoire-d-amour-dans-le-milieu-ereintant-du-transport-routier_8293202.html#xtor=RSS-3-%5Bmonde%5D",
+            "Le géant des puces électroniques Nvidia dit avoir \"identifié des faiblesses importantes\" dans ses procédures de contrôle",
+            "L'entreprise américaine évoque le fait qu'un haut cadre, en l'occurrence le patron Jensen Huang, n'a pas fait état de liaisons et que l'équipe de direction \"a échoué à donner le ton approprié\" au sein de l'entreprise.",
+            "https://www.franceinfo.fr/internet/nvidia/le-geant-des-puces-electroniques-nvidia-dit-avoir-identifie-des-faiblesses-importantes-dans-ses-procedures-de-controle_8315868.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+            "Ancien conseiller à la sécurité nationale du président, il avait été écarté de ce poste après seulement quatre mois en mai 2025.",
+            "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran",
+            "\"Il est en excellente forme (...) Ils sont allés le chercher. Personne ne sait exactement ce qui est arrivé à l'avion, un F-16\", a précisé le président américain.",
+            "https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
+            "Malgré les menaces de guerre hybride menée par Moscou, la Lettonie, la Lituanie et la Pologne autorisent encore les passages à six postes-frontières. Mais avec d'importantes restrictions.",
+            "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html#xtor=RSS-3-%5Bmonde%5D",
             "franceinfo- Monde",
             ""
           ]
@@ -1689,7 +1809,7 @@
           ]
         ]
       },
-      "footer": "Généré automatiquement le 05/12/2026 à 11:36 UTC."
+      "footer": "Généré automatiquement le 05/12/2026 à 11:52 UTC."
     }
   ]
 }
