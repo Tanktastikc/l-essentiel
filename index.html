@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c8401e">
 <link rel="manifest" href="./manifest.json">
-<link rel="apple-touch-icon" href="./icon.png">
-<link rel="alternate" type="application/rss+xml" title="L’Essentiel (RSS)" href="./feed.xml">
-<title>L’Essentiel : l’actualité quotidienne</title>
+<link rel="icon" type="image/png" href="./icon.png?v=2">
+<link rel="apple-touch-icon" href="./icon.png?v=2">
+<link rel="alternate" type="application/rss+xml" title="Le Condensé (RSS)" href="./feed.xml">
+<title>Le Condensé : l’actualité quotidienne</title>
 <style>
 :root{
   --bg:#faf8f4;--card:#fff;--ink:#1d1b18;--mute:#6b665e;--line:#e6e0d6;
@@ -189,7 +190,7 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
       <button id="installBtn" class="chip" style="display:none">📲 Installer</button>
     </div>
   </div>
-  <h1>L’Essentiel</h1>
+  <h1>Le Condensé</h1>
 </header>
 
 <div class="bar" id="bar"></div>
@@ -645,7 +646,7 @@ function render() {
   $('prev').hidden = $('next').hidden = E.length < 2;
   $('prev').disabled = cur === 0;
   $('next').disabled = cur === E.length - 1;
-  document.title = 'L’Essentiel — ' + e.date;
+  document.title = 'Le Condensé — ' + e.date;
   kbdIndex = -1;
 
   bindDynamicEvents();
@@ -752,7 +753,7 @@ $('closeProfile').onclick = function() { $('profileModal').hidden = true; };
 $('exportMdBtn').onclick = function() {
   var favs = getFavs();
   var notes = getNotes();
-  var md = ['# Mes favoris et notes — L’Essentiel', ''];
+  var md = ['# Mes favoris et notes — Le Condensé', ''];
   if (!favs.length && !Object.keys(notes).length) {
     md.push('_Aucun favori ni note enregistrée pour le moment._');
   } else {
@@ -933,7 +934,7 @@ fetch('editions.json?v=' + Date.now())
         deferredPrompt = null;
       });
     } else if (isIOS) {
-      alert("Pour installer L’Essentiel sur iPhone/iPad :\n1. Appuyez sur le bouton Partager (carré avec flèche vers le haut) en bas de Safari.\n2. Choisissez « Sur l’écran d’accueil ».");
+      alert("Pour installer Le Condensé sur iPhone/iPad :\n1. Appuyez sur le bouton Partager (carré avec flèche vers le haut) en bas de Safari.\n2. Choisissez « Sur l’écran d’accueil ».");
     }
   });
 })();
