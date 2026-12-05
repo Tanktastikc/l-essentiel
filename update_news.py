@@ -114,7 +114,7 @@ def collecter_articles():
                     })
             except Exception:
                 continue
-        bruts[rubrique] = articles[:5]
+        bruts[rubrique] = articles[:20]
     return bruts
 
 def chercher_retro_wikipedia():
@@ -209,6 +209,12 @@ def construire_secours(bruts):
             if len(selection) >= 6:
                 break
 
+        if len(selection) < 5:
+            for a in arts:
+                if len(selection) >= 5:
+                    break
+                if not any(x[3] == a["lien"] for x in selection):
+                    selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
         items[sid] = selection
         summary[sid] = f"{len(items[sid])} actualités sélectionnées."
         if selection and len(top) < 3:
