@@ -122,7 +122,7 @@ def chercher_retro_wikipedia():
     mois = maintenant.strftime("%m")
     jour = maintenant.strftime("%d")
     url_api = f"https://fr.wikipedia.org/api/rest_v1/feed/onthisday/events/{mois}/{jour}"
-    headers = {"User-Agent": "LEssentielJournal/1.0"}
+    headers = {"User-Agent": "LeCondenseJournal/1.0"}
     mots_france = ("france", "français", "française", "paris", "roi de france", "république", "napoleon", "napoléon", "gaulle", "versailles", "lyon", "marseille")
 
     try:
@@ -272,7 +272,7 @@ def generer_avec_ia(bruts, date_str):
         for rub, arts in bruts.items()
     }
     prompt = (
-        f"Tu es rédacteur en chef du journal quotidien 'L’Essentiel' ({date_str}). "
+        f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
         "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
