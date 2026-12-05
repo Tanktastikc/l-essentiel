@@ -196,9 +196,6 @@ def construire_secours(bruts):
     for rub, arts in bruts.items():
         sid = LABEL_TO_ID.get(rub, rub.lower())
         selection = []
-        for rub, arts in bruts.items():
-        sid = LABEL_TO_ID.get(rub, rub.lower())
-        selection = []
 
         if rub == "Sport":
             # 1. D'abord max 3 articles de Foot (priorité n°1)
