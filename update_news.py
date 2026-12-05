@@ -7,30 +7,38 @@ import feedparser
 import requests
 
 FLUX_RSS = {
-   "Intelligence Artificielle": [
+  "Intelligence Artificielle": [
         "https://www.actuia.com/feed/",
         "https://www.numerama.com/tech/intelligence-artificielle/feed/",
+        "https://www.lebigdata.fr/feed",
     ],
     "Tech": [
         "https://www.numerama.com/feed/",
         "https://www.francetvinfo.fr/internet.rss",
+        "https://www.frandroid.com/feed",
+        "https://www.01net.com/rss/info/flux-rss/flux-toutes-les-actualites/",
     ],
     "Sciences & Espace": [
         "https://www.futura-sciences.com/rss/actualites.xml",
         "https://www.sciencesetavenir.fr/rss.xml",
+        "https://www.cite-espace.com/feed/",
     ],
     "Jeux Vidéo & Pop Culture": [
         "https://www.jeuxvideo.com/rss/rss.xml",
         "https://fr.ign.com/feed.xml",
+        "https://www.gamekult.com/feed.xml",
     ],
     "Musique & Sorties": [
         "https://www.franceinfo.fr/culture/musique.rss",
         "https://www.booska-p.com/feed/",
         "https://www.lemonde.fr/musiques/rss_full.xml",
+        "https://www.radiofrance.fr/fip/rss",
     ],
     "Culture": [
         "https://www.francetvinfo.fr/culture.rss",
         "https://www.lemonde.fr/culture/rss_full.xml",
+        "https://www.telerama.fr/rss/une.xml",
+        "https://www.radiofrance.fr/franceculture/rss",
     ],
     "Sport": [
         "https://dwh.lequipe.fr/api/edito/rss?path=/Football",
@@ -38,21 +46,27 @@ FLUX_RSS = {
         "https://dwh.lequipe.fr/api/edito/rss?path=/Basket",
         "https://www.basketusa.com/feed/",
         "https://dwh.lequipe.fr/api/edito/rss?path=/Rugby",
-        "https://www.rugbyrama.fr/rss.xml",
+        "https://www.rugbyrama.fr/rss.xml
         "https://www.footmercato.net/flux-rss",
     ],
     "Économie": [
         "https://www.francetvinfo.fr/economie.rss",
         "https://www.lemonde.fr/economie/rss_full.xml",
+        "https://www.latribune.fr/feed.xml",
+        "https://www.lesechos.fr/rss/rss_une.xml",
     ],
     "France": [
         "https://www.francetvinfo.fr/france.rss",
         "https://www.lemonde.fr/politique/rss_full.xml",
+        "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+        "https://www.20minutes.fr/feeds/rss-france.xml",
     ],
     "Monde": [
         "https://www.francetvinfo.fr/monde.rss",
         "https://www.lemonde.fr/international/rss_full.xml",
-    ],
+        "https://www.rfi.fr/fr/monde/rss",
+        "https://www.france24.com/fr/rss",
+    ], 
 }
 
 SECTIONS_META = [
@@ -86,7 +100,7 @@ def collecter_articles():
             try:
                 flux = feedparser.parse(url)
                 source = nettoyer_html(flux.feed.get("title", "")) or url.split("/")[2]
-                for entry in flux.entries[:6]:
+                for entry in flux.entries[:12]:
                     titre = nettoyer_html(entry.get("title", ""))
                     if not titre or titre.lower() in vus:
                         continue
