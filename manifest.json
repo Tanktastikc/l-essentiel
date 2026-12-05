@@ -1,14 +1,14 @@
 {
-  "name": "L’Essentiel",
-  "short_name": "L’Essentiel",
-  "description": "L'essentiel de l'actualité quotidienne en un coup d'œil",
+  "name": "Le Condensé",
+  "short_name": "Le Condensé",
+  "description": "Votre édition quotidienne de l'actualité synthétisée.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f4ead5",
-  "theme_color": "#4a2511",
+  "background_color": "#f4ecd8",
+  "theme_color": "#3b2314",
   "icons": [
     {
-      "src": "./icon.png",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
