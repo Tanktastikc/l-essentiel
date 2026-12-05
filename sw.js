@@ -1,4 +1,4 @@
-const CACHE = 'infos-hier-v3';
+const CACHE = 'le-condensé-v1';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {
